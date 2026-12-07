@@ -1,6 +1,6 @@
 # 🛰️ OSS Radar · 开源宝藏软件雷达
 
-> **每日自动聚合 GitHub 高速飙升开源项目与高质量野生软件首发源** · 上次更新：`2026-12-07 18:28 UTC+8` · 共收录 **133** 项（其中 🆕 新发现 **133** 项）
+> **每日自动聚合 GitHub 高速飙升开源项目与高质量野生软件首发源** · 上次更新：`2026-12-07 18:33 UTC+8` · 共收录 **147** 项（其中 🆕 新发现 **147** 项）
 
 ### 🧭 快速入口
 
@@ -20,7 +20,7 @@
 | GitHub · 桌面效率与系统增强 | ✅ 正常 | 10 | — |
 | GitHub · AI 应用与开发提效 | ✅ 正常 | 10 | — |
 | GitHub · 自托管与极客工具 | ✅ 正常 | 10 | — |
-| 阮一峰周刊 | ⚠️ 跳过/异常 | 0 | HTTP 403 for https://api.github.com/repos/ruanyf/weekly/con… |
+| 阮一峰周刊 | ✅ 正常 | 14 | — |
 | HelloGitHub | ✅ 正常 | 15 | — |
 | Show HN | ✅ 正常 | 15 | — |
 | V2EX 分享创造 | ✅ 正常 | 10 | — |
@@ -56,23 +56,23 @@
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| 🆕 [**larpcity/larp**](https://github.com/larpcity/larp) | ⭐ 7.3k · ⚡ 3717.3★/天 | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (c… | [Repo](https://github.com/larpcity/larp) · [Releases](https://github.com/larpcity/larp/releases) |
-| 🆕 [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | ⭐ 12.0k · ⚡ 2556.4★/天 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine,… | [Repo](https://github.com/wrong-nebula/forma) · [Releases](https://github.com/wrong-nebula/forma/releases) |
-| 🆕 [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | ⭐ 1.5k · ⚡ 1222.0★/天 | JavaScript | Game-Anything: Play Games. Learn Anything | [Repo](https://github.com/HKUDS/Game-Anything) · [Releases](https://github.com/HKUDS/Game-Anything/releases) |
-| 🆕 [**storytold/craft-anything**](https://github.com/storytold/craft-anything) | ⭐ 49.8k · ⚡ 1352.5★/天 | Rust | Craft Anything: understand how any software works, and craft your own. | [Repo](https://github.com/storytold/craft-anything) · [Releases](https://github.com/storytold/craft-anything/releases) |
+| 🆕 [**larpcity/larp**](https://github.com/larpcity/larp) | ⭐ 7.3k · ⚡ 3716.7★/天 | HLSL | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (c… | [Repo](https://github.com/larpcity/larp) · [Releases](https://github.com/larpcity/larp/releases) |
+| 🆕 [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | ⭐ 12.0k · ⚡ 2555.1★/天 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine,… | [Repo](https://github.com/wrong-nebula/forma) · [Releases](https://github.com/wrong-nebula/forma/releases) |
+| 🆕 [**HKUDS/Game-Anything**](https://github.com/HKUDS/Game-Anything) | ⭐ 1.5k · ⚡ 1224.2★/天 | JavaScript | Game-Anything: Play Games. Learn Anything | [Repo](https://github.com/HKUDS/Game-Anything) · [Releases](https://github.com/HKUDS/Game-Anything/releases) |
+| 🆕 [**storytold/craft-anything**](https://github.com/storytold/craft-anything) | ⭐ 49.8k · ⚡ 1352.4★/天 | Rust | Craft Anything: understand how any software works, and craft your own. | [Repo](https://github.com/storytold/craft-anything) · [Releases](https://github.com/storytold/craft-anything/releases) |
 | 🆕 [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ⭐ 63.6k · ⚡ 1245.1★/天 | Python | Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home. | [Repo](https://github.com/Gathin23/cleanyourtv) · [Releases](https://github.com/Gathin23/cleanyourtv/releases) |
 | 🆕 [**Ebony-Vinyl/dsh-our-free-model**](https://github.com/Ebony-Vinyl/dsh-our-free-model) | ⭐ 95.5k · ⚡ 1294.7★/天 | JavaScript | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All yo… | [Repo](https://github.com/Ebony-Vinyl/dsh-our-free-model) · [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases) |
 | 🆕 [**storytold/photocraft**](https://github.com/storytold/photocraft) | ⭐ 83.4k · ⚡ 1229.3★/天 | Rust | PhotoCraft: An open-source photo editor written from scratch in pure Rust | [Repo](https://github.com/storytold/photocraft) · [Releases](https://github.com/storytold/photocraft/releases) |
-| 🆕 [**mxhm11cr/WSM**](https://github.com/mxhm11cr/WSM) | ⭐ 4.7k · ⚡ 931.4★/天 | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app w… | [Repo](https://github.com/mxhm11cr/WSM) · [Releases](https://github.com/mxhm11cr/WSM/releases) |
-| 🆕 [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 39.9k · ⚡ 926.0★/天 | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | [Repo](https://github.com/ccch1mneyyy/dsh-Go) · [Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
-| 🆕 [**nvdriver/nvdriver**](https://github.com/nvdriver/nvdriver) | ⭐ 7.4k · ⚡ 776.4★/天 | Rust | 暂无简介 | [Repo](https://github.com/nvdriver/nvdriver) · [Releases](https://github.com/nvdriver/nvdriver/releases) |
-| 🆕 [**heydamir/unslop**](https://github.com/heydamir/unslop) | ⭐ 27.1k · ⚡ 699.5★/天 | JavaScript | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | [Repo](https://github.com/heydamir/unslop) · [Releases](https://github.com/heydamir/unslop/releases) |
-| 🆕 [**okimesem1983/blender-ai-mcp-addon**](https://github.com/okimesem1983/blender-ai-mcp-addon) | ⭐ 1.6k · ⚡ 564.9★/天 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Work… | [Repo](https://github.com/okimesem1983/blender-ai-mcp-addon) · [Releases](https://github.com/okimesem1983/blender-ai-mcp-addon/releases) |
-| 🆕 [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | ⭐ 55.3k · ⚡ 749.3★/天 | C++ | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata in… | [Repo](https://github.com/Niko1221/Strata) · [Releases](https://github.com/Niko1221/Strata/releases) |
+| 🆕 [**mxhm11cr/WSM**](https://github.com/mxhm11cr/WSM) | ⭐ 4.7k · ⚡ 931.7★/天 | C++ | Run macOS applications on your Windows desktop, with a background runtime and integrated app w… | [Repo](https://github.com/mxhm11cr/WSM) · [Releases](https://github.com/mxhm11cr/WSM/releases) |
+| 🆕 [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 39.9k · ⚡ 925.9★/天 | Dart | dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。 | [Repo](https://github.com/ccch1mneyyy/dsh-Go) · [Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| 🆕 [**nvdriver/nvdriver**](https://github.com/nvdriver/nvdriver) | ⭐ 7.4k · ⚡ 776.3★/天 | Rust | 暂无简介 | [Repo](https://github.com/nvdriver/nvdriver) · [Releases](https://github.com/nvdriver/nvdriver/releases) |
+| 🆕 [**heydamir/unslop**](https://github.com/heydamir/unslop) | ⭐ 27.1k · ⚡ 699.4★/天 | JavaScript | A Claude skill that turns vibecoded, AI-looking UI into a designed interface | [Repo](https://github.com/heydamir/unslop) · [Releases](https://github.com/heydamir/unslop/releases) |
+| 🆕 [**okimesem1983/blender-ai-mcp-addon**](https://github.com/okimesem1983/blender-ai-mcp-addon) | ⭐ 1.6k · ⚡ 564.2★/天 | — | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Work… | [Repo](https://github.com/okimesem1983/blender-ai-mcp-addon) · [Releases](https://github.com/okimesem1983/blender-ai-mcp-addon/releases) |
+| 🆕 [**Niko1221/Strata**](https://github.com/Niko1221/Strata) | ⭐ 55.3k · ⚡ 749.4★/天 | C++ | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata in… | [Repo](https://github.com/Niko1221/Strata) · [Releases](https://github.com/Niko1221/Strata/releases) |
 | 🆕 [**alesha-pro/llm.asm**](https://github.com/alesha-pro/llm.asm) | ⭐ 6.5k · ⚡ 535.3★/天 | Assembly | Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A… | [Repo](https://github.com/alesha-pro/llm.asm) · [Releases](https://github.com/alesha-pro/llm.asm/releases) |
 | 🆕 [**anefzaoui/misterdownloadmanager**](https://github.com/anefzaoui/misterdownloadmanager) | ⭐ 22.1k · ⚡ 560.1★/天 | Rust | misterdownloadmanager: The ultimate open-source, clean-room download manager written from scra… | [Repo](https://github.com/anefzaoui/misterdownloadmanager) · [Releases](https://github.com/anefzaoui/misterdownloadmanager/releases) |
-| 🆕 [**nexu-io/opengame**](https://github.com/nexu-io/opengame) | ⭐ 6.0k · ⚡ 496.5★/天 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agent… | [Repo](https://github.com/nexu-io/opengame) · [Releases](https://github.com/nexu-io/opengame/releases) |
-| 🆕 [**openai/mcpfs**](https://github.com/openai/mcpfs) | ⭐ 2.8k · ⚡ 505.9★/天 | Rust | MCP Filesystem Tools | [Repo](https://github.com/openai/mcpfs) · [Releases](https://github.com/openai/mcpfs/releases) |
+| 🆕 [**nexu-io/opengame**](https://github.com/nexu-io/opengame) | ⭐ 6.0k · ⚡ 496.4★/天 | TypeScript | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agent… | [Repo](https://github.com/nexu-io/opengame) · [Releases](https://github.com/nexu-io/opengame/releases) |
+| 🆕 [**openai/mcpfs**](https://github.com/openai/mcpfs) | ⭐ 2.8k · ⚡ 505.7★/天 | Rust | MCP Filesystem Tools | [Repo](https://github.com/openai/mcpfs) · [Releases](https://github.com/openai/mcpfs/releases) |
 | 🆕 [**yetone/magpie**](https://github.com/yetone/magpie) | ⭐ 46.5k · ⚡ 621.6★/天 | Go | Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more —… | [Repo](https://github.com/yetone/magpie) · [Releases](https://github.com/yetone/magpie/releases) |
 
 ---
@@ -140,13 +140,13 @@ _AI Agent、MCP 工具、LLM 客户端、编程助手与 CLI 神器_
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| 🆕 [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | ⭐ 12.0k · ⚡ 2556.6★/天 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine,… | [Repo](https://github.com/wrong-nebula/forma) · [Releases](https://github.com/wrong-nebula/forma/releases) |
-| 🆕 [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) | ⭐ 14.8k · ⚡ 707.6★/天 | Rust | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works wi… | [Repo](https://github.com/erkamyaman/rust-anything) · [Releases](https://github.com/erkamyaman/rust-anything/releases) |
-| 🆕 [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | ⭐ 33.7k · ⚡ 566.5★/天 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed… | [Repo](https://github.com/BaaRai/ARTEX) · [Releases](https://github.com/BaaRai/ARTEX/releases) |
+| 🆕 [**wrong-nebula/forma**](https://github.com/wrong-nebula/forma) | ⭐ 12.0k · ⚡ 2555.1★/天 | Rust | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine,… | [Repo](https://github.com/wrong-nebula/forma) · [Releases](https://github.com/wrong-nebula/forma/releases) |
+| 🆕 [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) | ⭐ 14.8k · ⚡ 707.5★/天 | Rust | Rewrite your app in Rust, piece by piece, checked against the original at every step. Works wi… | [Repo](https://github.com/erkamyaman/rust-anything) · [Releases](https://github.com/erkamyaman/rust-anything/releases) |
+| 🆕 [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | ⭐ 33.7k · ⚡ 566.6★/天 | Go | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed… | [Repo](https://github.com/BaaRai/ARTEX) · [Releases](https://github.com/BaaRai/ARTEX/releases) |
 | 🆕 [**DietrichGebert/ponytail**](https://github.com/DietrichGebert/ponytail) | ⭐ 206k · ⚡ 1156.1★/天 | JavaScript | Makes your AI agent think like the laziest senior dev in the room. The best code is the code y… | [Repo](https://github.com/DietrichGebert/ponytail) · [Releases](https://github.com/DietrichGebert/ponytail/releases) |
-| 🆕 [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) | ⭐ 20.2k · ⚡ 333.9★/天 | Rust | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and… | [Repo](https://github.com/tangency-labs/solidcraft) · [Releases](https://github.com/tangency-labs/solidcraft/releases) |
+| 🆕 [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) | ⭐ 20.3k · ⚡ 333.9★/天 | Rust | SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and… | [Repo](https://github.com/tangency-labs/solidcraft) · [Releases](https://github.com/tangency-labs/solidcraft/releases) |
 | 🆕 [**wangzan101/Mika**](https://github.com/wangzan101/Mika) | ⭐ 10.9k · ⚡ 281.6★/天 | Kotlin | An on-device AI agent for Android that operates apps and the web to get things done for you. | [Repo](https://github.com/wangzan101/Mika) · [Releases](https://github.com/wangzan101/Mika/releases) |
-| 🆕 [**mdiri-ai/SoduWork**](https://github.com/mdiri-ai/SoduWork) | ⭐ 10.2k · ⚡ 260.5★/天 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. | [Repo](https://github.com/mdiri-ai/SoduWork) · [Releases](https://github.com/mdiri-ai/SoduWork/releases) |
+| 🆕 [**mdiri-ai/SoduWork**](https://github.com/mdiri-ai/SoduWork) | ⭐ 10.2k · ⚡ 260.6★/天 | JavaScript | The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted. | [Repo](https://github.com/mdiri-ai/SoduWork) · [Releases](https://github.com/mdiri-ai/SoduWork/releases) |
 | 🆕 [**hypit-ai/hypit**](https://github.com/hypit-ai/hypit) | ⭐ 32.7k · ⚡ 250.0★/天 | TypeScript | Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, th… | [Repo](https://github.com/hypit-ai/hypit) · [Releases](https://github.com/hypit-ai/hypit/releases) |
 | 🆕 [**KKKKhazix/AIHOT**](https://github.com/KKKKhazix/AIHOT) | ⭐ 11.9k · ⚡ 171.3★/天 | TypeScript | 一个自己找热点、自己写日报的网站框架。把信源和精选标准换成你的，它就是你的行业热点站。 | [Repo](https://github.com/KKKKhazix/AIHOT) · [Releases](https://github.com/KKKKhazix/AIHOT/releases) |
 | 🆕 [**openfilm/openfilm**](https://github.com/openfilm/openfilm) | ⭐ 10.5k · ⚡ 163.5★/天 | TypeScript | The open source AI video agent: turns any coding agent into a video agent, with editors to cha… | [Repo](https://github.com/openfilm/openfilm) · [Releases](https://github.com/openfilm/openfilm/releases) |
@@ -175,6 +175,25 @@ _Self-hosted 服务、NAS/Homelab 套件与 Docker 部署方案_
 ## 📡 站外精选雷达
 
 _聚合阮一峰周刊「工具/资源」、HelloGitHub、Show HN、V2EX 分享创造、小众软件等首发源。_
+
+### 📌 阮一峰周刊
+
+| 标题 | 热度 / 标签 | 简介 | 链接 |
+| :--- | :--- | :--- | :--- |
+| 🆕 [**Entropy**](https://github.com/EwenQuim/entropy) | 第422期 / 工具 | 一个命令行工具，可以扫描代码库，找出其中熵值高的行，通常代表该行写入了密码。 | [原文](https://github.com/EwenQuim/entropy) · [Releases](https://github.com/EwenQuim/entropy/releases) |
+| 🆕 [**一点守护**](https://github.com/xautlx/doti-kids-router) | 第422期 / 工具 | Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只限速不断网，家长用微信小程序进行管理。（[@xautlx](https://github.com/ruanyf/weekly… | [原文](https://github.com/xautlx/doti-kids-router) · [Releases](https://github.com/xautlx/doti-kids-router/releases) |
+| 🆕 [**ew-color-picker**](https://github.com/eveningwater/ew-color-picker) | 第422期 / 工具 | 一个插件式的颜色选择器，用于 Web 应用。（[@eveningwater](https://github.com/ruanyf/weekly/issues/13836) 投稿） | [原文](https://github.com/eveningwater/ew-color-picker) · [Releases](https://github.com/eveningwater/ew-color-picker/releases) |
+| 🆕 [**AppScreenMark**](https://appscreenmark.mioking.com/zh) | 第422期 / 工具 | 免费的网页工具，为 App 制作应用商店的截图，提供多套模板。（[@Sarry16108](https://github.com/ruanyf/weekly/issues/13883) 投… | [原文](https://appscreenmark.mioking.com/zh) |
+| 🆕 [**蒙太奇字幕翻译器**](https://github.com/MontageSubs/subtitle-translator) | 第422期 / 工具 | 开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（[@mtsubs](https://github… | [原文](https://github.com/MontageSubs/subtitle-translator) · [Releases](https://github.com/MontageSubs/subtitle-translator/releases) |
+| 🆕 [**101Movies**](https://github.com/dexterchock/101movies) | 第422期 / 工具 | 开源免费、无广告的在线影视站和 Web 播放器，支持电影、剧集和动漫。（[@dexterchock](https://github.com/ruanyf/weekly/issues/139… | [原文](https://github.com/dexterchock/101movies) · [Releases](https://github.com/dexterchock/101movies/releases) |
+| 🆕 [**CablePeek**](https://github.com/diegobruegger-prog/cablepeek) | 第422期 / 工具 | 开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（[@diegobruegger-prog](https://github.com/rua… | [原文](https://github.com/diegobruegger-prog/cablepeek) · [Releases](https://github.com/diegobruegger-prog/cablepeek/releases) |
+| 🆕 [**Argus**](https://github.com/Ray-lea/Argus) | 第422期 / 工具 | Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（[@Ray-lea](https://github.com/ruanyf/weekly/is… | [原文](https://github.com/Ray-lea/Argus) · [Releases](https://github.com/Ray-lea/Argus/releases) |
+| 🆕 [**会译 HuiYi**](https://github.com/LingyiChen-AI/huiyi) | 第422期 / 工具 | Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（[@LingyiChen-AI](https://github.c… | [原文](https://github.com/LingyiChen-AI/huiyi) · [Releases](https://github.com/LingyiChen-AI/huiyi/releases) |
+| 🆕 [**裘钟**](https://github.com/oodzchen/rime-desktop) | 第422期 / 工具 | （Rime Desktop） 跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（[@oodzchen](https://github.com/ruanyf/weekl… | [原文](https://github.com/oodzchen/rime-desktop) · [Releases](https://github.com/oodzchen/rime-desktop/releases) |
+| 🆕 [**RustNet**](https://github.com/domcyrus/rustnet) | 第422期 / 工具 | 跨平台的终端工具，实时网络监控，查看哪些进程正在联网。（[@domcyrus](https://github.com/ruanyf/weekly/issues/14138) 投稿） | [原文](https://github.com/domcyrus/rustnet) · [Releases](https://github.com/domcyrus/rustnet/releases) |
+| 🆕 [**从零训练你的 GPT**](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 第422期 / 资源 | 英文仓库“[How to Train Your GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)”的中文版，教你从零开始搭… | [原文](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) · [Releases](https://github.com/l0K1ngg/how-to-train-your-gpt-zh/releases) |
+| 🆕 [**3D 特诺奇蒂特兰**](https://tenochtitlan.thomaskole.nl/index.html) | 第422期 / 资源 | 阿兹特克帝国的首都——特诺奇蒂特兰——曾经是世界最大的城市之一，有500万居民。它的位置就是今天的墨西哥城。 这个项目对特诺奇蒂特兰进行 3D 重建。 | [原文](https://tenochtitlan.thomaskole.nl/index.html) |
+| 🆕 [**2D 游戏开发入门**](https://github.com/2DGD-F0TH/2DGD_F0TH) | 第422期 / 资源 | （2D Game Development: From Zero To Hero） 一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、J… | [原文](https://github.com/2DGD-F0TH/2DGD_F0TH) · [Releases](https://github.com/2DGD-F0TH/2DGD_F0TH/releases) |
 
 ### 📌 HelloGitHub
 
@@ -222,7 +241,7 @@ _聚合阮一峰周刊「工具/资源」、HelloGitHub、Show HN、V2EX 分享�
 | :--- | :--- | :--- | :--- |
 | 🆕 [**又做了个 Threads 数据 API（千次 $0.1）, 跟之前 Instagram 那个一样挂在 RapidAPI 上**](https://www.v2ex.com/t/1262854) | 💬 0 · 分享创造 | 上回发了个 Instagram 的数据 API ( https://www.v2ex.com/t/1251748 ), 这次是 Threads 的, 用法跟那个差不多, 也是挂在 Rapi… | [原文](https://www.v2ex.com/t/1262854) |
 | 🆕 [**@Browser Workbench 你的 web 爬虫逆向开发工作台**](https://www.v2ex.com/t/1262849) | 💬 0 · 开源自荐 | ![Browser Workbench v0.7.1 发布封面](https://cdn.nodeimage.com/i/zGEcQYil86HpImroU72H4vwaHRQurggB.… | [原文](https://www.v2ex.com/t/1262849) · [GitHub](https://github.com/BrowserWorkbench/browser-workbench) · [Releases](https://github.com/BrowserWorkbench/browser-workbench/releases) |
-| 🆕 [**送 50 个终身 Pro 码：把村驴家常菜谱做成了小程序「饭喜」，支持按预算一键配菜**](https://www.v2ex.com/t/1262841) | 💬 16 · 分享创造 | 平时自己做饭一直跟着村驴老师的教程学，不翻车但有两个痛点：一是炒菜时手上有油，来回拖视频找“放几勺生抽”太麻烦；二是每天下班不知道吃啥，凑两三个菜还得自己算买菜花多少钱。 于是业余时间写了… | [原文](https://www.v2ex.com/t/1262841) |
+| 🆕 [**送 50 个终身 Pro 码：把村驴家常菜谱做成了小程序「饭喜」，支持按预算一键配菜**](https://www.v2ex.com/t/1262841) | 💬 17 · 分享创造 | 平时自己做饭一直跟着村驴老师的教程学，不翻车但有两个痛点：一是炒菜时手上有油，来回拖视频找“放几勺生抽”太麻烦；二是每天下班不知道吃啥，凑两三个菜还得自己算买菜花多少钱。 于是业余时间写了… | [原文](https://www.v2ex.com/t/1262841) |
 | 🆕 [**全媒体运营师刷题助手**](https://www.v2ex.com/t/1262826) | 💬 0 · 分享创造 | https://i.imgur.com/6K54FII.jpeg | [原文](https://www.v2ex.com/t/1262826) |
 | 🆕 [**这部 AI 主题的近现代科幻小说《唯一重装》，大家过过眼？**](https://www.v2ex.com/t/1262824) | 💬 1 · 分享创造 | 一、 世界观设定 • 近未来写实社会背景。没有星际殖民或赛博朋克式的夸张废土，故事发生在一个与当下高度贴近的近未来都市。普通人依然要面对房租、债务、职场内卷与生老病死，AI 技术正处于从“… | [原文](https://www.v2ex.com/t/1262824) |
 | 🆕 [**写了一个 Freebuddy 微信小程序端，国内直连远程管理 codex, agy, cc, cursor, dsh 等 14 家主流 a…**](https://www.v2ex.com/t/1262823) | 💬 0 · 开源自荐 | * 虽然 codex, agy 等都有远程控制功能，诟病于国内网络环境太差，访问时灵时不灵，所以做了一个远程聚合小程序。 * 优势：国内畅享直连（无需梯子）、 ios 安卓双端天然适配、… | [原文](https://www.v2ex.com/t/1262823) · [GitHub](https://github.com/maojindao55/freebuddy) · [Releases](https://github.com/maojindao55/freebuddy/releases) |

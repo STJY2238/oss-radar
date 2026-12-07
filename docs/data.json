@@ -1,11 +1,11 @@
 {
   "meta": {
     "site_title": "OSS Radar · 开源宝藏软件雷达",
-    "updated_at": "2026-12-07T10:28:24Z",
-    "updated_at_local": "2026-12-07 18:28 UTC+8",
+    "updated_at": "2026-12-07T10:33:30Z",
+    "updated_at_local": "2026-12-07 18:33 UTC+8",
     "is_demo": false,
-    "total_items": 133,
-    "new_items": 133
+    "total_items": 147,
+    "new_items": 147
   },
   "categories": [
     {
@@ -102,9 +102,9 @@
     },
     {
       "name": "阮一峰周刊",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403 for https://api.github.com/repos/ruanyf/weekly/contents/docs: {\"message\":\"API rate limit exceeded for 142.202.240.109. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)\",\"documentation_url\":\"https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting\"}\n"
+      "ok": true,
+      "count": 14,
+      "error": ""
     },
     {
       "name": "HelloGitHub",
@@ -472,16 +472,16 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "HLSL",
-      "stars": 7329,
+      "stars": 7341,
       "stars_period": null,
-      "stars_per_day": 3717.3,
+      "stars_per_day": 3716.7,
       "points": null,
       "created_at": "2026-12-05",
       "updated_at": "2026-12-07",
       "tags": [
         "新锐项目"
       ],
-      "score": 199608.77,
+      "score": 199576.34,
       "is_new": true
     },
     {
@@ -494,9 +494,9 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 11964,
+      "stars": 11967,
       "stars_period": null,
-      "stars_per_day": 2556.4,
+      "stars_per_day": 2555.1,
       "points": null,
       "created_at": "2026-12-02",
       "updated_at": "2026-12-07",
@@ -507,7 +507,7 @@
         "ai-agents",
         "cad"
       ],
-      "score": 135756.01,
+      "score": 135680.46,
       "is_new": true
     },
     {
@@ -520,9 +520,9 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 1490,
+      "stars": 1497,
       "stars_period": null,
-      "stars_per_day": 1222.0,
+      "stars_per_day": 1224.2,
       "points": null,
       "created_at": "2026-12-06",
       "updated_at": "2026-12-07",
@@ -533,7 +533,7 @@
         "browser-games",
         "edtech"
       ],
-      "score": 65961.69,
+      "score": 66075.94,
       "is_new": true
     },
     {
@@ -548,14 +548,14 @@
       "language": "Rust",
       "stars": 49797,
       "stars_period": null,
-      "stars_per_day": 1352.5,
+      "stars_per_day": 1352.4,
       "points": null,
       "created_at": "2026-10-31",
       "updated_at": "2026-12-06",
       "tags": [
         "高速飙升"
       ],
-      "score": 62848.81,
+      "score": 62839.36,
       "is_new": true
     },
     {
@@ -568,7 +568,7 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 63619,
+      "stars": 63620,
       "stars_period": null,
       "stars_per_day": 1245.1,
       "points": null,
@@ -581,7 +581,7 @@
         "android-tv",
         "android-tv-launcher"
       ],
-      "score": 54450.18,
+      "score": 54444.24,
       "is_new": true
     },
     {
@@ -594,7 +594,7 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 95496,
+      "stars": 95497,
       "stars_period": null,
       "stars_per_day": 1294.7,
       "points": null,
@@ -607,7 +607,7 @@
         "deepseek-harness",
         "developer-tools"
       ],
-      "score": 51141.12,
+      "score": 51136.28,
       "is_new": true
     },
     {
@@ -620,7 +620,7 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 83434,
+      "stars": 83435,
       "stars_period": null,
       "stars_per_day": 1229.3,
       "points": null,
@@ -633,7 +633,7 @@
         "image-editing-software",
         "image-editor"
       ],
-      "score": 50028.41,
+      "score": 50025.63,
       "is_new": true
     },
     {
@@ -646,16 +646,16 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "C++",
-      "stars": 4729,
+      "stars": 4734,
       "stars_period": null,
-      "stars_per_day": 931.4,
+      "stars_per_day": 931.7,
       "points": null,
       "created_at": "2026-12-02",
       "updated_at": "2026-12-06",
       "tags": [
         "新锐项目"
       ],
-      "score": 49300.29,
+      "score": 49315.34,
       "is_new": true
     },
     {
@@ -668,9 +668,9 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Dart",
-      "stars": 39907,
+      "stars": 39908,
       "stars_period": null,
-      "stars_per_day": 926.0,
+      "stars_per_day": 925.9,
       "points": null,
       "created_at": "2026-10-25",
       "updated_at": "2026-12-07",
@@ -681,7 +681,7 @@
         "android-app",
         "coding-agent"
       ],
-      "score": 42370.1,
+      "score": 42366.98,
       "is_new": true
     },
     {
@@ -694,16 +694,16 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 7433,
+      "stars": 7435,
       "stars_period": null,
-      "stars_per_day": 776.4,
+      "stars_per_day": 776.3,
       "points": null,
       "created_at": "2026-11-27",
       "updated_at": "2026-12-07",
       "tags": [
         "新锐项目"
       ],
-      "score": 40749.92,
+      "score": 40743.71,
       "is_new": true
     },
     {
@@ -716,16 +716,16 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 27127,
+      "stars": 27128,
       "stars_period": null,
-      "stars_per_day": 699.5,
+      "stars_per_day": 699.4,
       "points": null,
       "created_at": "2026-10-29",
       "updated_at": "2026-12-04",
       "tags": [
         "高速飙升"
       ],
-      "score": 31799.32,
+      "score": 31795.83,
       "is_new": true
     },
     {
@@ -740,7 +740,7 @@
       "language": "",
       "stars": 1581,
       "stars_period": null,
-      "stars_per_day": 564.9,
+      "stars_per_day": 564.2,
       "points": null,
       "created_at": "2026-12-04",
       "updated_at": "2026-12-04",
@@ -751,7 +751,7 @@
         "blender",
         "blender-addon"
       ],
-      "score": 29526.02,
+      "score": 29487.48,
       "is_new": true
     },
     {
@@ -764,16 +764,16 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "C++",
-      "stars": 55251,
+      "stars": 55263,
       "stars_period": null,
-      "stars_per_day": 749.3,
+      "stars_per_day": 749.4,
       "points": null,
       "created_at": "2026-09-24",
       "updated_at": "2026-12-05",
       "tags": [
         "高速飙升"
       ],
-      "score": 29207.1,
+      "score": 29210.3,
       "is_new": true
     },
     {
@@ -786,7 +786,7 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Assembly",
-      "stars": 6490,
+      "stars": 6492,
       "stars_period": null,
       "stars_per_day": 535.3,
       "points": null,
@@ -799,7 +799,7 @@
         "bare-metal",
         "gpu"
       ],
-      "score": 27657.95,
+      "score": 27656.93,
       "is_new": true
     },
     {
@@ -812,7 +812,7 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 22056,
+      "stars": 22057,
       "stars_period": null,
       "stars_per_day": 560.1,
       "points": null,
@@ -825,7 +825,7 @@
         "download-accelerator",
         "download-manager"
       ],
-      "score": 26167.93,
+      "score": 26165.35,
       "is_new": true
     },
     {
@@ -838,9 +838,9 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "TypeScript",
-      "stars": 5955,
+      "stars": 5956,
       "stars_period": null,
-      "stars_per_day": 496.5,
+      "stars_per_day": 496.4,
       "points": null,
       "created_at": "2026-11-25",
       "updated_at": "2026-12-07",
@@ -851,7 +851,7 @@
         "ai-game-generator",
         "claude-code"
       ],
-      "score": 25941.75,
+      "score": 25938.74,
       "is_new": true
     },
     {
@@ -864,16 +864,16 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 2774,
+      "stars": 2775,
       "stars_period": null,
-      "stars_per_day": 505.9,
+      "stars_per_day": 505.7,
       "points": null,
       "created_at": "2026-12-01",
       "updated_at": "2026-12-01",
       "tags": [
         "新锐项目"
       ],
-      "score": 25417.42,
+      "score": 25408.87,
       "is_new": true
     },
     {
@@ -899,7 +899,7 @@
         "claude",
         "claude-code"
       ],
-      "score": 24573.95,
+      "score": 24571.39,
       "is_new": true
     },
     {
@@ -912,7 +912,7 @@
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 213538,
+      "stars": 213540,
       "stars_period": null,
       "stars_per_day": 95.6,
       "points": null,
@@ -925,7 +925,7 @@
         "sponsorblock",
         "youtube-dl"
       ],
-      "score": 1871.06,
+      "score": 1871.0,
       "is_new": true
     },
     {
@@ -951,7 +951,7 @@
         "course-downloader",
         "download-manager"
       ],
-      "score": 1013.14,
+      "score": 1013.09,
       "is_new": true
     },
     {
@@ -977,7 +977,7 @@
         "crosspoint-plugin",
         "ebook"
       ],
-      "score": 753.71,
+      "score": 753.68,
       "is_new": true
     },
     {
@@ -990,7 +990,7 @@
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 42713,
+      "stars": 42714,
       "stars_period": null,
       "stars_per_day": 27.0,
       "points": null,
@@ -1003,7 +1003,7 @@
         "aria2",
         "baidu"
       ],
-      "score": 563.66,
+      "score": 563.65,
       "is_new": true
     },
     {
@@ -1029,7 +1029,7 @@
         "onedrive",
         "solidjs"
       ],
-      "score": 529.06,
+      "score": 529.04,
       "is_new": true
     },
     {
@@ -1055,7 +1055,7 @@
         "compose-multiplatform",
         "desktop"
       ],
-      "score": 503.38,
+      "score": 503.36,
       "is_new": true
     },
     {
@@ -1081,7 +1081,7 @@
         "bt",
         "cross-platform"
       ],
-      "score": 502.91,
+      "score": 502.89,
       "is_new": true
     },
     {
@@ -1107,7 +1107,7 @@
         "dubbing",
         "image-generation"
       ],
-      "score": 498.28,
+      "score": 498.26,
       "is_new": true
     },
     {
@@ -1133,7 +1133,7 @@
         "electron",
         "linux"
       ],
-      "score": 497.01,
+      "score": 496.99,
       "is_new": true
     },
     {
@@ -1159,7 +1159,7 @@
         "file-upload-server",
         "ftp-server"
       ],
-      "score": 447.26,
+      "score": 447.24,
       "is_new": true
     },
     {
@@ -1185,7 +1185,7 @@
         "movie-web-app",
         "reels"
       ],
-      "score": 18996.9,
+      "score": 18993.91,
       "is_new": true
     },
     {
@@ -1211,7 +1211,7 @@
         "cloud-drive-search",
         "free"
       ],
-      "score": 1847.73,
+      "score": 1847.62,
       "is_new": true
     },
     {
@@ -1224,7 +1224,7 @@
       "category": "media",
       "source": "GitHub Search",
       "language": "TypeScript",
-      "stars": 146002,
+      "stars": 146003,
       "stars_period": null,
       "stars_per_day": 49.6,
       "points": null,
@@ -1237,7 +1237,7 @@
         "streams",
         "tv"
       ],
-      "score": 1045.31,
+      "score": 1045.28,
       "is_new": true
     },
     {
@@ -1250,7 +1250,7 @@
       "category": "media",
       "source": "GitHub Search",
       "language": "TypeScript",
-      "stars": 14164,
+      "stars": 14165,
       "stars_period": null,
       "stars_per_day": 37.9,
       "points": null,
@@ -1263,7 +1263,7 @@
         "navidrome-client",
         "player"
       ],
-      "score": 805.93,
+      "score": 805.94,
       "is_new": true
     },
     {
@@ -1288,7 +1288,7 @@
         "hacktoberfest",
         "jellyfin"
       ],
-      "score": 512.46,
+      "score": 512.44,
       "is_new": true
     },
     {
@@ -1301,7 +1301,7 @@
       "category": "media",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 29093,
+      "stars": 29094,
       "stars_period": null,
       "stars_per_day": 19.6,
       "points": null,
@@ -1314,7 +1314,7 @@
         "iptv",
         "ipv6"
       ],
-      "score": 486.89,
+      "score": 486.88,
       "is_new": true
     },
     {
@@ -1340,7 +1340,7 @@
         "css",
         "javascript"
       ],
-      "score": 462.0,
+      "score": 461.98,
       "is_new": true
     },
     {
@@ -1364,7 +1364,7 @@
         "music",
         "music-player"
       ],
-      "score": 408.41,
+      "score": 408.39,
       "is_new": true
     },
     {
@@ -1390,7 +1390,7 @@
         "javascript",
         "jellyfin"
       ],
-      "score": 402.51,
+      "score": 402.49,
       "is_new": true
     },
     {
@@ -1403,7 +1403,7 @@
       "category": "media",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 26476,
+      "stars": 26477,
       "stars_period": null,
       "stars_per_day": 25.5,
       "points": null,
@@ -1416,7 +1416,7 @@
         "iptv",
         "iptv-api"
       ],
-      "score": 394.84,
+      "score": 394.86,
       "is_new": true
     },
     {
@@ -1429,7 +1429,7 @@
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 63619,
+      "stars": 63620,
       "stars_period": null,
       "stars_per_day": 1245.1,
       "points": null,
@@ -1442,7 +1442,7 @@
         "android-tv-launcher",
         "apple-tv"
       ],
-      "score": 54450.18,
+      "score": 54444.24,
       "is_new": true
     },
     {
@@ -1455,7 +1455,7 @@
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 159630,
+      "stars": 159631,
       "stars_period": null,
       "stars_per_day": 325.9,
       "points": null,
@@ -1468,7 +1468,7 @@
         "deepseek-harness",
         "desktop-app"
       ],
-      "score": 6008.13,
+      "score": 6007.89,
       "is_new": true
     },
     {
@@ -1494,7 +1494,7 @@
         "cleaner",
         "cleanmymac"
       ],
-      "score": 3313.52,
+      "score": 3313.92,
       "is_new": true
     },
     {
@@ -1520,7 +1520,7 @@
         "linux",
         "mac"
       ],
-      "score": 2791.75,
+      "score": 2791.63,
       "is_new": true
     },
     {
@@ -1546,7 +1546,7 @@
         "database",
         "database-client"
       ],
-      "score": 2774.16,
+      "score": 2774.0,
       "is_new": true
     },
     {
@@ -1572,7 +1572,7 @@
         "desktop",
         "llm"
       ],
-      "score": 2610.39,
+      "score": 2610.25,
       "is_new": true
     },
     {
@@ -1585,7 +1585,7 @@
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 23625,
+      "stars": 23626,
       "stars_period": null,
       "stars_per_day": 136.1,
       "points": null,
@@ -1598,7 +1598,7 @@
         "hyperframes",
         "launch-video"
       ],
-      "score": 2096.47,
+      "score": 2096.33,
       "is_new": true
     },
     {
@@ -1621,7 +1621,7 @@
         "account-manager",
         "antigravity"
       ],
-      "score": 1807.34,
+      "score": 1807.25,
       "is_new": true
     },
     {
@@ -1641,7 +1641,7 @@
       "created_at": "2026-02-14",
       "updated_at": "2026-12-07",
       "tags": [],
-      "score": 1386.8,
+      "score": 1386.73,
       "is_new": true
     },
     {
@@ -1654,7 +1654,7 @@
       "category": "desktop",
       "source": "GitHub Search",
       "language": "",
-      "stars": 28582,
+      "stars": 28583,
       "stars_period": null,
       "stars_per_day": 101.9,
       "points": null,
@@ -1667,7 +1667,7 @@
         "claude-code-marketplace",
         "claude-code-plugins"
       ],
-      "score": 1345.51,
+      "score": 1345.46,
       "is_new": true
     },
     {
@@ -1680,9 +1680,9 @@
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 11965,
+      "stars": 11967,
       "stars_period": null,
-      "stars_per_day": 2556.6,
+      "stars_per_day": 2555.1,
       "points": null,
       "created_at": "2026-12-02",
       "updated_at": "2026-12-07",
@@ -1693,7 +1693,7 @@
         "cad",
         "gltf"
       ],
-      "score": 135767.33,
+      "score": 135680.46,
       "is_new": true
     },
     {
@@ -1706,9 +1706,9 @@
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 14809,
+      "stars": 14810,
       "stars_period": null,
-      "stars_per_day": 707.6,
+      "stars_per_day": 707.5,
       "points": null,
       "created_at": "2026-11-16",
       "updated_at": "2026-12-07",
@@ -1719,7 +1719,7 @@
         "code-migration",
         "codex"
       ],
-      "score": 35591.7,
+      "score": 35589.35,
       "is_new": true
     },
     {
@@ -1732,9 +1732,9 @@
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Go",
-      "stars": 33738,
+      "stars": 33742,
       "stars_period": null,
-      "stars_per_day": 566.5,
+      "stars_per_day": 566.6,
       "points": null,
       "created_at": "2026-10-08",
       "updated_at": "2026-12-07",
@@ -1745,7 +1745,7 @@
         "autonomous-agents",
         "bug-bounty"
       ],
-      "score": 24160.05,
+      "score": 24160.11,
       "is_new": true
     },
     {
@@ -1758,7 +1758,7 @@
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 206256,
+      "stars": 206257,
       "stars_period": null,
       "stars_per_day": 1156.1,
       "points": null,
@@ -1771,7 +1771,7 @@
         "claude-code",
         "claude-code-plugin"
       ],
-      "score": 17707.26,
+      "score": 17705.47,
       "is_new": true
     },
     {
@@ -1784,7 +1784,7 @@
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 20250,
+      "stars": 20251,
       "stars_period": null,
       "stars_per_day": 333.9,
       "points": null,
@@ -1797,7 +1797,7 @@
         "egui",
         "mcp"
       ],
-      "score": 14279.79,
+      "score": 14280.9,
       "is_new": true
     },
     {
@@ -1823,7 +1823,7 @@
         "automation",
         "jetpack-compose"
       ],
-      "score": 13227.95,
+      "score": 13226.05,
       "is_new": true
     },
     {
@@ -1836,9 +1836,9 @@
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 10245,
+      "stars": 10248,
       "stars_period": null,
-      "stars_per_day": 260.5,
+      "stars_per_day": 260.6,
       "points": null,
       "created_at": "2026-10-29",
       "updated_at": "2026-12-07",
@@ -1849,7 +1849,7 @@
         "ai-agents",
         "ai-workflows"
       ],
-      "score": 12326.26,
+      "score": 12328.03,
       "is_new": true
     },
     {
@@ -1862,7 +1862,7 @@
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "TypeScript",
-      "stars": 32657,
+      "stars": 32658,
       "stars_period": null,
       "stars_per_day": 250.0,
       "points": null,
@@ -1875,7 +1875,7 @@
         "ai-video",
         "compiler"
       ],
-      "score": 7174.15,
+      "score": 7173.71,
       "is_new": true
     },
     {
@@ -1901,7 +1901,7 @@
         "daily-digest",
         "docker-compose"
       ],
-      "score": 7126.85,
+      "score": 7126.09,
       "is_new": true
     },
     {
@@ -1927,7 +1927,7 @@
         "coding-agents",
         "html"
       ],
-      "score": 7001.62,
+      "score": 7009.81,
       "is_new": true
     },
     {
@@ -1947,7 +1947,7 @@
       "created_at": "2026-05-31",
       "updated_at": "2026-12-02",
       "tags": [],
-      "score": 8768.24,
+      "score": 8767.71,
       "is_new": true
     },
     {
@@ -1967,7 +1967,7 @@
       "created_at": "2026-01-13",
       "updated_at": "2026-12-07",
       "tags": [],
-      "score": 3405.81,
+      "score": 3405.68,
       "is_new": true
     },
     {
@@ -1993,7 +1993,7 @@
         "chatbot",
         "chatops"
       ],
-      "score": 3087.26,
+      "score": 3087.1,
       "is_new": true
     },
     {
@@ -2006,7 +2006,7 @@
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Svelte",
-      "stars": 160426,
+      "stars": 160427,
       "stars_period": null,
       "stars_per_day": 138.6,
       "points": null,
@@ -2019,7 +2019,7 @@
         "llm-webui",
         "llms"
       ],
-      "score": 2649.8,
+      "score": 2649.7,
       "is_new": true
     },
     {
@@ -2045,7 +2045,7 @@
         "ai",
         "ai-agent-builder"
       ],
-      "score": 2646.98,
+      "score": 2646.87,
       "is_new": true
     },
     {
@@ -2058,7 +2058,7 @@
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "MDX",
-      "stars": 179398,
+      "stars": 179399,
       "stars_period": null,
       "stars_per_day": 122.6,
       "points": null,
@@ -2071,7 +2071,7 @@
         "chatgpt",
         "chatgpt-prompts"
       ],
-      "score": 2361.28,
+      "score": 2361.2,
       "is_new": true
     },
     {
@@ -2097,7 +2097,7 @@
         "agentic-workflow",
         "ai"
       ],
-      "score": 2347.83,
+      "score": 2347.74,
       "is_new": true
     },
     {
@@ -2110,7 +2110,7 @@
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 88597,
+      "stars": 88598,
       "stars_period": null,
       "stars_per_day": 94.0,
       "points": null,
@@ -2123,7 +2123,7 @@
         "crawler",
         "data-extraction"
       ],
-      "score": 1698.94,
+      "score": 1698.88,
       "is_new": true
     },
     {
@@ -2136,7 +2136,7 @@
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "",
-      "stars": 343951,
+      "stars": 343952,
       "stars_period": null,
       "stars_per_day": 81.8,
       "points": null,
@@ -2149,7 +2149,7 @@
         "free-software",
         "hosting"
       ],
-      "score": 1620.45,
+      "score": 1620.39,
       "is_new": true
     },
     {
@@ -2175,7 +2175,329 @@
         "cli",
         "data-flow"
       ],
-      "score": 1569.34,
+      "score": 1569.35,
+      "is_new": true
+    },
+    {
+      "id": "github:ewenquim/entropy",
+      "title": "Entropy",
+      "url": "https://github.com/EwenQuim/entropy",
+      "repo_url": "https://github.com/EwenQuim/entropy",
+      "releases_url": "https://github.com/EwenQuim/entropy/releases",
+      "description": "一个命令行工具，可以扫描代码库，找出其中熵值高的行，通常代表该行写入了密码。",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 85.0,
+      "is_new": true
+    },
+    {
+      "id": "github:xautlx/doti-kids-router",
+      "title": "一点守护",
+      "url": "https://github.com/xautlx/doti-kids-router",
+      "repo_url": "https://github.com/xautlx/doti-kids-router",
+      "releases_url": "https://github.com/xautlx/doti-kids-router/releases",
+      "description": "Openwrt 路由器系统的插件，用来管理孩子的上网时间，到点只限速不断网，家长用微信小程序进行管理。（[@xautlx](https://github.com/ruanyf/weekly/issues/13804) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 84.0,
+      "is_new": true
+    },
+    {
+      "id": "github:eveningwater/ew-color-picker",
+      "title": "ew-color-picker",
+      "url": "https://github.com/eveningwater/ew-color-picker",
+      "repo_url": "https://github.com/eveningwater/ew-color-picker",
+      "releases_url": "https://github.com/eveningwater/ew-color-picker/releases",
+      "description": "一个插件式的颜色选择器，用于 Web 应用。（[@eveningwater](https://github.com/ruanyf/weekly/issues/13836) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 83.0,
+      "is_new": true
+    },
+    {
+      "id": "url:https://appscreenmark.mioking.com/zh",
+      "title": "AppScreenMark",
+      "url": "https://appscreenmark.mioking.com/zh",
+      "repo_url": "",
+      "releases_url": "",
+      "description": "免费的网页工具，为 App 制作应用商店的截图，提供多套模板。（[@Sarry16108](https://github.com/ruanyf/weekly/issues/13883) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 82.0,
+      "is_new": true
+    },
+    {
+      "id": "github:montagesubs/subtitle-translator",
+      "title": "蒙太奇字幕翻译器",
+      "url": "https://github.com/MontageSubs/subtitle-translator",
+      "repo_url": "https://github.com/MontageSubs/subtitle-translator",
+      "releases_url": "https://github.com/MontageSubs/subtitle-translator/releases",
+      "description": "开源的线字幕翻译工具，采用神经机器翻译（NMT），前端部署在 GitHub Pages，后端运行在 Cloudflare Workers。（[@mtsubs](https://github.com/ruanyf/weekly/issues/13971) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 81.0,
+      "is_new": true
+    },
+    {
+      "id": "github:dexterchock/101movies",
+      "title": "101Movies",
+      "url": "https://github.com/dexterchock/101movies",
+      "repo_url": "https://github.com/dexterchock/101movies",
+      "releases_url": "https://github.com/dexterchock/101movies/releases",
+      "description": "开源免费、无广告的在线影视站和 Web 播放器，支持电影、剧集和动漫。（[@dexterchock](https://github.com/ruanyf/weekly/issues/13972) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 80.0,
+      "is_new": true
+    },
+    {
+      "id": "github:diegobruegger-prog/cablepeek",
+      "title": "CablePeek",
+      "url": "https://github.com/diegobruegger-prog/cablepeek",
+      "repo_url": "https://github.com/diegobruegger-prog/cablepeek",
+      "releases_url": "https://github.com/diegobruegger-prog/cablepeek/releases",
+      "description": "开源的 Mac 应用，电脑插入 USB-C 设备后，在端口旁边的屏幕上显示该设备的速度或充电功率。（[@diegobruegger-prog](https://github.com/ruanyf/weekly/issues/13968) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 79.0,
+      "is_new": true
+    },
+    {
+      "id": "github:ray-lea/argus",
+      "title": "Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "repo_url": "https://github.com/Ray-lea/Argus",
+      "releases_url": "https://github.com/Ray-lea/Argus/releases",
+      "description": "Rust 语言编写的 Windows 任务管理器，目标是轻量和快响应，所有能力整合进一个窗口。（[@Ray-lea](https://github.com/ruanyf/weekly/issues/13988) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 78.0,
+      "is_new": true
+    },
+    {
+      "id": "github:lingyichen-ai/huiyi",
+      "title": "会译 HuiYi",
+      "url": "https://github.com/LingyiChen-AI/huiyi",
+      "repo_url": "https://github.com/LingyiChen-AI/huiyi",
+      "releases_url": "https://github.com/LingyiChen-AI/huiyi/releases",
+      "description": "Windows 和 Android 的本地 AI 会议助手，支持语音识别、声纹分人、实施翻译，可以按声音区分不同发言人。（[@LingyiChen-AI](https://github.com/ruanyf/weekly/issues/13991) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 77.0,
+      "is_new": true
+    },
+    {
+      "id": "github:oodzchen/rime-desktop",
+      "title": "裘钟",
+      "url": "https://github.com/oodzchen/rime-desktop",
+      "repo_url": "https://github.com/oodzchen/rime-desktop",
+      "releases_url": "https://github.com/oodzchen/rime-desktop/releases",
+      "description": "（Rime Desktop） 跨平台的 Rime 输入法桌面配置工具，可视化管理 Rime 输入法。（[@oodzchen](https://github.com/ruanyf/weekly/issues/14025) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 76.0,
+      "is_new": true
+    },
+    {
+      "id": "github:domcyrus/rustnet",
+      "title": "RustNet",
+      "url": "https://github.com/domcyrus/rustnet",
+      "repo_url": "https://github.com/domcyrus/rustnet",
+      "releases_url": "https://github.com/domcyrus/rustnet/releases",
+      "description": "跨平台的终端工具，实时网络监控，查看哪些进程正在联网。（[@domcyrus](https://github.com/ruanyf/weekly/issues/14138) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "工具"
+      ],
+      "score": 75.0,
+      "is_new": true
+    },
+    {
+      "id": "github:l0k1ngg/how-to-train-your-gpt-zh",
+      "title": "从零训练你的 GPT",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "repo_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "releases_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh/releases",
+      "description": "英文仓库“[How to Train Your GPT](https://github.com/l0K1ngg/how-to-train-your-gpt-zh)”的中文版，教你从零开始搭建、训练并运行一个现代语言模型。（[@l0K1ngg](https://github.com/ruanyf/weekly/issues/14102) 投稿）",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "资源"
+      ],
+      "score": 74.0,
+      "is_new": true
+    },
+    {
+      "id": "url:https://tenochtitlan.thomaskole.nl/index.html",
+      "title": "3D 特诺奇蒂特兰",
+      "url": "https://tenochtitlan.thomaskole.nl/index.html",
+      "repo_url": "",
+      "releases_url": "",
+      "description": "阿兹特克帝国的首都——特诺奇蒂特兰——曾经是世界最大的城市之一，有500万居民。它的位置就是今天的墨西哥城。 这个项目对特诺奇蒂特兰进行 3D 重建。",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "资源"
+      ],
+      "score": 73.0,
+      "is_new": true
+    },
+    {
+      "id": "github:2dgd-f0th/2dgd_f0th",
+      "title": "2D 游戏开发入门",
+      "url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
+      "repo_url": "https://github.com/2DGD-F0TH/2DGD_F0TH",
+      "releases_url": "https://github.com/2DGD-F0TH/2DGD_F0TH/releases",
+      "description": "（2D Game Development: From Zero To Hero） 一本开源的英文电子书，介绍如何开发一个 2D 游戏，有各种编程语言的版本（伪代码、Python、C++、JavaScript、Lua）。",
+      "category": "external",
+      "source": "阮一峰周刊",
+      "language": "",
+      "stars": null,
+      "stars_period": null,
+      "stars_per_day": null,
+      "points": null,
+      "created_at": "",
+      "updated_at": "",
+      "tags": [
+        "第422期",
+        "资源"
+      ],
+      "score": 72.0,
       "is_new": true
     },
     {
@@ -2865,13 +3187,13 @@
       "stars": null,
       "stars_period": null,
       "stars_per_day": null,
-      "points": 16,
+      "points": 17,
       "created_at": "2026-12-07",
       "updated_at": "",
       "tags": [
         "分享创造"
       ],
-      "score": 85.0,
+      "score": 86.0,
       "is_new": true
     },
     {
@@ -3034,7 +3356,7 @@
       "url": "https://www.appinn.com/dew-browser/",
       "repo_url": "",
       "releases_url": "",
-      "description": "2026 年 12 月 22 日，Arc 浏览器将正式关闭。 这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。 感谢 @yfzhe 的推荐。 Dew 浏览器 由前 SigmaOS 联合创始人开发的全新浏览器 Dew，赶在 Arc 关闭之前发布了。它拥有类似 Arc",
+      "description": "2026 年 12 月 22 日，Arc 浏览器将正式关闭。 这款被用户冠以营销浏览器，但又有许多用户舍不得其功能的争议产品，又迎来了新替代品。 感谢 @yfzhe 的推荐。 Dew 浏览器 由前 S",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3054,7 +3376,7 @@
       "url": "https://www.appinn.com/bilibili-sponsorblock-bilijump-ai-shutdown/",
       "repo_url": "",
       "releases_url": "",
-      "description": "近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。 B 站空降助手（BilibiliSponsorBlock） 小众软件介绍过这款插件：Bilibil",
+      "description": "近日，B 站两款可以自动跳过 UP 主恰饭广告的开源浏览器扩展，相继因合规问题删库、下架： 两款工具分别采用用户众包和 AI 自动识别的方式，实现了同一个功能：自动跳过 UP 主植入视频中的商业广告。",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3074,7 +3396,7 @@
       "url": "https://www.appinn.com/peanuts-native/",
       "repo_url": "",
       "releases_url": "",
-      "description": "在 S2Arm – 在安卓手机上，原生运行 Switch 游戏的评论中，L 同学推荐了另外一个项目：Peanuts Native，最大区别就是无需电脑，直接在手机上将 Switch 游戏转换成 Android 应用。@Appinn 昨天，小众软件介绍了可以在安卓、iOS、macOS 上原生运行 Sw",
+      "description": "在 S2Arm – 在安卓手机上，原生运行 Switch 游戏的评论中，L 同学推荐了另外一个项目：Peanuts Native，最大区别就是无需电脑，直接在手机上将 Switch 游戏转换成 And",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3094,7 +3416,7 @@
       "url": "https://www.appinn.com/openssh-post-quantum-mldsa87/",
       "repo_url": "",
       "releases_url": "",
-      "description": "后量子算法的普及，终于动起来了。 12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的 SSH 证书类型。 前几天，青小蛙刚刚介绍了如何在 macOS、Windows 中为 SSH 连接",
+      "description": "后量子算法的普及，终于动起来了。 12 月 5 日，OpenSSH 在最近的开发版本代码提交中新增了一种更高安全等级的后量子混合数字签名算法：ML-DSA-87 + ECDSA P-384，以及对应的",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3114,7 +3436,7 @@
       "url": "https://www.appinn.com/faxian-top10-2649/",
       "repo_url": "",
       "releases_url": "",
-      "description": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ nekodrop 链接：https://meta.appinn.net/t/97558 适用平台：Windows 一句话描述：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常",
+      "description": "最近10日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ nekodrop 链接：https://meta.appinn.net/t/97558 适用平台：Window",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3134,7 +3456,7 @@
       "url": "https://www.appinn.com/s2arm/",
       "repo_url": "",
       "releases_url": "",
-      "description": "S2Arm 是一款免费、开源的 Switch 游戏自动移植工具，它可以帮你把 Switch 里的游戏，重新编译为 iOS、安卓游戏。@Appinn 注意：S2Arm 本身是一个启动器，游戏需要自己从 Switch 里提取。 原生运行 Switch 游戏 与此前的工具类似： S2Arm 也是原生编译工",
+      "description": "S2Arm 是一款免费、开源的 Switch 游戏自动移植工具，它可以帮你把 Switch 里的游戏，重新编译为 iOS、安卓游戏。@Appinn 注意：S2Arm 本身是一个启动器，游戏需要自己从",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3154,7 +3476,7 @@
       "url": "https://www.appinn.com/douyin-cli-47-to-9/",
       "repo_url": "",
       "releases_url": "",
-      "description": "12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历史和点赞记录，还能管理 AI 分身。 第二天，更新后的 1.0.12 只剩 9 条公开命令，净少了",
+      "description": "12 月 3 日，抖音开放平台宣布推出官方 CLI，让 AI Agent 能过操作你的抖音账号。 早期版本一口气列出了 47 条命令，包括搜索全站视频和用户、上传和发布作品、读取和回复评论、查看观看历",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3174,7 +3496,7 @@
       "url": "https://www.appinn.com/openai-anthropic-ai-cryptography-weaknesses/",
       "repo_url": "",
       "releases_url": "",
-      "description": "12 月 5 日，OpenAI、Anthropic 再次罕见地发布了一份联合声明： 这两家 AI 公司正式承认：在测试尚未发布的 AI 模型时，分别发现了保护互联网安全的密码学弱点。 这些弱点存在于底层数学中，而且一直存在，只是以前没有被发现。 我们每天使用的网上银行、手机支付、加密聊天、HTTPS",
+      "description": "12 月 5 日，OpenAI、Anthropic 再次罕见地发布了一份联合声明： 这两家 AI 公司正式承认：在测试尚未发布的 AI 模型时，分别发现了保护互联网安全的密码学弱点。 这些弱点存在于底",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3194,7 +3516,7 @@
       "url": "https://www.appinn.com/ai-post-quantum-cryptography/",
       "repo_url": "",
       "releases_url": "",
-      "description": "12 月 5 日更新：P-256 疑似被破解 密码学家 Bruce Schneier 在博客里补充说，一位他认为可靠的消息人士告诉他，椭圆曲线 P-256（secp256r1）已被破解。Schneier 同时表示，他自己也不知道细节。Schneier 原文 密码学里说的「破解」，可能只是找到了比预期",
+      "description": "12 月 5 日更新：P-256 疑似被破解 密码学家 Bruce Schneier 在博客里补充说，一位他认为可靠的消息人士告诉他，椭圆曲线 P-256（secp256r1）已被破解。Schneie",
       "category": "external",
       "source": "小众软件",
       "language": "",
@@ -3214,7 +3536,7 @@
       "url": "https://www.appinn.com/chrome-distrust-ecdsa-p256-certificates/",
       "repo_url": "",
       "releases_url": "",
-      "description": "新时代来的就是快，昨天才语焉不详的说 AI 破解了什么，但又没说破解了什么。 仅仅过去一天，Google Chrome 就开始动手了。 12 月 3 日，Google 发布公告，宣布从 2027 年 3 月 15 日起，Chrome 将停止信任使用 ECDSA P-256 密钥的 CA（证书颁发机构",
+      "description": "新时代来的就是快，昨天才语焉不详的说 AI 破解了什么，但又没说破解了什么。 仅仅过去一天，Google Chrome 就开始动手了。 12 月 3 日，Google 发布公告，宣布从 2027 年",
       "category": "external",
       "source": "小众软件",
       "language": "",
