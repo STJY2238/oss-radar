@@ -1,0 +1,95 @@
+{
+  "site_title": "OSS Radar · 开源宝藏软件雷达",
+  "timezone_offset_hours": 8,
+  "history_retention_days": 180,
+  "new_badge_days": 7,
+  "github": {
+    "trending_enabled": true,
+    "trending_limit": 20,
+    "global_fast_rising": {
+      "new_repos_days": 14,
+      "new_repos_min_stars": 100,
+      "limit": 12,
+      "rockets_days": 90,
+      "rockets_min_stars": 500,
+      "rockets_pushed_days": 14,
+      "rockets_limit": 12
+    },
+    "categories": [
+      {
+        "id": "cloud_download",
+        "name": "网盘与下载工具",
+        "emoji": "☁️",
+        "description": "多线程下载器、WebDAV、网盘挂载、跨端文件传输",
+        "query_terms": "downloader OR webdav OR netdisk OR aria2 OR \"file transfer\" in:name,description,topics",
+        "min_stars": 100,
+        "pushed_days": 60,
+        "limit": 10
+      },
+      {
+        "id": "media",
+        "name": "影音与娱乐",
+        "emoji": "🎬",
+        "description": "跨平台播放器、音乐客户端、IPTV、媒体库管理工具",
+        "query_terms": "\"video player\" OR \"media player\" OR \"music player\" OR iptv OR anime OR jellyfin in:name,description,topics",
+        "min_stars": 150,
+        "pushed_days": 60,
+        "limit": 10
+      },
+      {
+        "id": "desktop",
+        "name": "桌面效率与系统增强",
+        "emoji": "🖥️",
+        "description": "Tauri/轻量桌面应用、快捷启动器、剪贴板与 Windows 效率增强",
+        "query_terms": "tauri OR \"desktop app\" OR launcher OR clipboard OR \"windows app\" in:name,description,topics",
+        "min_stars": 200,
+        "pushed_days": 45,
+        "limit": 10
+      },
+      {
+        "id": "ai_dev",
+        "name": "AI 应用与开发提效",
+        "emoji": "🤖",
+        "description": "AI Agent、MCP 工具、LLM 客户端、编程助手与 CLI 神器",
+        "query_terms": "\"ai agent\" OR mcp OR \"llm client\" OR \"coding agent\" OR \"cli tool\" in:name,description,topics",
+        "min_stars": 300,
+        "created_days": 180,
+        "pushed_days": 45,
+        "limit": 10
+      },
+      {
+        "id": "selfhosted",
+        "name": "自托管与极客工具",
+        "emoji": "🏠",
+        "description": "Self-hosted 服务、NAS/Homelab 套件与 Docker 部署方案",
+        "query_terms": "self-hosted OR selfhosted OR homelab OR nas OR \"docker compose\" in:name,description,topics",
+        "min_stars": 200,
+        "pushed_days": 45,
+        "limit": 10
+      }
+    ]
+  },
+  "external_sources": {
+    "ruanyf_weekly": {
+      "enabled": true,
+      "limit": 15
+    },
+    "hellogithub": {
+      "enabled": true,
+      "limit": 15
+    },
+    "show_hn": {
+      "enabled": true,
+      "min_points": 30,
+      "limit": 15
+    },
+    "v2ex_create": {
+      "enabled": true,
+      "limit": 15
+    },
+    "appinn": {
+      "enabled": true,
+      "limit": 12
+    }
+  }
+}

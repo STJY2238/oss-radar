@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSS Radar · 开源宝藏软件雷达</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --bg-elev: #131a26;
+      --bg-card: #161f2e;
+      --bg-pill: #1f2a3d;
+      --border: #263349;
+      --text: #e6edf7;
+      --text-muted: #93a4be;
+      --accent: #4f8cff;
+      --accent-soft: rgba(79, 140, 255, 0.16);
+      --green: #38d399;
+      --green-soft: rgba(56, 211, 153, 0.14);
+      --amber: #f5b942;
+      --amber-soft: rgba(245, 185, 66, 0.16);
+      --danger: #f87171;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f4f6fb;
+      --bg-elev: #ffffff;
+      --bg-card: #ffffff;
+      --bg-pill: #eef2f8;
+      --border: #dce3ee;
+      --text: #162032;
+      --text-muted: #5a6a85;
+      --accent: #2563eb;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --green: #059669;
+      --green-soft: rgba(5, 150, 105, 0.1);
+      --amber: #d97706;
+      --amber-soft: rgba(217, 119, 6, 0.12);
+      --danger: #dc2626;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 20px 18px 48px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      padding: 7px 12px;
+      border-radius: 9px;
+      cursor: pointer;
+      font-size: 0.86rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+
+    .btn:hover { border-color: var(--accent); }
+
+    .btn-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .banner {
+      background: var(--amber-soft);
+      border: 1px solid rgba(245, 185, 66, 0.4);
+      color: var(--text);
+      padding: 10px 14px;
+      border-radius: 10px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+    }
+
+    .banner.hidden { display: none; }
+
+    .sticky-bar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--bg);
+      padding: 10px 0 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .controls-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .search-input {
+      flex: 1 1 260px;
+      padding: 9px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-size: 0.92rem;
+      outline: none;
+    }
+
+    .search-input:focus { border-color: var(--accent); }
+
+    .select-input {
+      padding: 8px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    .tabs-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      color: var(--text-muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.84rem;
+      transition: all 0.15s;
+    }
+
+    .tab-btn:hover { color: var(--text); border-color: var(--accent); }
+
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .stats-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s, border-color 0.15s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .card-title-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .card-title {
+      color: var(--text);
+      font-weight: 650;
+      font-size: 1rem;
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    .card-title:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .fav-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--bg-pill);
+      color: var(--text-muted);
+      border-radius: 8px;
+      padding: 4px 9px;
+      font-size: 0.8rem;
+      cursor: pointer;
+    }
+
+    .fav-btn.faved {
+      color: var(--amber);
+      border-color: rgba(245, 185, 66, 0.5);
+      background: var(--amber-soft);
+      font-weight: 600;
+    }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .pill {
+      font-size: 0.76rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg-pill);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    .pill-new {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: rgba(56, 211, 153, 0.35);
+      font-weight: 700;
+    }
+
+    .pill-hot {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border-color: rgba(245, 185, 66, 0.35);
+      font-weight: 600;
+    }
+
+    .card-desc {
+      margin: 0;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+    }
+
+    .metrics {
+      color: var(--text-muted);
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .card-links {
+      display: flex;
+      gap: 10px;
+    }
+
+    .card-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .card-links a:hover { text-decoration: underline; }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 44px 20px;
+      border: 1px dashed var(--border);
+      border-radius: 14px;
+      color: var(--text-muted);
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+
+    details summary { cursor: pointer; font-weight: 600; }
+
+    .health-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .health-badge {
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      font-size: 0.8rem;
+    }
+
+    .health-ok { border-color: rgba(56, 211, 153, 0.4); color: var(--green); }
+    .health-err { border-color: rgba(248, 113, 113, 0.4); color: var(--danger); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1 id="site-title">🛰️ OSS Radar · 开源宝藏软件雷达</h1>
+        <p id="meta-line">正在加载最新聚合数据…</p>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="btn" type="button">☀️ 切换主题</button>
+      </div>
+    </header>
+
+    <div id="demo-banner" class="banner hidden">
+      当前展示的是<strong>离线示例数据（Demo Mode）</strong>。推送至 GitHub 并运行一次 GitHub Actions 后，将自动切换为每日实时聚合数据。
+    </div>
+
+    <div id="error-banner" class="banner hidden"></div>
+
+    <section class="sticky-bar">
+      <div class="controls-row">
+        <input id="search-input" class="search-input" type="search" placeholder="搜索项目名称、简介、语言、标签或来源（例如：tauri / webdav / 播放器）…" />
+        <button id="new-only-btn" class="btn" type="button">🆕 仅看新发现</button>
+        <select id="sort-select" class="select-input" aria-label="排序方式">
+          <option value="score">默认综合热度</option>
+          <option value="stars">总 Star 降序</option>
+          <option value="velocity">日均增速降序</option>
+          <option value="updated">最新更新</option>
+        </select>
+      </div>
+      <div id="tabs-row" class="tabs-row"></div>
+    </section>
+
+    <div class="stats-line">
+      <span id="result-count">共 0 项</span>
+      <span>收藏列表保存在当前浏览器本地（localStorage）</span>
+    </div>
+
+    <main id="cards-grid" class="grid"></main>
+
+    <footer>
+      <details>
+        <summary>📡 数据源抓取状态</summary>
+        <div id="health-list" class="health-list"></div>
+      </details>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const FAV_KEY = "oss_radar_favorites_v1";
+      const THEME_KEY = "oss_radar_theme_v1";
+
+      const TABS = [
+        { id: "all", label: "全部" },
+        { id: "hot_group", label: "🔥 趋势黑马" },
+        { id: "cloud_download", label: "☁️ 网盘与下载" },
+        { id: "media", label: "🎬 影音与娱乐" },
+        { id: "desktop", label: "🖥️ 桌面效率" },
+        { id: "ai_dev", label: "🤖 AI与开发" },
+        { id: "selfhosted", label: "🏠 自托管极客" },
+        { id: "external", label: "📡 站外精选" },
+        { id: "favorites", label: "⭐ 我的收藏" }
+      ];
+
+      const state = {
+        items: [],
+        sourcesStatus: [],
+        activeTab: "all",
+        search: "",
+        newOnly: false,
+        sortBy: "score",
+        favorites: loadFavorites()
+      };
+
+      const els = {
+        siteTitle: document.getElementById("site-title"),
+        metaLine: document.getElementById("meta-line"),
+        demoBanner: document.getElementById("demo-banner"),
+        errorBanner: document.getElementById("error-banner"),
+        searchInput: document.getElementById("search-input"),
+        newOnlyBtn: document.getElementById("new-only-btn"),
+        sortSelect: document.getElementById("sort-select"),
+        tabsRow: document.getElementById("tabs-row"),
+        resultCount: document.getElementById("result-count"),
+        cardsGrid: document.getElementById("cards-grid"),
+        healthList: document.getElementById("health-list"),
+        themeToggle: document.getElementById("theme-toggle")
+      };
+
+      function loadFavorites() {
+        try {
+          const raw = localStorage.getItem(FAV_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return new Set(Array.isArray(parsed) ? parsed : []);
+        } catch (e) {
+          return new Set();
+        }
+      }
+
+      function saveFavorites() {
+        try {
+          localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(state.favorites)));
+        } catch (e) {
+          /* ignore storage quota error */
+        }
+      }
+
+      function safeUrl(raw) {
+        if (typeof raw !== "string") return "";
+        const trimmed = raw.trim();
+        if (trimmed.startsWith("https://") || trimmed.startsWith("http://")) {
+          return trimmed;
+        }
+        return "";
+      }
+
+      function formatStars(n) {
+        if (typeof n !== "number" || !Number.isFinite(n)) return "";
+        if (n >= 1000) return (n / 1000).toFixed(n >= 100000 ? 0 : 1) + "k";
+        return String(n);
+      }
+
+      function applyTheme(theme) {
+        document.documentElement.setAttribute("data-theme", theme);
+        els.themeToggle.textContent = theme === "light" ? "🌙 暗色模式" : "☀️ 亮色模式";
+        try {
+          localStorage.setItem(THEME_KEY, theme);
+        } catch (e) {}
+      }
+
+      function initTheme() {
+        let saved = "dark";
+        try {
+          saved = localStorage.getItem(THEME_KEY) || "dark";
+        } catch (e) {}
+        applyTheme(saved === "light" ? "light" : "dark");
+        els.themeToggle.addEventListener("click", function () {
+          const cur = document.documentElement.getAttribute("data-theme");
+          applyTheme(cur === "light" ? "dark" : "light");
+        });
+      }
+
+      function renderTabs() {
+        els.tabsRow.replaceChildren();
+        TABS.forEach(function (tab) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "tab-btn" + (state.activeTab === tab.id ? " active" : "");
+          if (tab.id === "favorites") {
+            btn.textContent = tab.label + " (" + state.favorites.size + ")";
+          } else {
+            btn.textContent = tab.label;
+          }
+          btn.addEventListener("click", function () {
+            state.activeTab = tab.id;
+            renderTabs();
+            renderCards();
+          });
+          els.tabsRow.appendChild(btn);
+        });
+      }
+
+      function getFilteredItems() {
+        const q = state.search.trim().toLowerCase();
+        const filtered = state.items.filter(function (item) {
+          if (state.activeTab === "favorites") {
+            if (!state.favorites.has(item.id)) return false;
+          } else if (state.activeTab === "hot_group") {
+            if (item.category !== "trending" && item.category !== "fast_rising") return false;
+          } else if (state.activeTab !== "all") {
+            if (item.category !== state.activeTab) return false;
+          }
+
+          if (state.newOnly && !item.is_new) return false;
+
+          if (q) {
+            const haystack = [
+              item.title,
+              item.description,
+              item.source,
+              item.language,
+              Array.isArray(item.tags) ? item.tags.join(" ") : ""
+            ]
+              .join(" ")
+              .toLowerCase();
+            if (!haystack.includes(q)) return false;
+          }
+          return true;
+        });
+
+        filtered.sort(function (a, b) {
+          if (state.sortBy === "stars") {
+            return (b.stars || -1) - (a.stars || -1);
+          }
+          if (state.sortBy === "velocity") {
+            return (b.stars_per_day || -1) - (a.stars_per_day || -1);
+          }
+          if (state.sortBy === "updated") {
+            return String(b.updated_at || "").localeCompare(String(a.updated_at || ""));
+          }
+          return (b.score || 0) - (a.score || 0);
+        });
+
+        return filtered;
+      }
+
+      function buildCard(item) {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const top = document.createElement("div");
+        top.className = "card-top";
+
+        const titleWrap = document.createElement("div");
+        titleWrap.className = "card-title-wrap";
+
+        const href = safeUrl(item.url) || safeUrl(item.repo_url);
+        const titleLink = document.createElement("a");
+        titleLink.className = "card-title";
+        titleLink.textContent = item.title || "Untitled";
+        if (href) {
+          titleLink.href = href;
+          titleLink.target = "_blank";
+          titleLink.rel = "noopener noreferrer";
+        }
+        titleWrap.appendChild(titleLink);
+
+        const isFav = state.favorites.has(item.id);
+        const favBtn = document.createElement("button");
+        favBtn.type = "button";
+        favBtn.className = "fav-btn" + (isFav ? " faved" : "");
+        favBtn.textContent = isFav ? "★ 已收藏" : "☆ 收藏";
+        favBtn.addEventListener("click", function () {
+          if (state.favorites.has(item.id)) {
+            state.favorites.delete(item.id);
+          } else {
+            state.favorites.add(item.id);
+          }
+          saveFavorites();
+          renderTabs();
+          renderCards();
+        });
+
+        top.appendChild(titleWrap);
+        top.appendChild(favBtn);
+
+        const pills = document.createElement("div");
+        pills.className = "pills";
+
+        if (item.is_new) {
+          const newPill = document.createElement("span");
+          newPill.className = "pill pill-new";
+          newPill.textContent = "🆕 NEW";
+          pills.appendChild(newPill);
+        }
+
+        if (item.source) {
+          const srcPill = document.createElement("span");
+          srcPill.className = "pill";
+          srcPill.textContent = item.source;
+          pills.appendChild(srcPill);
+        }
+
+        if (item.language) {
+          const langPill = document.createElement("span");
+          langPill.className = "pill";
+          langPill.textContent = item.language;
+          pills.appendChild(langPill);
+        }
+
+        if (typeof item.stars_period === "number" && item.stars_period > 0) {
+          const hotPill = document.createElement("span");
+          hotPill.className = "pill pill-hot";
+          hotPill.textContent = "🔥 +" + formatStars(item.stars_period) + "/周";
+          pills.appendChild(hotPill);
+        } else if (typeof item.stars_per_day === "number" && item.stars_per_day >= 10) {
+          const velPill = document.createElement("span");
+          velPill.className = "pill pill-hot";
+          velPill.textContent = "⚡ " + item.stars_per_day.toFixed(1) + "★/天";
+          pills.appendChild(velPill);
+        }
+
+        const desc = document.createElement("p");
+        desc.className = "card-desc";
+        desc.textContent = item.description || "暂无简介，点击标题查看详情。";
+
+        const footer = document.createElement("div");
+        footer.className = "card-footer";
+
+        const metrics = document.createElement("div");
+        metrics.className = "metrics";
+        if (typeof item.stars === "number") {
+          const starSpan = document.createElement("span");
+          starSpan.textContent = "⭐ " + formatStars(item.stars);
+          metrics.appendChild(starSpan);
+        }
+        if (typeof item.points === "number") {
+          const ptSpan = document.createElement("span");
+          ptSpan.textContent = "💬 " + item.points;
+          metrics.appendChild(ptSpan);
+        }
+        if (item.updated_at) {
+          const dtSpan = document.createElement("span");
+          dtSpan.textContent = item.updated_at;
+          metrics.appendChild(dtSpan);
+        }
+
+        const links = document.createElement("div");
+        links.className = "card-links";
+        const repoUrl = safeUrl(item.repo_url);
+        const relUrl = safeUrl(item.releases_url);
+        if (repoUrl) {
+          const aRepo = document.createElement("a");
+          aRepo.href = repoUrl;
+          aRepo.target = "_blank";
+          aRepo.rel = "noopener noreferrer";
+          aRepo.textContent = "GitHub";
+          links.appendChild(aRepo);
+        }
+        if (relUrl) {
+          const aRel = document.createElement("a");
+          aRel.href = relUrl;
+          aRel.target = "_blank";
+          aRel.rel = "noopener noreferrer";
+          aRel.textContent = "Releases";
+          links.appendChild(aRel);
+        }
+        if (!repoUrl && href) {
+          const aOpen = document.createElement("a");
+          aOpen.href = href;
+          aOpen.target = "_blank";
+          aOpen.rel = "noopener noreferrer";
+          aOpen.textContent = "打开原文";
+          links.appendChild(aOpen);
+        }
+
+        footer.appendChild(metrics);
+        footer.appendChild(links);
+
+        card.appendChild(top);
+        card.appendChild(pills);
+        card.appendChild(desc);
+        card.appendChild(footer);
+        return card;
+      }
+
+      function renderCards() {
+        const list = getFilteredItems();
+        els.resultCount.textContent = "当前显示 " + list.length + " 项（总收录 " + state.items.length + " 项）";
+        els.cardsGrid.replaceChildren();
+
+        if (list.length === 0) {
+          const empty = document.createElement("div");
+          empty.className = "empty-state";
+          empty.textContent = "没有匹配当前筛选条件的项目，试试清空搜索词或切换分类。";
+          els.cardsGrid.appendChild(empty);
+          return;
+        }
+
+        const frag = document.createDocumentFragment();
+        list.forEach(function (item) {
+          frag.appendChild(buildCard(item));
+        });
+        els.cardsGrid.appendChild(frag);
+      }
+
+      function renderHealth() {
+        els.healthList.replaceChildren();
+        state.sourcesStatus.forEach(function (st) {
+          const badge = document.createElement("span");
+          badge.className = "health-badge " + (st.ok ? "health-ok" : "health-err");
+          badge.textContent = (st.ok ? "✅ " : "⚠️ ") + st.name + " (" + (st.count || 0) + ")";
+          els.healthList.appendChild(badge);
+        });
+      }
+
+      async function loadData() {
+        try {
+          const resp = await fetch("./data.json", { cache: "no-store" });
+          if (!resp.ok) {
+            throw new Error("HTTP " + resp.status);
+          }
+          const payload = await resp.json();
+          const meta = payload.meta || {};
+          state.items = Array.isArray(payload.items) ? payload.items : [];
+          state.sourcesStatus = Array.isArray(payload.sources_status) ? payload.sources_status : [];
+
+          if (meta.site_title) {
+            els.siteTitle.textContent = "🛰️ " + meta.site_title;
+            document.title = meta.site_title;
+          }
+          els.metaLine.textContent =
+            "上次更新：" + (meta.updated_at_local || "未知") +
+            " · 新发现 " + (meta.new_items || 0) + " 项";
+
+          if (meta.is_demo) {
+            els.demoBanner.classList.remove("hidden");
+          }
+
+          renderTabs();
+          renderCards();
+          renderHealth();
+        } catch (err) {
+          const isFileProto = window.location.protocol === "file:";
+          els.errorBanner.textContent = isFileProto
+            ? "浏览器出于安全限制不允许直接通过 file:// 读取 data.json。请在仓库根目录运行 `python -m http.server -d docs 8000` 后访问 http://localhost:8000 ，或直接通过 GitHub Pages 访问。"
+            : "加载 data.json 失败：" + (err && err.message ? err.message : String(err));
+          els.errorBanner.classList.remove("hidden");
+          els.metaLine.textContent = "数据加载未完成";
+          renderTabs();
+          renderCards();
+        }
+      }
+
+      els.searchInput.addEventListener("input", function (e) {
+        state.search = e.target.value || "";
+        renderCards();
+      });
+
+      els.newOnlyBtn.addEventListener("click", function () {
+        state.newOnly = !state.newOnly;
+        els.newOnlyBtn.classList.toggle("btn-active", state.newOnly);
+        renderCards();
+      });
+
+      els.sortSelect.addEventListener("change", function (e) {
+        state.sortBy = e.target.value;
+        renderCards();
+      });
+
+      initTheme();
+      renderTabs();
+      loadData();
+    })();
+  </script>
+</body>
+</html>
