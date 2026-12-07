@@ -1,11 +1,16 @@
 {
   "meta": {
     "site_title": "OSS Radar · 开源宝藏软件雷达",
-    "updated_at": "2026-12-07T10:33:30Z",
-    "updated_at_local": "2026-12-07 18:33 UTC+8",
+    "updated_at": "2026-12-07T10:38:48Z",
+    "updated_at_local": "2026-12-07 18:38 UTC+8",
     "is_demo": false,
     "total_items": 147,
-    "new_items": 147
+    "new_items": 147,
+    "translation": {
+      "translated": 111,
+      "cached": 0,
+      "failed": 0
+    }
   },
   "categories": [
     {
@@ -129,6 +134,12 @@
       "ok": true,
       "count": 10,
       "error": ""
+    },
+    {
+      "name": "自动中文翻译",
+      "ok": true,
+      "count": 111,
+      "error": ""
     }
   ],
   "items": [
@@ -160,7 +171,7 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "repo_url": "https://github.com/VoltAgent/awesome-design-md",
       "releases_url": "https://github.com/VoltAgent/awesome-design-md/releases",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description": "由热门品牌设计系统进行的 DESIGN.md 文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "",
@@ -174,7 +185,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "translated": true
     },
     {
       "id": "github:p-e-w/heretic",
@@ -182,7 +195,7 @@
       "url": "https://github.com/p-e-w/heretic",
       "repo_url": "https://github.com/p-e-w/heretic",
       "releases_url": "https://github.com/p-e-w/heretic/releases",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "description": "无需训练的语言模型修改：移除审查、抑制胡言乱语、减少谄媚等",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "Python",
@@ -196,7 +209,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "translated": true
     },
     {
       "id": "github:mvanhorn/last30days-skill",
@@ -204,7 +219,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "repo_url": "https://github.com/mvanhorn/last30days-skill",
       "releases_url": "https://github.com/mvanhorn/last30days-skill/releases",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "description": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "Python",
@@ -218,7 +233,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "translated": true
     },
     {
       "id": "github:zhouxiaoka/autoclip",
@@ -248,7 +265,7 @@
       "url": "https://github.com/stablyai/orca",
       "repo_url": "https://github.com/stablyai/orca",
       "releases_url": "https://github.com/stablyai/orca/releases",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "TypeScript",
@@ -262,7 +279,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "translated": true
     },
     {
       "id": "github:thesysdev/openui",
@@ -270,7 +289,7 @@
       "url": "https://github.com/thesysdev/openui",
       "repo_url": "https://github.com/thesysdev/openui",
       "releases_url": "https://github.com/thesysdev/openui/releases",
-      "description": "The Open Standard for Generative UI",
+      "description": "生成式UI的开放标准",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "TypeScript",
@@ -284,7 +303,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "The Open Standard for Generative UI",
+      "translated": true
     },
     {
       "id": "github:elementalsouls/claude-bughunter",
@@ -292,7 +313,7 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "repo_url": "https://github.com/elementalsouls/Claude-BugHunter",
       "releases_url": "https://github.com/elementalsouls/Claude-BugHunter/releases",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "Python",
@@ -306,7 +327,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "translated": true
     },
     {
       "id": "github:kunkundi/crossdesk",
@@ -336,7 +359,7 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "repo_url": "https://github.com/cathrynlavery/diagram-design",
       "releases_url": "https://github.com/cathrynlavery/diagram-design/releases",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含的 HTML + SVG。无阴影。无Mermaid杂乱。",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "HTML",
@@ -350,7 +373,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "translated": true
     },
     {
       "id": "github:obra/superpowers",
@@ -358,7 +383,7 @@
       "url": "https://github.com/obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
       "releases_url": "https://github.com/obra/superpowers/releases",
-      "description": "An agentic skills framework & software development methodology that works.",
+      "description": "一个行之有效的代理技能框架和软件开发方法。",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "Shell",
@@ -372,7 +397,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "An agentic skills framework & software development methodology that works.",
+      "translated": true
     },
     {
       "id": "github:yc-software/qm",
@@ -380,7 +407,7 @@
       "url": "https://github.com/yc-software/qm",
       "repo_url": "https://github.com/yc-software/qm",
       "releases_url": "https://github.com/yc-software/qm/releases",
-      "description": "Multiplayer agent harness for teams",
+      "description": "适用于团队的多玩家客服代表工具",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "TypeScript",
@@ -394,7 +421,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Multiplayer agent harness for teams",
+      "translated": true
     },
     {
       "id": "github:cursor/plugins",
@@ -402,7 +431,7 @@
       "url": "https://github.com/cursor/plugins",
       "repo_url": "https://github.com/cursor/plugins",
       "releases_url": "https://github.com/cursor/plugins/releases",
-      "description": "Cursor plugin specification and official plugins",
+      "description": "Cursor 插件规范和官方插件",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "TypeScript",
@@ -416,7 +445,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Cursor plugin specification and official plugins",
+      "translated": true
     },
     {
       "id": "github:bitcoin/bitcoin",
@@ -424,7 +455,7 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "repo_url": "https://github.com/bitcoin/bitcoin",
       "releases_url": "https://github.com/bitcoin/bitcoin/releases",
-      "description": "Bitcoin Core integration/staging tree",
+      "description": "Bitcoin Core集成/暂存树",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "C++",
@@ -438,7 +469,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Bitcoin Core integration/staging tree",
+      "translated": true
     },
     {
       "id": "github:google-labs-code/stitch-skills",
@@ -446,7 +479,7 @@
       "url": "https://github.com/google-labs-code/stitch-skills",
       "repo_url": "https://github.com/google-labs-code/stitch-skills",
       "releases_url": "https://github.com/google-labs-code/stitch-skills/releases",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "description": "一个专为与 Stitch MCP 服务器配合使用的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
       "category": "trending",
       "source": "GitHub Trending",
       "language": "TypeScript",
@@ -460,7 +493,9 @@
         "weekly"
       ],
       "score": 0.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "translated": true
     },
     {
       "id": "github:larpcity/larp",
@@ -468,21 +503,23 @@
       "url": "https://github.com/larpcity/larp",
       "repo_url": "https://github.com/larpcity/larp",
       "releases_url": "https://github.com/larpcity/larp/releases",
-      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "description": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "HLSL",
-      "stars": 7341,
+      "stars": 7360,
       "stars_period": null,
-      "stars_per_day": 3716.7,
+      "stars_per_day": 3719.4,
       "points": null,
       "created_at": "2026-12-05",
       "updated_at": "2026-12-07",
       "tags": [
         "新锐项目"
       ],
-      "score": 199576.34,
-      "is_new": true
+      "score": 199719.64,
+      "is_new": true,
+      "description_orig": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "translated": true
     },
     {
       "id": "github:wrong-nebula/forma",
@@ -490,13 +527,13 @@
       "url": "https://github.com/wrong-nebula/forma",
       "repo_url": "https://github.com/wrong-nebula/forma",
       "releases_url": "https://github.com/wrong-nebula/forma/releases",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description": "专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI 和 MCP 服务器",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 11967,
+      "stars": 11972,
       "stars_period": null,
-      "stars_per_day": 2555.1,
+      "stars_per_day": 2554.1,
       "points": null,
       "created_at": "2026-12-02",
       "updated_at": "2026-12-07",
@@ -507,8 +544,10 @@
         "ai-agents",
         "cad"
       ],
-      "score": 135680.46,
-      "is_new": true
+      "score": 135623.24,
+      "is_new": true,
+      "description_orig": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "translated": true
     },
     {
       "id": "github:hkuds/game-anything",
@@ -516,13 +555,13 @@
       "url": "https://github.com/HKUDS/Game-Anything",
       "repo_url": "https://github.com/HKUDS/Game-Anything",
       "releases_url": "https://github.com/HKUDS/Game-Anything/releases",
-      "description": "Game-Anything: Play Games. Learn Anything",
+      "description": "Game-Anything：玩游戏。学任何东西",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 1497,
+      "stars": 1507,
       "stars_period": null,
-      "stars_per_day": 1224.2,
+      "stars_per_day": 1228.7,
       "points": null,
       "created_at": "2026-12-06",
       "updated_at": "2026-12-07",
@@ -533,8 +572,10 @@
         "browser-games",
         "edtech"
       ],
-      "score": 66075.94,
-      "is_new": true
+      "score": 66313.27,
+      "is_new": true,
+      "description_orig": "Game-Anything: Play Games. Learn Anything",
+      "translated": true
     },
     {
       "id": "github:storytold/craft-anything",
@@ -542,21 +583,23 @@
       "url": "https://github.com/storytold/craft-anything",
       "repo_url": "https://github.com/storytold/craft-anything",
       "releases_url": "https://github.com/storytold/craft-anything/releases",
-      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "description": "打造任何东西：了解任何软件的运作方式，并打造您自己的软件。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 49797,
+      "stars": 49800,
       "stars_period": null,
-      "stars_per_day": 1352.4,
+      "stars_per_day": 1352.3,
       "points": null,
       "created_at": "2026-10-31",
       "updated_at": "2026-12-06",
       "tags": [
         "高速飙升"
       ],
-      "score": 62839.36,
-      "is_new": true
+      "score": 62833.29,
+      "is_new": true,
+      "description_orig": "Craft Anything: understand how any software works, and craft your own.",
+      "translated": true
     },
     {
       "id": "github:gathin23/cleanyourtv",
@@ -564,13 +607,13 @@
       "url": "https://github.com/Gathin23/cleanyourtv",
       "repo_url": "https://github.com/Gathin23/cleanyourtv",
       "releases_url": "https://github.com/Gathin23/cleanyourtv/releases",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "description": "通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 63620,
+      "stars": 63621,
       "stars_period": null,
-      "stars_per_day": 1245.1,
+      "stars_per_day": 1245.0,
       "points": null,
       "created_at": "2026-10-17",
       "updated_at": "2026-12-06",
@@ -581,8 +624,10 @@
         "android-tv",
         "android-tv-launcher"
       ],
-      "score": 54444.24,
-      "is_new": true
+      "score": 54438.04,
+      "is_new": true,
+      "description_orig": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "translated": true
     },
     {
       "id": "github:ebony-vinyl/dsh-our-free-model",
@@ -596,7 +641,7 @@
       "language": "JavaScript",
       "stars": 95497,
       "stars_period": null,
-      "stars_per_day": 1294.7,
+      "stars_per_day": 1294.6,
       "points": null,
       "created_at": "2026-09-24",
       "updated_at": "2026-12-07",
@@ -607,7 +652,7 @@
         "deepseek-harness",
         "developer-tools"
       ],
-      "score": 51136.28,
+      "score": 51133.77,
       "is_new": true
     },
     {
@@ -616,13 +661,13 @@
       "url": "https://github.com/storytold/photocraft",
       "repo_url": "https://github.com/storytold/photocraft",
       "releases_url": "https://github.com/storytold/photocraft/releases",
-      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "description": "PhotoCraft：一款完全使用 Rust 语言从头编写的开源照片编辑器",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
       "stars": 83435,
       "stars_period": null,
-      "stars_per_day": 1229.3,
+      "stars_per_day": 1229.2,
       "points": null,
       "created_at": "2026-09-30",
       "updated_at": "2026-12-07",
@@ -633,8 +678,10 @@
         "image-editing-software",
         "image-editor"
       ],
-      "score": 50025.63,
-      "is_new": true
+      "score": 50021.3,
+      "is_new": true,
+      "description_orig": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "translated": true
     },
     {
       "id": "github:mxhm11cr/wsm",
@@ -642,21 +689,23 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "repo_url": "https://github.com/mxhm11cr/WSM",
       "releases_url": "https://github.com/mxhm11cr/WSM/releases",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "description": "在 Windows 桌面上运行 macOS 应用程序，具备后台运行时和集成的应用程序窗口。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "C++",
-      "stars": 4734,
+      "stars": 4737,
       "stars_period": null,
-      "stars_per_day": 931.7,
+      "stars_per_day": 931.6,
       "points": null,
       "created_at": "2026-12-02",
       "updated_at": "2026-12-06",
       "tags": [
         "新锐项目"
       ],
-      "score": 49315.34,
-      "is_new": true
+      "score": 49308.2,
+      "is_new": true,
+      "description_orig": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "translated": true
     },
     {
       "id": "github:ccch1mneyyy/dsh-go",
@@ -668,9 +717,9 @@
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Dart",
-      "stars": 39908,
+      "stars": 39912,
       "stars_period": null,
-      "stars_per_day": 925.9,
+      "stars_per_day": 926.0,
       "points": null,
       "created_at": "2026-10-25",
       "updated_at": "2026-12-07",
@@ -681,7 +730,7 @@
         "android-app",
         "coding-agent"
       ],
-      "score": 42366.98,
+      "score": 42365.19,
       "is_new": true
     },
     {
@@ -696,14 +745,14 @@
       "language": "Rust",
       "stars": 7435,
       "stars_period": null,
-      "stars_per_day": 776.3,
+      "stars_per_day": 776.0,
       "points": null,
       "created_at": "2026-11-27",
       "updated_at": "2026-12-07",
       "tags": [
         "新锐项目"
       ],
-      "score": 40743.71,
+      "score": 40725.94,
       "is_new": true
     },
     {
@@ -712,7 +761,7 @@
       "url": "https://github.com/heydamir/unslop",
       "repo_url": "https://github.com/heydamir/unslop",
       "releases_url": "https://github.com/heydamir/unslop/releases",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "description": "一种 Claude 技能，可将基于氛围编码、看起来像 AI 的 UI 转换为经过设计的界面",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "JavaScript",
@@ -725,8 +774,10 @@
       "tags": [
         "高速飙升"
       ],
-      "score": 31795.83,
-      "is_new": true
+      "score": 31791.0,
+      "is_new": true,
+      "description_orig": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "translated": true
     },
     {
       "id": "github:okimesem1983/blender-ai-mcp-addon",
@@ -734,13 +785,13 @@
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "repo_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "releases_url": "https://github.com/okimesem1983/blender-ai-mcp-addon/releases",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "description": "适用于 Blender 的 AI 助手和 MCP 服务器：可视化聊天、场景工具、多代理工作流。可与 ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode 配合使用。Blender AI 插件、3D 智能助手、bpy Python 脚本、MCP 集成。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "",
       "stars": 1581,
       "stars_period": null,
-      "stars_per_day": 564.2,
+      "stars_per_day": 563.4,
       "points": null,
       "created_at": "2026-12-04",
       "updated_at": "2026-12-04",
@@ -751,8 +802,10 @@
         "blender",
         "blender-addon"
       ],
-      "score": 29487.48,
-      "is_new": true
+      "score": 29447.51,
+      "is_new": true,
+      "description_orig": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "translated": true
     },
     {
       "id": "github:niko1221/strata",
@@ -760,11 +813,11 @@
       "url": "https://github.com/Niko1221/Strata",
       "repo_url": "https://github.com/Niko1221/Strata",
       "releases_url": "https://github.com/Niko1221/Strata/releases",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "C++",
-      "stars": 55263,
+      "stars": 55271,
       "stars_period": null,
       "stars_per_day": 749.4,
       "points": null,
@@ -773,8 +826,10 @@
       "tags": [
         "高速飙升"
       ],
-      "score": 29210.3,
-      "is_new": true
+      "score": 29211.28,
+      "is_new": true,
+      "description_orig": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "translated": true
     },
     {
       "id": "github:alesha-pro/llm.asm",
@@ -782,13 +837,13 @@
       "url": "https://github.com/alesha-pro/llm.asm",
       "repo_url": "https://github.com/alesha-pro/llm.asm",
       "releases_url": "https://github.com/alesha-pro/llm.asm/releases",
-      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "description": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 tok/s，22 GB VRAM 中 64K ctx，Tiny C + 热重载）。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Assembly",
       "stars": 6492,
       "stars_period": null,
-      "stars_per_day": 535.3,
+      "stars_per_day": 535.1,
       "points": null,
       "created_at": "2026-11-25",
       "updated_at": "2026-12-06",
@@ -799,8 +854,10 @@
         "bare-metal",
         "gpu"
       ],
-      "score": 27656.93,
-      "is_new": true
+      "score": 27647.1,
+      "is_new": true,
+      "description_orig": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "translated": true
     },
     {
       "id": "github:anefzaoui/misterdownloadmanager",
@@ -808,13 +865,13 @@
       "url": "https://github.com/anefzaoui/misterdownloadmanager",
       "repo_url": "https://github.com/anefzaoui/misterdownloadmanager",
       "releases_url": "https://github.com/anefzaoui/misterdownloadmanager/releases",
-      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "description": "misterdownloadmanager：终极开源、无污染下载管理器，完全使用纯 Rust 语言从头编写，适用于 Windows、Mac 和 Linux",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 22057,
+      "stars": 22056,
       "stars_period": null,
-      "stars_per_day": 560.1,
+      "stars_per_day": 560.0,
       "points": null,
       "created_at": "2026-10-29",
       "updated_at": "2026-12-07",
@@ -825,8 +882,10 @@
         "download-accelerator",
         "download-manager"
       ],
-      "score": 26165.35,
-      "is_new": true
+      "score": 26160.27,
+      "is_new": true,
+      "description_orig": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "translated": true
     },
     {
       "id": "github:nexu-io/opengame",
@@ -834,13 +893,13 @@
       "url": "https://github.com/nexu-io/opengame",
       "repo_url": "https://github.com/nexu-io/opengame",
       "releases_url": "https://github.com/nexu-io/opengame/releases",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "TypeScript",
-      "stars": 5956,
+      "stars": 5957,
       "stars_period": null,
-      "stars_per_day": 496.4,
+      "stars_per_day": 496.3,
       "points": null,
       "created_at": "2026-11-25",
       "updated_at": "2026-12-07",
@@ -851,8 +910,10 @@
         "ai-game-generator",
         "claude-code"
       ],
-      "score": 25938.74,
-      "is_new": true
+      "score": 25934.62,
+      "is_new": true,
+      "description_orig": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "translated": true
     },
     {
       "id": "github:openai/mcpfs",
@@ -860,21 +921,23 @@
       "url": "https://github.com/openai/mcpfs",
       "repo_url": "https://github.com/openai/mcpfs",
       "releases_url": "https://github.com/openai/mcpfs/releases",
-      "description": "MCP Filesystem Tools",
+      "description": "MCP 文件系统工具",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 2775,
+      "stars": 2776,
       "stars_period": null,
-      "stars_per_day": 505.7,
+      "stars_per_day": 505.6,
       "points": null,
       "created_at": "2026-12-01",
       "updated_at": "2026-12-01",
       "tags": [
         "新锐项目"
       ],
-      "score": 25408.87,
-      "is_new": true
+      "score": 25399.63,
+      "is_new": true,
+      "description_orig": "MCP Filesystem Tools",
+      "translated": true
     },
     {
       "id": "github:yetone/magpie",
@@ -882,13 +945,13 @@
       "url": "https://github.com/yetone/magpie",
       "repo_url": "https://github.com/yetone/magpie",
       "releases_url": "https://github.com/yetone/magpie/releases",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "description": "将您付费的所有套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）集中起来，并在任何代理中使用：Claude Code、Codex、Claude Desktop……当一个套餐用完时，下一个套餐将接替使用。",
       "category": "fast_rising",
       "source": "GitHub Search",
       "language": "Go",
-      "stars": 46466,
+      "stars": 46467,
       "stars_period": null,
-      "stars_per_day": 621.6,
+      "stars_per_day": 621.5,
       "points": null,
       "created_at": "2026-09-23",
       "updated_at": "2026-12-07",
@@ -899,8 +962,10 @@
         "claude",
         "claude-code"
       ],
-      "score": 24571.39,
-      "is_new": true
+      "score": 24569.25,
+      "is_new": true,
+      "description_orig": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "translated": true
     },
     {
       "id": "github:yt-dlp/yt-dlp",
@@ -908,7 +973,7 @@
       "url": "https://github.com/yt-dlp/yt-dlp",
       "repo_url": "https://github.com/yt-dlp/yt-dlp",
       "releases_url": "https://github.com/yt-dlp/yt-dlp/releases",
-      "description": "A feature-rich command-line audio/video downloader",
+      "description": "功能丰富的命令行音频/视频下载器",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "Python",
@@ -925,8 +990,10 @@
         "sponsorblock",
         "youtube-dl"
       ],
-      "score": 1871.0,
-      "is_new": true
+      "score": 1870.92,
+      "is_new": true,
+      "description_orig": "A feature-rich command-line audio/video downloader",
+      "translated": true
     },
     {
       "id": "github:tonhowtf/omniget",
@@ -934,7 +1001,7 @@
       "url": "https://github.com/tonhowtf/omniget",
       "repo_url": "https://github.com/tonhowtf/omniget",
       "releases_url": "https://github.com/tonhowtf/omniget/releases",
-      "description": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+      "description": "原版 OmniGet。免费下载器，适用于 YouTube、音乐以及您购买的课程（Hotmart、Udemy、Kiwify），还提供本地 MCP 服务器，以便 Claude Code、Codex 和 Cursor 可以使用您的已登录账户、内置浏览器和文件。开源，适用于 Windows、macOS 和 Linux。",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "Rust",
@@ -951,8 +1018,10 @@
         "course-downloader",
         "download-manager"
       ],
-      "score": 1013.09,
-      "is_new": true
+      "score": 1013.04,
+      "is_new": true,
+      "description_orig": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts, built-in browser and files. Open source, for Windows, macOS and Linux.",
+      "translated": true
     },
     {
       "id": "github:readest/readest",
@@ -960,7 +1029,7 @@
       "url": "https://github.com/readest/readest",
       "repo_url": "https://github.com/readest/readest",
       "releases_url": "https://github.com/readest/readest/releases",
-      "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
+      "description": "Readest是一款现代化的功能丰富的电子书阅读器，专为 avid 读者设计，提供无缝的跨平台访问、强大的工具和直观的界面，以提升您的阅读体验。",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "TypeScript",
@@ -977,8 +1046,10 @@
         "crosspoint-plugin",
         "ebook"
       ],
-      "score": 753.68,
-      "is_new": true
+      "score": 753.65,
+      "is_new": true,
+      "description_orig": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
+      "translated": true
     },
     {
       "id": "github:hmjz100/linkswift",
@@ -1003,7 +1074,7 @@
         "aria2",
         "baidu"
       ],
-      "score": 563.65,
+      "score": 563.62,
       "is_new": true
     },
     {
@@ -1012,7 +1083,7 @@
       "url": "https://github.com/AlistGo/alist",
       "repo_url": "https://github.com/AlistGo/alist",
       "releases_url": "https://github.com/AlistGo/alist/releases",
-      "description": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
+      "description": "🗂️一个支持多存储的文件列表/WebDAV 程序，由 Gin 和 Solidjs 提供支持。/ 一个支持多存储的文件列表/WebDAV 程序，使用 Gin 和 Solidjs。",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "Go",
@@ -1029,8 +1100,10 @@
         "onedrive",
         "solidjs"
       ],
-      "score": 529.04,
-      "is_new": true
+      "score": 529.01,
+      "is_new": true,
+      "description_orig": "🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。",
+      "translated": true
     },
     {
       "id": "github:amir1376/ab-download-manager",
@@ -1038,7 +1111,7 @@
       "url": "https://github.com/amir1376/ab-download-manager",
       "repo_url": "https://github.com/amir1376/ab-download-manager",
       "releases_url": "https://github.com/amir1376/ab-download-manager/releases",
-      "description": "A Download Manager that speeds up your downloads",
+      "description": "一款可以加速下载的下载管理器",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "Kotlin",
@@ -1055,8 +1128,10 @@
         "compose-multiplatform",
         "desktop"
       ],
-      "score": 503.36,
-      "is_new": true
+      "score": 503.33,
+      "is_new": true,
+      "description_orig": "A Download Manager that speeds up your downloads",
+      "translated": true
     },
     {
       "id": "github:xiaoyouchr/ghost-downloader-3",
@@ -1081,7 +1156,7 @@
         "bt",
         "cross-platform"
       ],
-      "score": 502.89,
+      "score": 502.86,
       "is_new": true
     },
     {
@@ -1090,7 +1165,7 @@
       "url": "https://github.com/krillinai/OpenCreator",
       "repo_url": "https://github.com/krillinai/OpenCreator",
       "releases_url": "https://github.com/krillinai/OpenCreator/releases",
-      "description": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+      "description": "前身为 KrillinAI，是一款支持 120 多种语言的视频翻译和配音工具。由 Codex 提供支持的面向创作者的开源 AI 工作空间。视频下载器、视频翻译、视频创作、图像、音频以及使用 Agent 进行编辑，一站式搞定。适用于您的社交媒体，如 YouTube、TikTok、Instagram 等。",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "TypeScript",
@@ -1107,8 +1182,10 @@
         "dubbing",
         "image-generation"
       ],
-      "score": 498.26,
-      "is_new": true
+      "score": 498.24,
+      "is_new": true,
+      "description_orig": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+      "translated": true
     },
     {
       "id": "github:agalwood/motrix",
@@ -1116,7 +1193,7 @@
       "url": "https://github.com/agalwood/Motrix",
       "repo_url": "https://github.com/agalwood/Motrix",
       "releases_url": "https://github.com/agalwood/Motrix/releases",
-      "description": "A full-featured download manager.",
+      "description": "功能齐全的下载管理器。",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "TypeScript",
@@ -1133,8 +1210,10 @@
         "electron",
         "linux"
       ],
-      "score": 496.99,
-      "is_new": true
+      "score": 496.97,
+      "is_new": true,
+      "description_orig": "A full-featured download manager.",
+      "translated": true
     },
     {
       "id": "github:9001/copyparty",
@@ -1142,7 +1221,7 @@
       "url": "https://github.com/9001/copyparty",
       "repo_url": "https://github.com/9001/copyparty",
       "releases_url": "https://github.com/9001/copyparty/releases",
-      "description": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
+      "description": "便携式文件服务器，具备加速断点续传上传、重复数据删除、WebDAV、SFTP、FTP、TFTP、zeroconf、媒体索引器、缩略图++等功能，一应俱全",
       "category": "cloud_download",
       "source": "GitHub Search",
       "language": "Python",
@@ -1159,8 +1238,10 @@
         "file-upload-server",
         "ftp-server"
       ],
-      "score": 447.24,
-      "is_new": true
+      "score": 447.23,
+      "is_new": true,
+      "description_orig": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
+      "translated": true
     },
     {
       "id": "github:minireel/hghub",
@@ -1168,7 +1249,7 @@
       "url": "https://github.com/Minireel/HGhub",
       "repo_url": "https://github.com/Minireel/HGhub",
       "releases_url": "https://github.com/Minireel/HGhub/releases",
-      "description": "Plug-in media player",
+      "description": "插件式媒体播放器",
       "category": "media",
       "source": "GitHub Search",
       "language": "Rust",
@@ -1185,8 +1266,10 @@
         "movie-web-app",
         "reels"
       ],
-      "score": 18993.91,
-      "is_new": true
+      "score": 18990.81,
+      "is_new": true,
+      "description_orig": "Plug-in media player",
+      "translated": true
     },
     {
       "id": "github:laoma528/awesome-zhuiju-free",
@@ -1211,7 +1294,7 @@
         "cloud-drive-search",
         "free"
       ],
-      "score": 1847.62,
+      "score": 1847.51,
       "is_new": true
     },
     {
@@ -1220,7 +1303,7 @@
       "url": "https://github.com/iptv-org/iptv",
       "repo_url": "https://github.com/iptv-org/iptv",
       "releases_url": "https://github.com/iptv-org/iptv/releases",
-      "description": "Collection of publicly available IPTV channels from all over the world",
+      "description": "来自世界各地的公开 IPTV 频道合集",
       "category": "media",
       "source": "GitHub Search",
       "language": "TypeScript",
@@ -1237,8 +1320,10 @@
         "streams",
         "tv"
       ],
-      "score": 1045.28,
-      "is_new": true
+      "score": 1045.23,
+      "is_new": true,
+      "description_orig": "Collection of publicly available IPTV channels from all over the world",
+      "translated": true
     },
     {
       "id": "github:chthollyphile/folia-major",
@@ -1263,7 +1348,7 @@
         "navidrome-client",
         "player"
       ],
-      "score": 805.94,
+      "score": 805.9,
       "is_new": true
     },
     {
@@ -1272,7 +1357,7 @@
       "url": "https://github.com/jellyfin/jellyfin",
       "repo_url": "https://github.com/jellyfin/jellyfin",
       "releases_url": "https://github.com/jellyfin/jellyfin/releases",
-      "description": "The Free Software Media System - Server Backend & API",
+      "description": "自由软件媒体系统 - 服务器后端和API",
       "category": "media",
       "source": "GitHub Search",
       "language": "C#",
@@ -1288,8 +1373,10 @@
         "hacktoberfest",
         "jellyfin"
       ],
-      "score": 512.44,
-      "is_new": true
+      "score": 512.42,
+      "is_new": true,
+      "description_orig": "The Free Software Media System - Server Backend & API",
+      "translated": true
     },
     {
       "id": "github:fanmingming/live",
@@ -1314,7 +1401,7 @@
         "iptv",
         "ipv6"
       ],
-      "score": 486.88,
+      "score": 486.86,
       "is_new": true
     },
     {
@@ -1323,7 +1410,7 @@
       "url": "https://github.com/juliangarnier/anime",
       "repo_url": "https://github.com/juliangarnier/anime",
       "releases_url": "https://github.com/juliangarnier/anime/releases",
-      "description": "JavaScript animation engine",
+      "description": "JavaScript 动画引擎",
       "category": "media",
       "source": "GitHub Search",
       "language": "JavaScript",
@@ -1340,8 +1427,10 @@
         "css",
         "javascript"
       ],
-      "score": 461.98,
-      "is_new": true
+      "score": 461.96,
+      "is_new": true,
+      "description_orig": "JavaScript animation engine",
+      "translated": true
     },
     {
       "id": "github:algerkong/algermusicplayer",
@@ -1364,7 +1453,7 @@
         "music",
         "music-player"
       ],
-      "score": 408.39,
+      "score": 408.37,
       "is_new": true
     },
     {
@@ -1373,7 +1462,7 @@
       "url": "https://github.com/qier222/YesPlayMusic",
       "repo_url": "https://github.com/qier222/YesPlayMusic",
       "releases_url": "https://github.com/qier222/YesPlayMusic/releases",
-      "description": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+      "description": "所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。",
       "category": "media",
       "source": "GitHub Search",
       "language": "Dart",
@@ -1390,8 +1479,10 @@
         "javascript",
         "jellyfin"
       ],
-      "score": 402.49,
-      "is_new": true
+      "score": 402.47,
+      "is_new": true,
+      "description_orig": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.",
+      "translated": true
     },
     {
       "id": "github:guovin/iptv-api",
@@ -1416,7 +1507,7 @@
         "iptv",
         "iptv-api"
       ],
-      "score": 394.86,
+      "score": 394.85,
       "is_new": true
     },
     {
@@ -1425,13 +1516,13 @@
       "url": "https://github.com/Gathin23/cleanyourtv",
       "repo_url": "https://github.com/Gathin23/cleanyourtv",
       "releases_url": "https://github.com/Gathin23/cleanyourtv/releases",
-      "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "description": "通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 63620,
+      "stars": 63621,
       "stars_period": null,
-      "stars_per_day": 1245.1,
+      "stars_per_day": 1245.0,
       "points": null,
       "created_at": "2026-10-17",
       "updated_at": "2026-12-06",
@@ -1442,8 +1533,10 @@
         "android-tv-launcher",
         "apple-tv"
       ],
-      "score": 54444.24,
-      "is_new": true
+      "score": 54438.04,
+      "is_new": true,
+      "description_orig": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
+      "translated": true
     },
     {
       "id": "github:farion1231/cc-switch",
@@ -1451,11 +1544,11 @@
       "url": "https://github.com/farion1231/cc-switch",
       "repo_url": "https://github.com/farion1231/cc-switch",
       "releases_url": "https://github.com/farion1231/cc-switch/releases",
-      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "description": "一款跨平台桌面多合一助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 159631,
+      "stars": 159632,
       "stars_period": null,
       "stars_per_day": 325.9,
       "points": null,
@@ -1468,8 +1561,10 @@
         "deepseek-harness",
         "desktop-app"
       ],
-      "score": 6007.89,
-      "is_new": true
+      "score": 6007.64,
+      "is_new": true,
+      "description_orig": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "translated": true
     },
     {
       "id": "github:tw93/mole",
@@ -1477,7 +1572,7 @@
       "url": "https://github.com/tw93/Mole",
       "repo_url": "https://github.com/tw93/Mole",
       "releases_url": "https://github.com/tw93/Mole/releases",
-      "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+      "description": "🐹 开源的 Mac 和 PC 清理工具。让您的电脑保持干净、轻盈，运行如新。快速的 CLI，以及原生 Mac 和 Windows 应用程序。",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Shell",
@@ -1494,8 +1589,10 @@
         "cleaner",
         "cleanmymac"
       ],
-      "score": 3313.92,
-      "is_new": true
+      "score": 3313.76,
+      "is_new": true,
+      "description_orig": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
+      "translated": true
     },
     {
       "id": "github:clash-verge-rev/clash-verge-rev",
@@ -1503,11 +1600,11 @@
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "repo_url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "releases_url": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
-      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "description": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "TypeScript",
-      "stars": 162952,
+      "stars": 162951,
       "stars_period": null,
       "stars_per_day": 146.6,
       "points": null,
@@ -1520,8 +1617,10 @@
         "linux",
         "mac"
       ],
-      "score": 2791.63,
-      "is_new": true
+      "score": 2791.49,
+      "is_new": true,
+      "description_orig": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "translated": true
     },
     {
       "id": "github:t8y2/dbx",
@@ -1529,11 +1628,11 @@
       "url": "https://github.com/t8y2/dbx",
       "repo_url": "https://github.com/t8y2/dbx",
       "releases_url": "https://github.com/t8y2/dbx/releases",
-      "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "description": "轻量级跨平台数据库客户端，支持 100 多种数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI、MCP 服务器、CLI、桌面端和 Docker。| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 32601,
+      "stars": 32602,
       "stars_period": null,
       "stars_per_day": 146.6,
       "points": null,
@@ -1546,8 +1645,10 @@
         "database",
         "database-client"
       ],
-      "score": 2774.0,
-      "is_new": true
+      "score": 2773.93,
+      "is_new": true,
+      "description_orig": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "translated": true
     },
     {
       "id": "github:tinyhumansai/openhuman",
@@ -1555,7 +1656,7 @@
       "url": "https://github.com/tinyhumansai/openhuman",
       "repo_url": "https://github.com/tinyhumansai/openhuman",
       "releases_url": "https://github.com/tinyhumansai/openhuman/releases",
-      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "description": "最快、最便宜、最高效的开源代理工具。在一台 10 美元的 VPS 上运行 500 多个代理。",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Rust",
@@ -1572,8 +1673,10 @@
         "desktop",
         "llm"
       ],
-      "score": 2610.25,
-      "is_new": true
+      "score": 2610.1,
+      "is_new": true,
+      "description_orig": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "translated": true
     },
     {
       "id": "github:latent-spaces/brag",
@@ -1581,7 +1684,7 @@
       "url": "https://github.com/latent-spaces/brag",
       "repo_url": "https://github.com/latent-spaces/brag",
       "releases_url": "https://github.com/latent-spaces/brag/releases",
-      "description": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
+      "description": "您已经完成了创作。现在该炫耀一下了。只需一个命令，即可将您刚刚创建的项目转变为一段简短且可分享的发布视频。",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Python",
@@ -1598,8 +1701,10 @@
         "hyperframes",
         "launch-video"
       ],
-      "score": 2096.33,
-      "is_new": true
+      "score": 2096.1,
+      "is_new": true,
+      "description_orig": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.",
+      "translated": true
     },
     {
       "id": "github:lbjlaq/antigravity-manager",
@@ -1607,7 +1712,7 @@
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "repo_url": "https://github.com/lbjlaq/Antigravity-Manager",
       "releases_url": "https://github.com/lbjlaq/Antigravity-Manager/releases",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "description": "专业的 Antigravity 账户管理器和切换器。一键无缝切换 Antigravity Tools 账号。使用 Tauri v2 + React（Rust）构建。专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "Rust",
@@ -1621,8 +1726,10 @@
         "account-manager",
         "antigravity"
       ],
-      "score": 1807.25,
-      "is_new": true
+      "score": 1807.16,
+      "is_new": true,
+      "description_orig": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "translated": true
     },
     {
       "id": "github:refactoringhq/tolaria",
@@ -1630,7 +1737,7 @@
       "url": "https://github.com/refactoringhq/tolaria",
       "repo_url": "https://github.com/refactoringhq/tolaria",
       "releases_url": "https://github.com/refactoringhq/tolaria/releases",
-      "description": "Desktop app to manage markdown knowledge bases",
+      "description": "用于管理 Markdown 知识库的桌面应用程序",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "TypeScript",
@@ -1641,8 +1748,10 @@
       "created_at": "2026-02-14",
       "updated_at": "2026-12-07",
       "tags": [],
-      "score": 1386.73,
-      "is_new": true
+      "score": 1386.65,
+      "is_new": true,
+      "description_orig": "Desktop app to manage markdown knowledge bases",
+      "translated": true
     },
     {
       "id": "github:phuryn/pm-skills",
@@ -1650,7 +1759,7 @@
       "url": "https://github.com/phuryn/pm-skills",
       "repo_url": "https://github.com/phuryn/pm-skills",
       "releases_url": "https://github.com/phuryn/pm-skills/releases",
-      "description": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
+      "description": "产品经理技能市场：100 多项自主技能、命令和插件——从发现到策略、执行、发布和增长。",
       "category": "desktop",
       "source": "GitHub Search",
       "language": "",
@@ -1667,8 +1776,10 @@
         "claude-code-marketplace",
         "claude-code-plugins"
       ],
-      "score": 1345.46,
-      "is_new": true
+      "score": 1345.37,
+      "is_new": true,
+      "description_orig": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.",
+      "translated": true
     },
     {
       "id": "github:wrong-nebula/forma",
@@ -1676,13 +1787,13 @@
       "url": "https://github.com/wrong-nebula/forma",
       "repo_url": "https://github.com/wrong-nebula/forma",
       "releases_url": "https://github.com/wrong-nebula/forma/releases",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "description": "专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI 和 MCP 服务器",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 11967,
+      "stars": 11972,
       "stars_period": null,
-      "stars_per_day": 2555.1,
+      "stars_per_day": 2554.1,
       "points": null,
       "created_at": "2026-12-02",
       "updated_at": "2026-12-07",
@@ -1693,8 +1804,10 @@
         "cad",
         "gltf"
       ],
-      "score": 135680.46,
-      "is_new": true
+      "score": 135623.24,
+      "is_new": true,
+      "description_orig": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "translated": true
     },
     {
       "id": "github:erkamyaman/rust-anything",
@@ -1702,13 +1815,13 @@
       "url": "https://github.com/erkamyaman/rust-anything",
       "repo_url": "https://github.com/erkamyaman/rust-anything",
       "releases_url": "https://github.com/erkamyaman/rust-anything/releases",
-      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "description": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 14810,
+      "stars": 14811,
       "stars_period": null,
-      "stars_per_day": 707.5,
+      "stars_per_day": 707.4,
       "points": null,
       "created_at": "2026-11-16",
       "updated_at": "2026-12-07",
@@ -1719,8 +1832,10 @@
         "code-migration",
         "codex"
       ],
-      "score": 35589.35,
-      "is_new": true
+      "score": 35583.56,
+      "is_new": true,
+      "description_orig": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "translated": true
     },
     {
       "id": "github:baarai/artex",
@@ -1728,11 +1843,11 @@
       "url": "https://github.com/BaaRai/ARTEX",
       "repo_url": "https://github.com/BaaRai/ARTEX",
       "releases_url": "https://github.com/BaaRai/ARTEX/releases",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description": "ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Go",
-      "stars": 33742,
+      "stars": 33744,
       "stars_period": null,
       "stars_per_day": 566.6,
       "points": null,
@@ -1745,8 +1860,10 @@
         "autonomous-agents",
         "bug-bounty"
       ],
-      "score": 24160.11,
-      "is_new": true
+      "score": 24163.36,
+      "is_new": true,
+      "description_orig": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "translated": true
     },
     {
       "id": "github:dietrichgebert/ponytail",
@@ -1754,11 +1871,11 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "repo_url": "https://github.com/DietrichGebert/ponytail",
       "releases_url": "https://github.com/DietrichGebert/ponytail/releases",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "description": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 206257,
+      "stars": 206260,
       "stars_period": null,
       "stars_per_day": 1156.1,
       "points": null,
@@ -1771,8 +1888,10 @@
         "claude-code",
         "claude-code-plugin"
       ],
-      "score": 17705.47,
-      "is_new": true
+      "score": 17703.78,
+      "is_new": true,
+      "description_orig": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "translated": true
     },
     {
       "id": "github:tangency-labs/solidcraft",
@@ -1780,11 +1899,11 @@
       "url": "https://github.com/tangency-labs/solidcraft",
       "repo_url": "https://github.com/tangency-labs/solidcraft",
       "releases_url": "https://github.com/tangency-labs/solidcraft/releases",
-      "description": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "description": "SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Rust",
-      "stars": 20251,
+      "stars": 20252,
       "stars_period": null,
       "stars_per_day": 333.9,
       "points": null,
@@ -1797,8 +1916,10 @@
         "egui",
         "mcp"
       ],
-      "score": 14280.9,
-      "is_new": true
+      "score": 14280.37,
+      "is_new": true,
+      "description_orig": "SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP.",
+      "translated": true
     },
     {
       "id": "github:wangzan101/mika",
@@ -1806,13 +1927,13 @@
       "url": "https://github.com/wangzan101/Mika",
       "repo_url": "https://github.com/wangzan101/Mika",
       "releases_url": "https://github.com/wangzan101/Mika/releases",
-      "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "description": "一款适用于 Android 的设备端 AI 代理，可操作应用程序和网页为您完成任务。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "Kotlin",
       "stars": 10934,
       "stars_period": null,
-      "stars_per_day": 281.6,
+      "stars_per_day": 281.5,
       "points": null,
       "created_at": "2026-10-29",
       "updated_at": "2026-12-06",
@@ -1823,8 +1944,10 @@
         "automation",
         "jetpack-compose"
       ],
-      "score": 13226.05,
-      "is_new": true
+      "score": 13224.07,
+      "is_new": true,
+      "description_orig": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+      "translated": true
     },
     {
       "id": "github:mdiri-ai/soduwork",
@@ -1832,13 +1955,13 @@
       "url": "https://github.com/mdiri-ai/SoduWork",
       "repo_url": "https://github.com/mdiri-ai/SoduWork",
       "releases_url": "https://github.com/mdiri-ai/SoduWork/releases",
-      "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "description": "面向团队及其代理的 AI 原生引擎。多线束、多代理、自托管。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "JavaScript",
-      "stars": 10248,
+      "stars": 10254,
       "stars_period": null,
-      "stars_per_day": 260.6,
+      "stars_per_day": 260.7,
       "points": null,
       "created_at": "2026-10-29",
       "updated_at": "2026-12-07",
@@ -1849,8 +1972,10 @@
         "ai-agents",
         "ai-workflows"
       ],
-      "score": 12328.03,
-      "is_new": true
+      "score": 12333.26,
+      "is_new": true,
+      "description_orig": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+      "translated": true
     },
     {
       "id": "github:hypit-ai/hypit",
@@ -1858,13 +1983,13 @@
       "url": "https://github.com/hypit-ai/hypit",
       "repo_url": "https://github.com/hypit-ai/hypit",
       "releases_url": "https://github.com/hypit-ai/hypit/releases",
-      "description": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+      "description": "使用 AI 代理克隆任何爆款视频。不仅仅是脚本，而是整个工作流程：更换面部、台词、B 辑镜头，一条命令即可发布 100 个版本，并获得 1 亿次观看量。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "TypeScript",
       "stars": 32658,
       "stars_period": null,
-      "stars_per_day": 250.0,
+      "stars_per_day": 249.9,
       "points": null,
       "created_at": "2026-07-29",
       "updated_at": "2026-12-07",
@@ -1875,8 +2000,10 @@
         "ai-video",
         "compiler"
       ],
-      "score": 7173.71,
-      "is_new": true
+      "score": 7173.03,
+      "is_new": true,
+      "description_orig": "Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.",
+      "translated": true
     },
     {
       "id": "github:kkkkhazix/aihot",
@@ -1901,7 +2028,7 @@
         "daily-digest",
         "docker-compose"
       ],
-      "score": 7126.09,
+      "score": 7125.3,
       "is_new": true
     },
     {
@@ -1910,7 +2037,7 @@
       "url": "https://github.com/openfilm/openfilm",
       "repo_url": "https://github.com/openfilm/openfilm",
       "releases_url": "https://github.com/openfilm/openfilm/releases",
-      "description": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+      "description": "开源 AI 视频代理：将任何编码代理转变为视频代理，并配备编辑器，可更改其制作的任何内容。",
       "category": "ai_dev",
       "source": "GitHub Search",
       "language": "TypeScript",
@@ -1927,8 +2054,10 @@
         "coding-agents",
         "html"
       ],
-      "score": 7009.81,
-      "is_new": true
+      "score": 7009.01,
+      "is_new": true,
+      "description_orig": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
+      "translated": true
     },
     {
       "id": "github:odysseus-dev/odysseus",
@@ -1936,19 +2065,21 @@
       "url": "https://github.com/odysseus-dev/odysseus",
       "repo_url": "https://github.com/odysseus-dev/odysseus",
       "releases_url": "https://github.com/odysseus-dev/odysseus/releases",
-      "description": "Self-hosted AI workspace.",
+      "description": "自托管 AI 工作空间。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 96176,
+      "stars": 96175,
       "stars_period": null,
       "stars_per_day": 506.6,
       "points": null,
       "created_at": "2026-05-31",
       "updated_at": "2026-12-02",
       "tags": [],
-      "score": 8767.71,
-      "is_new": true
+      "score": 8767.08,
+      "is_new": true,
+      "description_orig": "Self-hosted AI workspace.",
+      "translated": true
     },
     {
       "id": "github:multica-ai/multica",
@@ -1956,19 +2087,21 @@
       "url": "https://github.com/multica-ai/multica",
       "repo_url": "https://github.com/multica-ai/multica",
       "releases_url": "https://github.com/multica-ai/multica/releases",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "description": "共享任务看板，让人们和 AI 编程代理作为队友一起工作。源代码可用，可自托管。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Go",
-      "stars": 59395,
+      "stars": 59396,
       "stars_period": null,
       "stars_per_day": 181.3,
       "points": null,
       "created_at": "2026-01-13",
       "updated_at": "2026-12-07",
       "tags": [],
-      "score": 3405.68,
-      "is_new": true
+      "score": 3405.7,
+      "is_new": true,
+      "description_orig": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+      "translated": true
     },
     {
       "id": "github:hkuds/nanobot",
@@ -1976,11 +2109,11 @@
       "url": "https://github.com/HKUDS/nanobot",
       "repo_url": "https://github.com/HKUDS/nanobot",
       "releases_url": "https://github.com/HKUDS/nanobot/releases",
-      "description": "Your lightweight open-source personal agent.",
+      "description": "您的轻量级开源个人代理。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 50602,
+      "stars": 50603,
       "stars_period": null,
       "stars_per_day": 163.7,
       "points": null,
@@ -1993,8 +2126,10 @@
         "chatbot",
         "chatops"
       ],
-      "score": 3087.1,
-      "is_new": true
+      "score": 3087.5,
+      "is_new": true,
+      "description_orig": "Your lightweight open-source personal agent.",
+      "translated": true
     },
     {
       "id": "github:open-webui/open-webui",
@@ -2002,7 +2137,7 @@
       "url": "https://github.com/open-webui/open-webui",
       "repo_url": "https://github.com/open-webui/open-webui",
       "releases_url": "https://github.com/open-webui/open-webui/releases",
-      "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "description": "用户友好的 AI 界面（支持 Ollama、OpenAI API 等）",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Svelte",
@@ -2019,8 +2154,10 @@
         "llm-webui",
         "llms"
       ],
-      "score": 2649.7,
-      "is_new": true
+      "score": 2649.59,
+      "is_new": true,
+      "description_orig": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+      "translated": true
     },
     {
       "id": "github:significant-gravitas/autogpt",
@@ -2028,7 +2165,7 @@
       "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "repo_url": "https://github.com/Significant-Gravitas/AutoGPT",
       "releases_url": "https://github.com/Significant-Gravitas/AutoGPT/releases",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "description": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Python",
@@ -2045,8 +2182,10 @@
         "ai",
         "ai-agent-builder"
       ],
-      "score": 2646.87,
-      "is_new": true
+      "score": 2647.02,
+      "is_new": true,
+      "description_orig": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "translated": true
     },
     {
       "id": "github:f/prompts.chat",
@@ -2054,11 +2193,11 @@
       "url": "https://github.com/f/prompts.chat",
       "repo_url": "https://github.com/f/prompts.chat",
       "releases_url": "https://github.com/f/prompts.chat/releases",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "description": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "MDX",
-      "stars": 179399,
+      "stars": 179400,
       "stars_period": null,
       "stars_per_day": 122.6,
       "points": null,
@@ -2071,8 +2210,10 @@
         "chatgpt",
         "chatgpt-prompts"
       ],
-      "score": 2361.2,
-      "is_new": true
+      "score": 2361.11,
+      "is_new": true,
+      "description_orig": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "translated": true
     },
     {
       "id": "github:langgenius/dify",
@@ -2080,11 +2221,11 @@
       "url": "https://github.com/langgenius/dify",
       "repo_url": "https://github.com/langgenius/dify",
       "releases_url": "https://github.com/langgenius/dify/releases",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "description": "在一个协作工作空间中，借助丰富的AI模型和工具支持，构建Agentic工作流和RAG管道。在云端、VPC 或自托管环境中部署，让团队无需重建技术栈即可从原型阶段过渡到生产阶段。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Python",
-      "stars": 162566,
+      "stars": 162567,
       "stars_period": null,
       "stars_per_day": 121.8,
       "points": null,
@@ -2097,8 +2238,10 @@
         "agentic-workflow",
         "ai"
       ],
-      "score": 2347.74,
-      "is_new": true
+      "score": 2347.65,
+      "is_new": true,
+      "description_orig": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "translated": true
     },
     {
       "id": "github:unclecode/crawl4ai",
@@ -2106,7 +2249,7 @@
       "url": "https://github.com/unclecode/crawl4ai",
       "repo_url": "https://github.com/unclecode/crawl4ai",
       "releases_url": "https://github.com/unclecode/crawl4ai/releases",
-      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+      "description": "官方 Crawl4AI 云：面向 AI 代理的托管式网页抓取、提取和搜索 API。免费 API 密钥，每月 1,000 点积分，无需绑定银行卡。完全开源：此代码库是为其提供支持的 Apache-2.0 爬虫，您可以自行托管。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "Python",
@@ -2123,8 +2266,10 @@
         "crawler",
         "data-extraction"
       ],
-      "score": 1698.88,
-      "is_new": true
+      "score": 1698.8,
+      "is_new": true,
+      "description_orig": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+      "translated": true
     },
     {
       "id": "github:awesome-selfhosted/awesome-selfhosted",
@@ -2132,11 +2277,11 @@
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "repo_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "releases_url": "https://github.com/awesome-selfhosted/awesome-selfhosted/releases",
-      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "description": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "",
-      "stars": 343952,
+      "stars": 343954,
       "stars_period": null,
       "stars_per_day": 81.8,
       "points": null,
@@ -2149,8 +2294,10 @@
         "free-software",
         "hosting"
       ],
-      "score": 1620.39,
-      "is_new": true
+      "score": 1620.33,
+      "is_new": true,
+      "description_orig": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "translated": true
     },
     {
       "id": "github:n8n-io/n8n",
@@ -2158,11 +2305,11 @@
       "url": "https://github.com/n8n-io/n8n",
       "repo_url": "https://github.com/n8n-io/n8n",
       "releases_url": "https://github.com/n8n-io/n8n/releases",
-      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "description": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。",
       "category": "selfhosted",
       "source": "GitHub Search",
       "language": "TypeScript",
-      "stars": 213384,
+      "stars": 213385,
       "stars_period": null,
       "stars_per_day": 78.3,
       "points": null,
@@ -2175,8 +2322,10 @@
         "cli",
         "data-flow"
       ],
-      "score": 1569.35,
-      "is_new": true
+      "score": 1569.36,
+      "is_new": true,
+      "description_orig": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "translated": true
     },
     {
       "id": "github:ewenquim/entropy",
@@ -2199,7 +2348,9 @@
         "工具"
       ],
       "score": 85.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "Entropy",
+      "translated": true
     },
     {
       "id": "github:xautlx/doti-kids-router",
@@ -2226,7 +2377,7 @@
     },
     {
       "id": "github:eveningwater/ew-color-picker",
-      "title": "ew-color-picker",
+      "title": "颜色选择",
       "url": "https://github.com/eveningwater/ew-color-picker",
       "repo_url": "https://github.com/eveningwater/ew-color-picker",
       "releases_url": "https://github.com/eveningwater/ew-color-picker/releases",
@@ -2245,7 +2396,9 @@
         "工具"
       ],
       "score": 83.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "ew-color-picker",
+      "translated": true
     },
     {
       "id": "url:https://appscreenmark.mioking.com/zh",
@@ -2268,7 +2421,9 @@
         "工具"
       ],
       "score": 82.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "AppScreenMark",
+      "translated": true
     },
     {
       "id": "github:montagesubs/subtitle-translator",
@@ -2314,7 +2469,9 @@
         "工具"
       ],
       "score": 80.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "101Movies",
+      "translated": true
     },
     {
       "id": "github:diegobruegger-prog/cablepeek",
@@ -2337,7 +2494,9 @@
         "工具"
       ],
       "score": 79.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "CablePeek",
+      "translated": true
     },
     {
       "id": "github:ray-lea/argus",
@@ -2429,7 +2588,9 @@
         "工具"
       ],
       "score": 75.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "RustNet",
+      "translated": true
     },
     {
       "id": "github:l0k1ngg/how-to-train-your-gpt-zh",
@@ -2518,7 +2679,9 @@
       "updated_at": "",
       "tags": [],
       "score": 80.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 128 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/127",
@@ -2538,7 +2701,9 @@
       "updated_at": "",
       "tags": [],
       "score": 79.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 127 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/126",
@@ -2558,7 +2723,9 @@
       "updated_at": "",
       "tags": [],
       "score": 78.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 126 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/125",
@@ -2578,7 +2745,9 @@
       "updated_at": "",
       "tags": [],
       "score": 77.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 125 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/124",
@@ -2598,7 +2767,9 @@
       "updated_at": "",
       "tags": [],
       "score": 76.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 124 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/123",
@@ -2618,7 +2789,9 @@
       "updated_at": "",
       "tags": [],
       "score": 75.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 123 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/122",
@@ -2638,7 +2811,9 @@
       "updated_at": "",
       "tags": [],
       "score": 74.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 122 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/121",
@@ -2658,7 +2833,9 @@
       "updated_at": "",
       "tags": [],
       "score": 73.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 121 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/120",
@@ -2678,7 +2855,9 @@
       "updated_at": "",
       "tags": [],
       "score": 72.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 120 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/119",
@@ -2698,7 +2877,9 @@
       "updated_at": "",
       "tags": [],
       "score": 71.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 119 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/118",
@@ -2718,7 +2899,9 @@
       "updated_at": "",
       "tags": [],
       "score": 70.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 118 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/117",
@@ -2738,7 +2921,9 @@
       "updated_at": "",
       "tags": [],
       "score": 69.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 117 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/116",
@@ -2758,7 +2943,9 @@
       "updated_at": "",
       "tags": [],
       "score": 68.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 116 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/115",
@@ -2778,7 +2965,9 @@
       "updated_at": "",
       "tags": [],
       "score": 67.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 115 期",
+      "translated": true
     },
     {
       "id": "url:https://hellogithub.com/periodical/volume/114",
@@ -2798,15 +2987,17 @@
       "updated_at": "",
       "tags": [],
       "score": 66.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "HelloGitHub 第 114 期",
+      "translated": true
     },
     {
       "id": "url:https://tinysfo.com/",
-      "title": "I made a tiny live replica of SFO",
+      "title": "我制作了一个旧金山国际机场（SFO）的微型仿真模型",
       "url": "https://tinysfo.com/",
       "repo_url": "",
       "releases_url": "",
-      "description": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up",
+      "description": "大家好！过去几周，我一直在制作一个可以在浏览器中运行的旧金山国际机场（SFO）微型模型。它有实时的飞机、真实的空中交通管制、定制涂装、机场捷运、湾区捷运，还有一大堆彩蛋！我从小",
       "category": "external",
       "source": "Show HN",
       "language": "",
@@ -2820,15 +3011,18 @@
         "Show HN"
       ],
       "score": 730.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up",
+      "translated": true,
+      "title_orig": "I made a tiny live replica of SFO"
     },
     {
       "id": "url:https://bouncemarket.minhanhday.com/",
-      "title": "bouncemarket – a live prediction market game for a bouncing ball",
+      "title": "bouncemarket – 一款有关弹跳球的实时预测市场游戏",
       "url": "https://bouncemarket.minhanhday.com/",
       "repo_url": "",
       "releases_url": "",
-      "description": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a sma",
+      "description": "一个球将落下。对它落下的位置进行交易。这款游戏是我做的！一些技术细节：整个落球过程在服务器端进行模拟，然后以服务器推送事件的形式流式传输到每个客户端，延迟为",
       "category": "external",
       "source": "Show HN",
       "language": "",
@@ -2842,11 +3036,14 @@
         "Show HN"
       ],
       "score": 508.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "a ball will fall. trade on where it lands. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a sma",
+      "translated": true,
+      "title_orig": "bouncemarket – a live prediction market game for a bouncing ball"
     },
     {
       "id": "url:https://gpu-demo-gallery.pages.dev/",
-      "title": "Old Nvidia and ATI tech demos, running again in the browser",
+      "title": "旧版Nvidia和ATI技术演示，再次在浏览器中运行",
       "url": "https://gpu-demo-gallery.pages.dev/",
       "repo_url": "",
       "releases_url": "",
@@ -2864,15 +3061,17 @@
         "Show HN"
       ],
       "score": 398.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "Old Nvidia and ATI tech demos, running again in the browser",
+      "translated": true
     },
     {
       "id": "github:weavon/weavon",
-      "title": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "title": "Weavon，99.93% Pandoc，9.3 MB Rust，快15-50倍，无需TeX即可生成PDF",
       "url": "https://github.com/weavon/weavon",
       "repo_url": "https://github.com/weavon/weavon",
       "releases_url": "https://github.com/weavon/weavon/releases",
-      "description": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single",
+      "description": "HN大家好，我开发了Weavon，这是一个用安全的Rust编写的Pandoc 3.13替代品，可直接替换。Pandoc 以 195 MB 的二进制文件形式提供，生成 PDF 文件通常需要安装数 GB 的 TeX Live。Weavon是一个单独的",
       "category": "external",
       "source": "Show HN",
       "language": "",
@@ -2886,15 +3085,18 @@
         "Show HN"
       ],
       "score": 432.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust. Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single",
+      "translated": true,
+      "title_orig": "Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX"
     },
     {
       "id": "url:http://themouseless.dev/vim/",
-      "title": "I wrote an entire Vim manual over 4 years",
+      "title": "我花了4年时间写了一整本Vim手册",
       "url": "http://themouseless.dev/vim/",
       "repo_url": "",
       "releases_url": "",
-      "description": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi",
+      "description": "我很高兴地宣布，我将出版新书《Learning to Play Vim》。十多年前，当我开始使用Vim时，我希望有一本手册教大家如何使用这款出色的编辑器。",
       "category": "external",
       "source": "Show HN",
       "language": "",
@@ -2908,11 +3110,14 @@
         "Show HN"
       ],
       "score": 376.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "I'm glad to announce that I'm releasing my new book, Learning to Play Vim. When I started using Vim more than a decade ago, I wished there was a manual out there teaching how to use this fantastic edi",
+      "translated": true,
+      "title_orig": "I wrote an entire Vim manual over 4 years"
     },
     {
       "id": "github:welcome-to-the-sunny-side/misa77",
-      "title": "misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "title": "misa77 – 解压缩速度比 zstd 快 3 倍，压缩比更高",
       "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
       "repo_url": "https://github.com/welcome-to-the-sunny-side/misa77",
       "releases_url": "https://github.com/welcome-to-the-sunny-side/misa77/releases",
@@ -2930,11 +3135,13 @@
         "Show HN"
       ],
       "score": 334.5,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "translated": true
     },
     {
       "id": "url:https://playground.archlang.uk/",
-      "title": "ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "title": "ArchLang – 以代码形式呈现的平面图，可编译为SVG/DXF/PDF",
       "url": "https://playground.archlang.uk/",
       "repo_url": "",
       "releases_url": "",
@@ -2952,7 +3159,9 @@
         "Show HN"
       ],
       "score": 307.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+      "translated": true
     },
     {
       "id": "github:gary23w/f-ck_data_brokers",
@@ -2974,11 +3183,13 @@
         "Show HN"
       ],
       "score": 292.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "Fuck_data_brokers.py",
+      "translated": true
     },
     {
       "id": "url:https://draftmux.raine.dev/",
-      "title": "A GUI for polishing the text your coding agent writes",
+      "title": "用于润色您的编码代理所写文本的图形用户界面",
       "url": "https://draftmux.raine.dev/",
       "repo_url": "",
       "releases_url": "",
@@ -2996,15 +3207,17 @@
         "Show HN"
       ],
       "score": 288.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "A GUI for polishing the text your coding agent writes",
+      "translated": true
     },
     {
       "id": "url:https://p.migdal.pl/kanly/",
-      "title": "Learn Japanese kanji by understanding their parts",
+      "title": "通过了解汉字的组成部分来学习日语汉字",
       "url": "https://p.migdal.pl/kanly/",
       "repo_url": "",
       "releases_url": "",
-      "description": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncr",
+      "description": "嗨！因为我要去日本旅行，所以我想学一些基础知识。我先用一个单人版应用程序学习了平假名和片假名 https://github.com/stared/vibe-japanese（请注意，有些记忆法比较奇特）。",
       "category": "external",
       "source": "Show HN",
       "language": "",
@@ -3018,11 +3231,14 @@
         "Show HN"
       ],
       "score": 255.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Hi! Since I was traveling to Japan, I wanted to learn the basics. I started with hiragana and katakana with an app-for-one https://github.com/stared/vibe-japanese (beware, some mnemonics are idiosyncr",
+      "translated": true,
+      "title_orig": "Learn Japanese kanji by understanding their parts"
     },
     {
       "id": "url:https://devicedaw.github.io/",
-      "title": "Device, a free open-source DAW for Mac, Windows and Linux",
+      "title": "Device，一款适用于Mac、Windows和Linux的免费开源DAW",
       "url": "https://devicedaw.github.io/",
       "repo_url": "",
       "releases_url": "",
@@ -3040,15 +3256,17 @@
         "Show HN"
       ],
       "score": 258.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "Device, a free open-source DAW for Mac, Windows and Linux",
+      "translated": true
     },
     {
       "id": "url:https://scriptor-pro.github.io/luciole-mono/",
-      "title": "Luciole Mono – terminal font designed for legibility",
+      "title": "Luciole Mono – 为易读性而设计的终端字体",
       "url": "https://scriptor-pro.github.io/luciole-mono/",
       "repo_url": "",
       "releases_url": "",
-      "description": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the",
+      "description": "TLDR：Atkinson Hyperlegible Mono的替代字体Luciole Mono是Luciole的衍生字体，具有相似的风格。Luciole由Laurent Bourcellier和Jonathan Perez在",
       "category": "external",
       "source": "Show HN",
       "language": "",
@@ -3062,11 +3280,14 @@
         "Show HN"
       ],
       "score": 228.0,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the",
+      "translated": true,
+      "title_orig": "Luciole Mono – terminal font designed for legibility"
     },
     {
       "id": "url:https://guitarist.tools",
-      "title": "Open-source guitar practice studio with stem extraction and NAM rigs",
+      "title": "开源吉他练习工作室，具备音轨分离和NAM装备",
       "url": "https://guitarist.tools",
       "repo_url": "",
       "releases_url": "",
@@ -3084,15 +3305,17 @@
         "Show HN"
       ],
       "score": 219.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "Open-source guitar practice studio with stem extraction and NAM rigs",
+      "translated": true
     },
     {
       "id": "url:https://dragdropmath.com/",
-      "title": "DragDropMath – Learn math by feel",
+      "title": "DragDropMath – 用感觉学数学",
       "url": "https://dragdropmath.com/",
       "repo_url": "",
       "releases_url": "",
-      "description": "Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their",
+      "description": "大家好！我是一名专业物理学家，我整天都在处理方程式和数学表达式中的符号。在攻读博士学位期间（将近20年前），我注意到，这些符号似乎有其",
       "category": "external",
       "source": "Show HN",
       "language": "",
@@ -3106,11 +3329,14 @@
         "Show HN"
       ],
       "score": 207.5,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their",
+      "translated": true,
+      "title_orig": "DragDropMath – Learn math by feel"
     },
     {
       "id": "url:https://scene.p10node.org/en",
-      "title": "Scene.p10node – A handbook of camera angles, shots and film technique",
+      "title": "Scene.p10node – 摄影机角度、镜头和电影技巧手册",
       "url": "https://scene.p10node.org/en",
       "repo_url": "",
       "releases_url": "",
@@ -3128,7 +3354,9 @@
         "Show HN"
       ],
       "score": 193.0,
-      "is_new": true
+      "is_new": true,
+      "title_orig": "Scene.p10node – A handbook of camera angles, shots and film technique",
+      "translated": true
     },
     {
       "id": "url:https://www.v2ex.com/t/1262854",
@@ -3187,13 +3415,13 @@
       "stars": null,
       "stars_period": null,
       "stars_per_day": null,
-      "points": 17,
+      "points": 18,
       "created_at": "2026-12-07",
       "updated_at": "",
       "tags": [
         "分享创造"
       ],
-      "score": 86.0,
+      "score": 87.0,
       "is_new": true
     },
     {
@@ -3216,7 +3444,9 @@
         "分享创造"
       ],
       "score": 68.5,
-      "is_new": true
+      "is_new": true,
+      "description_orig": "https://i.imgur.com/6K54FII.jpeg",
+      "translated": true
     },
     {
       "id": "url:https://www.v2ex.com/t/1262824",
@@ -3275,13 +3505,13 @@
       "stars": null,
       "stars_period": null,
       "stars_per_day": null,
-      "points": 1,
+      "points": 2,
       "created_at": "2026-12-07",
       "updated_at": "",
       "tags": [
         "开源自荐"
       ],
-      "score": 68.0,
+      "score": 69.0,
       "is_new": true
     },
     {

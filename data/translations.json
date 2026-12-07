@@ -1,0 +1,448 @@
+{
+  "entries": {
+    "04b90fed28cd99ad": {
+      "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。",
+      "updated": "2026-12-07"
+    },
+    "057b9bda2ddc59e3": {
+      "zh": "适用于 Blender 的 AI 助手和 MCP 服务器：可视化聊天、场景工具、多代理工作流。可与 ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode 配合使用。Blender AI 插件、3D 智能助手、bpy Python 脚本、MCP 集成。",
+      "updated": "2026-12-07"
+    },
+    "0642c07171b0dd5a": {
+      "zh": "前身为 KrillinAI，是一款支持 120 多种语言的视频翻译和配音工具。由 Codex 提供支持的面向创作者的开源 AI 工作空间。视频下载器、视频翻译、视频创作、图像、音频以及使用 Agent 进行编辑，一站式搞定。适用于您的社交媒体，如 YouTube、TikTok、Instagram 等。",
+      "updated": "2026-12-07"
+    },
+    "09011693c0cf2cee": {
+      "zh": "HelloGitHub 第 117 期",
+      "updated": "2026-12-07"
+    },
+    "09fe2fd3328a66f9": {
+      "zh": "最快、最便宜、最高效的开源代理工具。在一台 10 美元的 VPS 上运行 500 多个代理。",
+      "updated": "2026-12-07"
+    },
+    "0a799d76b0c4420b": {
+      "zh": "通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。",
+      "updated": "2026-12-07"
+    },
+    "0c6538c283d52087": {
+      "zh": "SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。",
+      "updated": "2026-12-07"
+    },
+    "0f13ec5175e8c3d5": {
+      "zh": "ArchLang – 以代码形式呈现的平面图，可编译为SVG/DXF/PDF",
+      "updated": "2026-12-07"
+    },
+    "0fa414079d412798": {
+      "zh": "Bitcoin Core集成/暂存树",
+      "updated": "2026-12-07"
+    },
+    "11ac50a2a06f1155": {
+      "zh": "HelloGitHub 第 118 期",
+      "updated": "2026-12-07"
+    },
+    "123e541a1b6d4c06": {
+      "zh": "Cursor 插件规范和官方插件",
+      "updated": "2026-12-07"
+    },
+    "14d3f2099f1027c7": {
+      "zh": "开源 AI 视频代理：将任何编码代理转变为视频代理，并配备编辑器，可更改其制作的任何内容。",
+      "updated": "2026-12-07"
+    },
+    "15f95a7bef0e044e": {
+      "zh": "将您付费的所有套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）集中起来，并在任何代理中使用：Claude Code、Codex、Claude Desktop……当一个套餐用完时，下一个套餐将接替使用。",
+      "updated": "2026-12-07"
+    },
+    "1c70158779694dd4": {
+      "zh": "HelloGitHub 第 123 期",
+      "updated": "2026-12-07"
+    },
+    "215b162962e981e6": {
+      "zh": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。",
+      "updated": "2026-12-07"
+    },
+    "267db1cab3dd97bb": {
+      "zh": "开源吉他练习工作室，具备音轨分离和NAM装备",
+      "updated": "2026-12-07"
+    },
+    "2948c35a9fd047d8": {
+      "zh": "一款适用于 Android 的设备端 AI 代理，可操作应用程序和网页为您完成任务。",
+      "updated": "2026-12-07"
+    },
+    "29b48d260b874756": {
+      "zh": "我很高兴地宣布，我将出版新书《Learning to Play Vim》。十多年前，当我开始使用Vim时，我希望有一本手册教大家如何使用这款出色的编辑器。",
+      "updated": "2026-12-07"
+    },
+    "2a4570fbcee7d1a7": {
+      "zh": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
+      "updated": "2026-12-07"
+    },
+    "2b62412fd15e017d": {
+      "zh": "HelloGitHub 第 122 期",
+      "updated": "2026-12-07"
+    },
+    "2ba47ef83008325e": {
+      "zh": "PhotoCraft：一款完全使用 Rust 语言从头编写的开源照片编辑器",
+      "updated": "2026-12-07"
+    },
+    "2bc8c4b134da27f4": {
+      "zh": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。",
+      "updated": "2026-12-07"
+    },
+    "2d510f52050049f7": {
+      "zh": "用户友好的 AI 界面（支持 Ollama、OpenAI API 等）",
+      "updated": "2026-12-07"
+    },
+    "2edf8c4a197361c3": {
+      "zh": "HelloGitHub 第 115 期",
+      "updated": "2026-12-07"
+    },
+    "2ffa43fb16d297ab": {
+      "zh": "由热门品牌设计系统进行的 DESIGN.md 文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
+      "updated": "2026-12-07"
+    },
+    "335d328579f770b5": {
+      "zh": "功能丰富的命令行音频/视频下载器",
+      "updated": "2026-12-07"
+    },
+    "33c79321a020b27b": {
+      "zh": "自由软件媒体系统 - 服务器后端和API",
+      "updated": "2026-12-07"
+    },
+    "33e7dbb92491f7b9": {
+      "zh": "HelloGitHub 第 121 期",
+      "updated": "2026-12-07"
+    },
+    "419c41ef6b7c6909": {
+      "zh": "TLDR：Atkinson Hyperlegible Mono的替代字体Luciole Mono是Luciole的衍生字体，具有相似的风格。Luciole由Laurent Bourcellier和Jonathan Perez在",
+      "updated": "2026-12-07"
+    },
+    "42f1402f230b5643": {
+      "zh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
+      "updated": "2026-12-07"
+    },
+    "43e617462c515e12": {
+      "zh": "misterdownloadmanager：终极开源、无污染下载管理器，完全使用纯 Rust 语言从头编写，适用于 Windows、Mac 和 Linux",
+      "updated": "2026-12-07"
+    },
+    "4942520d6ecdbc97": {
+      "zh": "一个球将落下。对它落下的位置进行交易。这款游戏是我做的！一些技术细节：整个落球过程在服务器端进行模拟，然后以服务器推送事件的形式流式传输到每个客户端，延迟为",
+      "updated": "2026-12-07"
+    },
+    "4a4eb28032c525a4": {
+      "zh": "面向团队及其代理的 AI 原生引擎。多线束、多代理、自托管。",
+      "updated": "2026-12-07"
+    },
+    "4a7001ab27d423bb": {
+      "zh": "ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。",
+      "updated": "2026-12-07"
+    },
+    "4d9b5cb99eeb88e6": {
+      "zh": "轻量级跨平台数据库客户端，支持 100 多种数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI、MCP 服务器、CLI、桌面端和 Docker。| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+      "updated": "2026-12-07"
+    },
+    "5008d81703ea18cd": {
+      "zh": "我花了4年时间写了一整本Vim手册",
+      "updated": "2026-12-07"
+    },
+    "51237538fc7a8b71": {
+      "zh": "一种 Claude 技能，可将基于氛围编码、看起来像 AI 的 UI 转换为经过设计的界面",
+      "updated": "2026-12-07"
+    },
+    "53a7852ca2b39ffd": {
+      "zh": "在 Windows 桌面上运行 macOS 应用程序，具备后台运行时和集成的应用程序窗口。",
+      "updated": "2026-12-07"
+    },
+    "56bff620eb1956a3": {
+      "zh": "自托管 AI 工作空间。",
+      "updated": "2026-12-07"
+    },
+    "56fd4bba3486dd1f": {
+      "zh": "用于润色您的编码代理所写文本的图形用户界面",
+      "updated": "2026-12-07"
+    },
+    "5a65c19673018ef2": {
+      "zh": "适用于团队的多玩家客服代表工具",
+      "updated": "2026-12-07"
+    },
+    "5d0d6f9824bcbef0": {
+      "zh": "一个专为与 Stitch MCP 服务器配合使用的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
+      "updated": "2026-12-07"
+    },
+    "5de1ba88c1191818": {
+      "zh": "专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI 和 MCP 服务器",
+      "updated": "2026-12-07"
+    },
+    "5fef922084845475": {
+      "zh": "嗨！因为我要去日本旅行，所以我想学一些基础知识。我先用一个单人版应用程序学习了平假名和片假名 https://github.com/stared/vibe-japanese（请注意，有些记忆法比较奇特）。",
+      "updated": "2026-12-07"
+    },
+    "6069f538d2858c3c": {
+      "zh": "101Movies",
+      "updated": "2026-12-07"
+    },
+    "6269789f602911a5": {
+      "zh": "HelloGitHub 第 119 期",
+      "updated": "2026-12-07"
+    },
+    "70b0354aa0235b69": {
+      "zh": "MCP 文件系统工具",
+      "updated": "2026-12-07"
+    },
+    "776f1b5cb5788e93": {
+      "zh": "HelloGitHub 第 124 期",
+      "updated": "2026-12-07"
+    },
+    "78fd6ae2a398c666": {
+      "zh": "Readest是一款现代化的功能丰富的电子书阅读器，专为 avid 读者设计，提供无缝的跨平台访问、强大的工具和直观的界面，以提升您的阅读体验。",
+      "updated": "2026-12-07"
+    },
+    "79d6cfec17c57f33": {
+      "zh": "HelloGitHub 第 125 期",
+      "updated": "2026-12-07"
+    },
+    "79dbfc6883cfbdee": {
+      "zh": "HelloGitHub 第 127 期",
+      "updated": "2026-12-07"
+    },
+    "7a93b0713f85b363": {
+      "zh": "CablePeek",
+      "updated": "2026-12-07"
+    },
+    "8348292f47d3621e": {
+      "zh": "大家好！我是一名专业物理学家，我整天都在处理方程式和数学表达式中的符号。在攻读博士学位期间（将近20年前），我注意到，这些符号似乎有其",
+      "updated": "2026-12-07"
+    },
+    "83f99b114f2e6379": {
+      "zh": "AppScreenMark",
+      "updated": "2026-12-07"
+    },
+    "8631094c2598ff17": {
+      "zh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。",
+      "updated": "2026-12-07"
+    },
+    "8798969670878d4f": {
+      "zh": "产品经理技能市场：100 多项自主技能、命令和插件——从发现到策略、执行、发布和增长。",
+      "updated": "2026-12-07"
+    },
+    "8866906bd2ec27b3": {
+      "zh": "打造任何东西：了解任何软件的运作方式，并打造您自己的软件。",
+      "updated": "2026-12-07"
+    },
+    "8a1758056753cabb": {
+      "zh": "Weavon，99.93% Pandoc，9.3 MB Rust，快15-50倍，无需TeX即可生成PDF",
+      "updated": "2026-12-07"
+    },
+    "8c69208519627430": {
+      "zh": "https://i.imgur.com/6K54FII.jpeg",
+      "updated": "2026-12-07"
+    },
+    "8d1ff26a141d4ee7": {
+      "zh": "便携式文件服务器，具备加速断点续传上传、重复数据删除、WebDAV、SFTP、FTP、TFTP、zeroconf、媒体索引器、缩略图++等功能，一应俱全",
+      "updated": "2026-12-07"
+    },
+    "91b5a400928c55c5": {
+      "zh": "Scene.p10node – 摄影机角度、镜头和电影技巧手册",
+      "updated": "2026-12-07"
+    },
+    "92f209e7344165c3": {
+      "zh": "一个行之有效的代理技能框架和软件开发方法。",
+      "updated": "2026-12-07"
+    },
+    "93b4b1aedc08697d": {
+      "zh": "您的轻量级开源个人代理。",
+      "updated": "2026-12-07"
+    },
+    "96523fe23f4c46c0": {
+      "zh": "🗂️一个支持多存储的文件列表/WebDAV 程序，由 Gin 和 Solidjs 提供支持。/ 一个支持多存储的文件列表/WebDAV 程序，使用 Gin 和 Solidjs。",
+      "updated": "2026-12-07"
+    },
+    "978f96e79be0cd27": {
+      "zh": "专业的 Antigravity 账户管理器和切换器。一键无缝切换 Antigravity Tools 账号。使用 Tauri v2 + React（Rust）构建。专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+      "updated": "2026-12-07"
+    },
+    "991e3a7fe33c8bd7": {
+      "zh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
+      "updated": "2026-12-07"
+    },
+    "9b8ed28423f60ae5": {
+      "zh": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
+      "updated": "2026-12-07"
+    },
+    "9e66fd2cafe2a3e6": {
+      "zh": "HelloGitHub 第 128 期",
+      "updated": "2026-12-07"
+    },
+    "9f573bdc32b0c415": {
+      "zh": "DragDropMath – 用感觉学数学",
+      "updated": "2026-12-07"
+    },
+    "a120502add81c9bb": {
+      "zh": "Luciole Mono – 为易读性而设计的终端字体",
+      "updated": "2026-12-07"
+    },
+    "a4ff3afbfe61e0ba": {
+      "zh": "共享任务看板，让人们和 AI 编程代理作为队友一起工作。源代码可用，可自托管。",
+      "updated": "2026-12-07"
+    },
+    "a601687c64b0b4ca": {
+      "zh": "通过了解汉字的组成部分来学习日语汉字",
+      "updated": "2026-12-07"
+    },
+    "a62ec232552f6cfd": {
+      "zh": "JavaScript 动画引擎",
+      "updated": "2026-12-07"
+    },
+    "a64057f449681475": {
+      "zh": "颜色选择",
+      "updated": "2026-12-07"
+    },
+    "a9f17b6e458452a5": {
+      "zh": "HN大家好，我开发了Weavon，这是一个用安全的Rust编写的Pandoc 3.13替代品，可直接替换。Pandoc 以 195 MB 的二进制文件形式提供，生成 PDF 文件通常需要安装数 GB 的 TeX Live。Weavon是一个单独的",
+      "updated": "2026-12-07"
+    },
+    "aa624f7b8056b885": {
+      "zh": "功能齐全的下载管理器。",
+      "updated": "2026-12-07"
+    },
+    "ab41334f0acec14d": {
+      "zh": "Game-Anything：玩游戏。学任何东西",
+      "updated": "2026-12-07"
+    },
+    "ad041aa7c47dcc6f": {
+      "zh": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 tok/s，22 GB VRAM 中 64K ctx，Tiny C + 热重载）。",
+      "updated": "2026-12-07"
+    },
+    "af2ed60bda3e7e03": {
+      "zh": "HelloGitHub 第 116 期",
+      "updated": "2026-12-07"
+    },
+    "b4c66a09f2c118ca": {
+      "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
+      "updated": "2026-12-07"
+    },
+    "b4f7fd21b4375998": {
+      "zh": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含的 HTML + SVG。无阴影。无Mermaid杂乱。",
+      "updated": "2026-12-07"
+    },
+    "b829546d652904c7": {
+      "zh": "所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。",
+      "updated": "2026-12-07"
+    },
+    "bb61c9e56ac099e4": {
+      "zh": "旧版Nvidia和ATI技术演示，再次在浏览器中运行",
+      "updated": "2026-12-07"
+    },
+    "bb846881f6a5075c": {
+      "zh": "Entropy",
+      "updated": "2026-12-07"
+    },
+    "c166f4441683079b": {
+      "zh": "HelloGitHub 第 114 期",
+      "updated": "2026-12-07"
+    },
+    "c1b39afb525eeb0d": {
+      "zh": "一款跨平台桌面多合一助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io",
+      "updated": "2026-12-07"
+    },
+    "c2004a93e59f225d": {
+      "zh": "一款可以加速下载的下载管理器",
+      "updated": "2026-12-07"
+    },
+    "c4123aaafff4a677": {
+      "zh": "插件式媒体播放器",
+      "updated": "2026-12-07"
+    },
+    "cb1c2e0d33802f1b": {
+      "zh": "Device，一款适用于Mac、Windows和Linux的免费开源DAW",
+      "updated": "2026-12-07"
+    },
+    "cb88b1471f148e7f": {
+      "zh": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
+      "updated": "2026-12-07"
+    },
+    "ccd9622403c8c2c7": {
+      "zh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
+      "updated": "2026-12-07"
+    },
+    "cfee8c7b3fc34f14": {
+      "zh": "misa77 – 解压缩速度比 zstd 快 3 倍，压缩比更高",
+      "updated": "2026-12-07"
+    },
+    "d1926a3706c5f5b1": {
+      "zh": "无需训练的语言模型修改：移除审查、抑制胡言乱语、减少谄媚等",
+      "updated": "2026-12-07"
+    },
+    "d2944f95b335cb3b": {
+      "zh": "HelloGitHub 第 120 期",
+      "updated": "2026-12-07"
+    },
+    "d85ddcbad2e212ee": {
+      "zh": "官方 Crawl4AI 云：面向 AI 代理的托管式网页抓取、提取和搜索 API。免费 API 密钥，每月 1,000 点积分，无需绑定银行卡。完全开源：此代码库是为其提供支持的 Apache-2.0 爬虫，您可以自行托管。",
+      "updated": "2026-12-07"
+    },
+    "d902a2fba0a0459c": {
+      "zh": "在一个协作工作空间中，借助丰富的AI模型和工具支持，构建Agentic工作流和RAG管道。在云端、VPC 或自托管环境中部署，让团队无需重建技术栈即可从原型阶段过渡到生产阶段。",
+      "updated": "2026-12-07"
+    },
+    "db17bbad205290f3": {
+      "zh": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验",
+      "updated": "2026-12-07"
+    },
+    "de8a241f8027d18b": {
+      "zh": "🐹 开源的 Mac 和 PC 清理工具。让您的电脑保持干净、轻盈，运行如新。快速的 CLI，以及原生 Mac 和 Windows 应用程序。",
+      "updated": "2026-12-07"
+    },
+    "dfe1a3e2b4fb8797": {
+      "zh": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
+      "updated": "2026-12-07"
+    },
+    "e602721361b22149": {
+      "zh": "来自世界各地的公开 IPTV 频道合集",
+      "updated": "2026-12-07"
+    },
+    "e7de93934fbac021": {
+      "zh": "bouncemarket – 一款有关弹跳球的实时预测市场游戏",
+      "updated": "2026-12-07"
+    },
+    "e9daf84d54ca74e8": {
+      "zh": "用于管理 Markdown 知识库的桌面应用程序",
+      "updated": "2026-12-07"
+    },
+    "ebe1bbc3b1dffef2": {
+      "zh": "您已经完成了创作。现在该炫耀一下了。只需一个命令，即可将您刚刚创建的项目转变为一段简短且可分享的发布视频。",
+      "updated": "2026-12-07"
+    },
+    "ef94789ade52207b": {
+      "zh": "HelloGitHub 第 126 期",
+      "updated": "2026-12-07"
+    },
+    "f0e9a1cb3c9013f5": {
+      "zh": "原版 OmniGet。免费下载器，适用于 YouTube、音乐以及您购买的课程（Hotmart、Udemy、Kiwify），还提供本地 MCP 服务器，以便 Claude Code、Codex 和 Cursor 可以使用您的已登录账户、内置浏览器和文件。开源，适用于 Windows、macOS 和 Linux。",
+      "updated": "2026-12-07"
+    },
+    "f1ba2b4ba78e66df": {
+      "zh": "Fuck_data_brokers.py",
+      "updated": "2026-12-07"
+    },
+    "f46cbe62de17606e": {
+      "zh": "使用 AI 代理克隆任何爆款视频。不仅仅是脚本，而是整个工作流程：更换面部、台词、B 辑镜头，一条命令即可发布 100 个版本，并获得 1 亿次观看量。",
+      "updated": "2026-12-07"
+    },
+    "f80d013f83a27428": {
+      "zh": "大家好！过去几周，我一直在制作一个可以在浏览器中运行的旧金山国际机场（SFO）微型模型。它有实时的飞机、真实的空中交通管制、定制涂装、机场捷运、湾区捷运，还有一大堆彩蛋！我从小",
+      "updated": "2026-12-07"
+    },
+    "f9c4b29083ece345": {
+      "zh": "RustNet",
+      "updated": "2026-12-07"
+    },
+    "fad7369e959508f9": {
+      "zh": "生成式UI的开放标准",
+      "updated": "2026-12-07"
+    },
+    "fb1eac03f4a76c1b": {
+      "zh": "我制作了一个旧金山国际机场（SFO）的微型仿真模型",
+      "updated": "2026-12-07"
+    }
+  }
+}
