@@ -3,6 +3,10 @@
   "timezone_offset_hours": 8,
   "history_retention_days": 180,
   "new_badge_days": 7,
+  "translation": {
+    "enabled": true,
+    "target_lang": "zh-CN"
+  },
   "github": {
     "trending_enabled": true,
     "trending_limit": 20,

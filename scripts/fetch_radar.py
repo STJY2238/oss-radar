@@ -16,6 +16,7 @@ if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 
 from render import render_readme, update_history, write_dashboard_data  # noqa: E402
+from translator import translate_items  # noqa: E402
 from sources import (  # noqa: E402
     fetch_appinn,
     fetch_github_category,
@@ -391,6 +392,7 @@ def run_radar(
     tz_local = timezone(timedelta(hours=offset_hours))
     now_local = now_utc.astimezone(tz_local)
 
+    translation_stats = {"translated": 0, "cached": 0, "failed": 0}
     if demo:
         items, statuses = build_demo_data(now_utc)
     else:
@@ -400,6 +402,30 @@ def run_radar(
             for st in statuses:
                 print(f" - {st['name']}: {st.get('error')}", file=sys.stderr)
             return 1
+
+        trans_cfg = config.get("translation", {})
+        if trans_cfg.get("enabled", True):
+            translation_stats = translate_items(
+                items,
+                cache_path=None if dry_run else (root_dir / "data" / "translations.json"),
+                now_utc=now_utc,
+                enabled=True,
+                target_lang=str(trans_cfg.get("target_lang", "zh-CN")),
+                retention_days=int(config.get("history_retention_days", 180)),
+            )
+            translated_total = translation_stats["translated"] + translation_stats["cached"]
+            statuses.append(
+                {
+                    "name": "自动中文翻译",
+                    "ok": translated_total > 0 or translation_stats["failed"] == 0,
+                    "count": translated_total,
+                    "error": (
+                        f"失败 {translation_stats['failed']} 项"
+                        if translation_stats["failed"]
+                        else ""
+                    ),
+                }
+            )
 
     history_path = root_dir / "data" / "history.json"
     if not dry_run:
@@ -452,6 +478,7 @@ def run_radar(
             "is_demo": bool(demo),
             "total_items": len(items),
             "new_items": sum(1 for item in items if item.get("is_new")),
+            "translation": translation_stats,
         },
         "categories": categories_meta,
         "sources_status": statuses,

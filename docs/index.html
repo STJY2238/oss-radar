@@ -308,6 +308,16 @@
       overflow: hidden;
     }
 
+    .card-orig {
+      margin: 0;
+      color: var(--text-muted);
+      opacity: 0.78;
+      font-size: 0.78rem;
+      border-left: 2px solid var(--border);
+      padding-left: 8px;
+      word-break: break-word;
+    }
+
     .card-footer {
       display: flex;
       justify-content: space-between;
@@ -399,6 +409,7 @@
       <div class="controls-row">
         <input id="search-input" class="search-input" type="search" placeholder="搜索项目名称、简介、语言、标签或来源（例如：tauri / webdav / 播放器）…" />
         <button id="new-only-btn" class="btn" type="button">🆕 仅看新发现</button>
+        <button id="show-orig-btn" class="btn" type="button">🌐 显示英文原文</button>
         <select id="sort-select" class="select-input" aria-label="排序方式">
           <option value="score">默认综合热度</option>
           <option value="stars">总 Star 降序</option>
@@ -447,6 +458,7 @@
         activeTab: "all",
         search: "",
         newOnly: false,
+        showOrig: false,
         sortBy: "score",
         favorites: loadFavorites()
       };
@@ -458,6 +470,7 @@
         errorBanner: document.getElementById("error-banner"),
         searchInput: document.getElementById("search-input"),
         newOnlyBtn: document.getElementById("new-only-btn"),
+        showOrigBtn: document.getElementById("show-orig-btn"),
         sortSelect: document.getElementById("sort-select"),
         tabsRow: document.getElementById("tabs-row"),
         resultCount: document.getElementById("result-count"),
@@ -555,7 +568,9 @@
           if (q) {
             const haystack = [
               item.title,
+              item.title_orig,
               item.description,
+              item.description_orig,
               item.source,
               item.language,
               Array.isArray(item.tags) ? item.tags.join(" ") : ""
@@ -663,6 +678,16 @@
         desc.className = "card-desc";
         desc.textContent = item.description || "暂无简介，点击标题查看详情。";
 
+        let origBlock = null;
+        if (state.showOrig && (item.title_orig || item.description_orig)) {
+          origBlock = document.createElement("p");
+          origBlock.className = "card-orig";
+          const parts = [];
+          if (item.title_orig) parts.push(item.title_orig);
+          if (item.description_orig) parts.push(item.description_orig);
+          origBlock.textContent = "原文：" + parts.join(" — ");
+        }
+
         const footer = document.createElement("div");
         footer.className = "card-footer";
 
@@ -719,6 +744,7 @@
         card.appendChild(top);
         card.appendChild(pills);
         card.appendChild(desc);
+        if (origBlock) card.appendChild(origBlock);
         card.appendChild(footer);
         return card;
       }
@@ -799,6 +825,12 @@
       els.newOnlyBtn.addEventListener("click", function () {
         state.newOnly = !state.newOnly;
         els.newOnlyBtn.classList.toggle("btn-active", state.newOnly);
+        renderCards();
+      });
+
+      els.showOrigBtn.addEventListener("click", function () {
+        state.showOrig = !state.showOrig;
+        els.showOrigBtn.classList.toggle("btn-active", state.showOrig);
         renderCards();
       });
 

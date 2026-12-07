@@ -17,6 +17,12 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 from fetch_radar import run_radar  # noqa: E402
 from render import render_readme, update_history  # noqa: E402
+from translator import (  # noqa: E402
+    needs_translation,
+    parse_google_gtx_response,
+    parse_mymemory_response,
+    translate_items,
+)
 from sources import (  # noqa: E402
     make_item,
     parse_github_trending_html,
@@ -292,6 +298,142 @@ class TestRadar(unittest.TestCase):
             data = json.loads((tmp_dir / "docs" / "data.json").read_text(encoding="utf-8"))
             self.assertTrue(data["meta"]["is_demo"])
             self.assertGreater(len(data["items"]), 10)
+
+    def test_needs_translation_and_response_parsers(self) -> None:
+        self.assertTrue(needs_translation("Fast cross-platform downloader written in Rust."))
+        self.assertFalse(needs_translation("一款基于 Rust 的跨平台高速下载器。"))
+        self.assertFalse(needs_translation("支持 WebDAV 挂载的开源网盘客户端，开箱即用。"))
+        self.assertFalse(needs_translation("CLI"))
+        self.assertFalse(needs_translation(""))
+
+        gtx_payload = [[["跨平台高速下载器", "Fast downloader", None, None]], None, "en"]
+        self.assertEqual(parse_google_gtx_response(gtx_payload), "跨平台高速下载器")
+
+        mm_ok = {"responseData": {"translatedText": "开源本地文件互传工具"}}
+        mm_warn = {"responseData": {"translatedText": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS"}}
+        self.assertEqual(parse_mymemory_response(mm_ok), "开源本地文件互传工具")
+        self.assertEqual(parse_mymemory_response(mm_warn), "")
+
+    def test_translate_items_with_cache_and_failures(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            cache_path = Path(tmp) / "translations.json"
+            # Pre-seed one expired entry to test pruning
+            cache_path.write_text(
+                json.dumps(
+                    {
+                        "entries": {
+                            "expired00000000": {"zh": "已过期", "updated": "2024-01-01"}
+                        }
+                    }
+                ),
+                encoding="utf-8",
+            )
+            now = datetime(2026, 12, 7, 12, 0, tzinfo=timezone.utc)
+
+            calls: list[str] = []
+
+            def fake_translate(text: str, _lang: str) -> str | None:
+                calls.append(text)
+                if "FAIL_CASE" in text:
+                    return None
+                return f"【译】{text}"
+
+            items_round1 = [
+                make_item(
+                    title="GopeedLab/gopeed",
+                    url="https://github.com/GopeedLab/gopeed",
+                    description="High speed downloader that supports all platforms.",
+                    category="cloud_download",
+                    source="GitHub Search",
+                ),
+                make_item(
+                    title="Fast WebDAV mount CLI",
+                    url="https://news.ycombinator.com/item?id=1",
+                    description="Mount your cloud drive locally in seconds.",
+                    category="external",
+                    source="Show HN",
+                ),
+                make_item(
+                    title="Broken translation item",
+                    url="https://example.com/fail",
+                    description="FAIL_CASE description should stay intact.",
+                    category="desktop",
+                    source="GitHub Search",
+                ),
+            ]
+
+            stats1 = translate_items(
+                items_round1,
+                cache_path=cache_path,
+                now_utc=now,
+                retention_days=180,
+                translate_fn=fake_translate,
+            )
+            self.assertEqual(stats1["translated"], 3)
+            self.assertEqual(stats1["failed"], 1)
+
+            # GitHub repo title must remain owner/repo, while description is translated
+            self.assertEqual(items_round1[0]["title"], "GopeedLab/gopeed")
+            self.assertNotIn("title_orig", items_round1[0])
+            self.assertEqual(
+                items_round1[0]["description"],
+                "【译】High speed downloader that supports all platforms.",
+            )
+            self.assertEqual(
+                items_round1[0]["description_orig"],
+                "High speed downloader that supports all platforms.",
+            )
+
+            # External item has both title and description translated
+            self.assertEqual(items_round1[1]["title"], "【译】Fast WebDAV mount CLI")
+            self.assertEqual(items_round1[1]["title_orig"], "Fast WebDAV mount CLI")
+            self.assertEqual(
+                items_round1[1]["description"],
+                "【译】Mount your cloud drive locally in seconds.",
+            )
+
+            # Failed item preserves original text
+            self.assertEqual(
+                items_round1[2]["description"],
+                "FAIL_CASE description should stay intact.",
+            )
+            self.assertNotIn("description_orig", items_round1[2])
+
+            # Expired cache entry was pruned
+            saved = json.loads(cache_path.read_text(encoding="utf-8"))
+            self.assertNotIn("expired00000000", saved["entries"])
+
+            # Round 2 with same non-failing items should hit cache 100% and make 0 new calls
+            calls.clear()
+            items_round2 = [
+                make_item(
+                    title="GopeedLab/gopeed",
+                    url="https://github.com/GopeedLab/gopeed",
+                    description="High speed downloader that supports all platforms.",
+                    category="cloud_download",
+                    source="GitHub Search",
+                ),
+                make_item(
+                    title="Fast WebDAV mount CLI",
+                    url="https://news.ycombinator.com/item?id=1",
+                    description="Mount your cloud drive locally in seconds.",
+                    category="external",
+                    source="Show HN",
+                ),
+            ]
+            stats2 = translate_items(
+                items_round2,
+                cache_path=cache_path,
+                now_utc=now,
+                translate_fn=fake_translate,
+            )
+            self.assertEqual(len(calls), 0)
+            self.assertEqual(stats2["cached"], 3)
+            self.assertEqual(stats2["translated"], 0)
+            self.assertEqual(
+                items_round2[0]["description"],
+                "【译】High speed downloader that supports all platforms.",
+            )
 
 
 if __name__ == "__main__":
