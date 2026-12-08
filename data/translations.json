@@ -1,5 +1,9 @@
 {
   "entries": {
+    "02f9ddf150bea375": {
+      "zh": "我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了",
+      "updated": "2026-12-08"
+    },
     "04b90fed28cd99ad": {
       "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。",
       "updated": "2026-12-07"
@@ -23,6 +27,10 @@
     "0a799d76b0c4420b": {
       "zh": "通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。",
       "updated": "2026-12-07"
+    },
+    "0be1c1f36e2db5d8": {
+      "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+      "updated": "2026-12-08"
     },
     "0c6538c283d52087": {
       "zh": "SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。",
@@ -51,6 +59,10 @@
     "15f95a7bef0e044e": {
       "zh": "将您付费的所有套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）集中起来，并在任何代理中使用：Claude Code、Codex、Claude Desktop……当一个套餐用完时，下一个套餐将接替使用。",
       "updated": "2026-12-07"
+    },
+    "19faa7425af80883": {
+      "zh": "面向编码代理的团队工作空间。将 Antigravity、Claude Code、Codex 等工具连接到一个共享看板。可自托管。",
+      "updated": "2026-12-08"
     },
     "1c70158779694dd4": {
       "zh": "HelloGitHub 第 123 期",
@@ -163,6 +175,10 @@
     "5a65c19673018ef2": {
       "zh": "适用于团队的多玩家客服代表工具",
       "updated": "2026-12-07"
+    },
+    "5b3aac76dc07aa74": {
+      "zh": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。",
+      "updated": "2026-12-08"
     },
     "5d0d6f9824bcbef0": {
       "zh": "一个专为与 Stitch MCP 服务器配合使用的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
@@ -312,6 +328,10 @@
       "zh": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 tok/s，22 GB VRAM 中 64K ctx，Tiny C + 热重载）。",
       "updated": "2026-12-07"
     },
+    "ad422ffe321c0718": {
+      "zh": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+      "updated": "2026-12-08"
+    },
     "af2ed60bda3e7e03": {
       "zh": "HelloGitHub 第 116 期",
       "updated": "2026-12-07"
@@ -416,6 +436,10 @@
       "zh": "HelloGitHub 第 126 期",
       "updated": "2026-12-07"
     },
+    "efbb02441fc3322c": {
+      "zh": "[推荐][有码]OopsPlayer v2.6.1，iPhone | iPad | AppleTV | Mac | CarPlay",
+      "updated": "2026-12-08"
+    },
     "f0e9a1cb3c9013f5": {
       "zh": "原版 OmniGet。免费下载器，适用于 YouTube、音乐以及您购买的课程（Hotmart、Udemy、Kiwify），还提供本地 MCP 服务器，以便 Claude Code、Codex 和 Cursor 可以使用您的已登录账户、内置浏览器和文件。开源，适用于 Windows、macOS 和 Linux。",
       "updated": "2026-12-07"
@@ -443,6 +467,10 @@
     "fb1eac03f4a76c1b": {
       "zh": "我制作了一个旧金山国际机场（SFO）的微型仿真模型",
       "updated": "2026-12-07"
+    },
+    "fc56e2a9e4a3afb8": {
+      "zh": "开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel，甚至仅 CPU。",
+      "updated": "2026-12-08"
     }
   }
 }
