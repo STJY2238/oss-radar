@@ -28,6 +28,10 @@
       "zh": "通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。",
       "updated": "2026-12-07"
     },
+    "0b2c0e4a5eb8e6d2": {
+      "zh": "蓝色闪蝶的高斯溅射",
+      "updated": "2026-12-10"
+    },
     "0be1c1f36e2db5d8": {
       "zh": "针对 NVIDIA Blackwell 优化的本地推理引擎",
       "updated": "2026-12-08"
@@ -35,6 +39,10 @@
     "0c6538c283d52087": {
       "zh": "SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。",
       "updated": "2026-12-07"
+    },
+    "0e6641e08a4a67c4": {
+      "zh": "打开一个应用程序。你在 iOS 中。",
+      "updated": "2026-12-10"
     },
     "0f13ec5175e8c3d5": {
       "zh": "ArchLang – 以代码形式呈现的平面图，可编译为SVG/DXF/PDF",
@@ -132,6 +140,10 @@
       "zh": "超级游戏代理——借助 AI 发布您的第一款 10 万美元游戏。Unity 和 Unreal 适用于 20 多个编码代理（Claude Code、Codex、DeepSeek），提供 100 多款爆款游戏供您混音。将 3D 游戏和迷你游戏发布到 TapTap、微信、抖音、Telegram 和 itch.io，并将可玩广告发布到 9 个网络（AppLovin、Meta、TikTok 等）。",
       "updated": "2026-12-07"
     },
+    "42fa9e6b1b5aec4f": {
+      "zh": "红队自主黑客代理",
+      "updated": "2026-12-10"
+    },
     "43e617462c515e12": {
       "zh": "misterdownloadmanager：终极开源、无污染下载管理器，完全使用纯 Rust 语言从头编写，适用于 Windows、Mac 和 Linux",
       "updated": "2026-12-07"
@@ -140,6 +152,10 @@
       "zh": "一个球将落下。对它落下的位置进行交易。这款游戏是我做的！一些技术细节：整个落球过程在服务器端进行模拟，然后以服务器推送事件的形式流式传输到每个客户端，延迟为",
       "updated": "2026-12-07"
     },
+    "49b77b1e01d3d07e": {
+      "zh": "用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "updated": "2026-12-10"
+    },
     "4a4eb28032c525a4": {
       "zh": "面向团队及其代理的 AI 原生引擎。多线束、多代理、自托管。",
       "updated": "2026-12-07"
@@ -147,6 +163,10 @@
     "4a7001ab27d423bb": {
       "zh": "ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。",
       "updated": "2026-12-07"
+    },
+    "4bce776d47195553": {
+      "zh": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果",
+      "updated": "2026-12-10"
     },
     "4d9b5cb99eeb88e6": {
       "zh": "轻量级跨平台数据库客户端，支持 100 多种数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI、MCP 服务器、CLI、桌面端和 Docker。| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
@@ -212,6 +232,10 @@
       "zh": "HelloGitHub 第 124 期",
       "updated": "2026-12-07"
     },
+    "784bf201100971b7": {
+      "zh": "开源 CapCut 替代方案（使用 MCP）。",
+      "updated": "2026-12-10"
+    },
     "78fd6ae2a398c666": {
       "zh": "Readest是一款现代化的功能丰富的电子书阅读器，专为 avid 读者设计，提供无缝的跨平台访问、强大的工具和直观的界面，以提升您的阅读体验。",
       "updated": "2026-12-07"
@@ -228,6 +252,10 @@
       "zh": "CablePeek",
       "updated": "2026-12-07"
     },
+    "80c55a4907103de1": {
+      "zh": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。",
+      "updated": "2026-12-10"
+    },
     "8348292f47d3621e": {
       "zh": "大家好！我是一名专业物理学家，我整天都在处理方程式和数学表达式中的符号。在攻读博士学位期间（将近20年前），我注意到，这些符号似乎有其",
       "updated": "2026-12-07"
@@ -239,6 +267,10 @@
     "83f99b114f2e6379": {
       "zh": "AppScreenMark",
       "updated": "2026-12-07"
+    },
+    "851f219d9fa056cd": {
+      "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "updated": "2026-12-10"
     },
     "8631094c2598ff17": {
       "zh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。",
@@ -255,6 +287,10 @@
     "8a1758056753cabb": {
       "zh": "Weavon，99.93% Pandoc，9.3 MB Rust，快15-50倍，无需TeX即可生成PDF",
       "updated": "2026-12-07"
+    },
+    "8bcc5531b083bd2d": {
+      "zh": "Laravel Rust 是一个适合雄心勃勃的应用程序的全栈 Web 框架。",
+      "updated": "2026-12-10"
     },
     "8c69208519627430": {
       "zh": "https://i.imgur.com/6K54FII.jpeg",
@@ -291,6 +327,10 @@
     "9b8ed28423f60ae5": {
       "zh": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
       "updated": "2026-12-07"
+    },
+    "9cb61aa41989fa5a": {
+      "zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是 Rust 中的框架实现。",
+      "updated": "2026-12-10"
     },
     "9d8ad934898d3f69": {
       "zh": "适用于人工智能代理的交叉线束、自我改进型记忆层。加入我们的社区：https://discord.com/invite/zdNChS2fBu",
@@ -415,6 +455,10 @@
     "d360e0d524002d3f": {
       "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
       "updated": "2026-12-09"
+    },
+    "d44b44fd1deb12b6": {
+      "zh": "设置：https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles：https://superspl.at/scene/f51d32be Morpho Rhetenor：Helena：https://superspl.at/scene/e9214ff8 Morpho Telemachus：https://su",
+      "updated": "2026-12-10"
     },
     "d77f7ef3633914b7": {
       "zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent 技能。",
