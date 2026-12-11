@@ -1,5 +1,13 @@
 {
   "entries": {
+    "0014ad9e5a6e8cd5": {
+      "zh": "在 Windows 上在其自己的窗口中运行 macOS 应用。WSM 管理运行时，提供 Xcode、iOS 模拟器、USB 设备转发和桌面集成。对 macOS 27 的支持尚处于试验阶段。",
+      "updated": "2026-12-11"
+    },
+    "003d7d6a2424e012": {
+      "zh": "Sellbird（前身为Harvey）：一款基于您的Claude或ChatGPT套餐运行的开源外联平台。该平台可查找公司和决策者、验证电子邮件、撰写个性化的陌生拜访电子邮件、发送邮件并处理回复。",
+      "updated": "2026-12-11"
+    },
     "02f9ddf150bea375": {
       "zh": "我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了",
       "updated": "2026-12-08"
@@ -80,6 +88,10 @@
       "zh": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。",
       "updated": "2026-12-07"
     },
+    "26205f9923f2b0c7": {
+      "zh": "SQLiteAnything",
+      "updated": "2026-12-11"
+    },
     "267db1cab3dd97bb": {
       "zh": "开源吉他练习工作室，具备音轨分离和NAM装备",
       "updated": "2026-12-07"
@@ -120,6 +132,10 @@
       "zh": "由热门品牌设计系统进行的 DESIGN.md 文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
       "updated": "2026-12-07"
     },
+    "33029b40f701644f": {
+      "zh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
+      "updated": "2026-12-11"
+    },
     "335d328579f770b5": {
       "zh": "功能丰富的命令行音频/视频下载器",
       "updated": "2026-12-07"
@@ -131,6 +147,14 @@
     "33e7dbb92491f7b9": {
       "zh": "HelloGitHub 第 121 期",
       "updated": "2026-12-07"
+    },
+    "357c1cbf85616bc7": {
+      "zh": "真正快速的程序化视频渲染框架",
+      "updated": "2026-12-11"
+    },
+    "35d382f83f69aa85": {
+      "zh": "冻结线",
+      "updated": "2026-12-11"
     },
     "419c41ef6b7c6909": {
       "zh": "TLDR：Atkinson Hyperlegible Mono的替代字体Luciole Mono是Luciole的衍生字体，具有相似的风格。Luciole由Laurent Bourcellier和Jonathan Perez在",
@@ -164,6 +188,10 @@
       "zh": "ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。",
       "updated": "2026-12-07"
     },
+    "4bbbbf8630ee233e": {
+      "zh": "netwatch",
+      "updated": "2026-12-11"
+    },
     "4bce776d47195553": {
       "zh": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果",
       "updated": "2026-12-10"
@@ -180,6 +208,10 @@
       "zh": "一种 Claude 技能，可将基于氛围编码、看起来像 AI 的 UI 转换为经过设计的界面",
       "updated": "2026-12-07"
     },
+    "51f7b2e55da84af7": {
+      "zh": "MoCast",
+      "updated": "2026-12-11"
+    },
     "53a7852ca2b39ffd": {
       "zh": "在 Windows 桌面上运行 macOS 应用程序，具备后台运行时和集成的应用程序窗口。",
       "updated": "2026-12-07"
@@ -191,6 +223,10 @@
     "56fd4bba3486dd1f": {
       "zh": "用于润色您的编码代理所写文本的图形用户界面",
       "updated": "2026-12-07"
+    },
+    "5833b7b92dfa052e": {
+      "zh": "LarpCity主仓库。只读镜像：git.larpcity.xyz/larpcity/larp",
+      "updated": "2026-12-11"
     },
     "5a65c19673018ef2": {
       "zh": "适用于团队的多玩家客服代表工具",
@@ -292,6 +328,10 @@
       "zh": "Laravel Rust 是一个适合雄心勃勃的应用程序的全栈 Web 框架。",
       "updated": "2026-12-10"
     },
+    "8c4477b84a0f98ef": {
+      "zh": "德国恩尼格玛密码机详解",
+      "updated": "2026-12-11"
+    },
     "8c69208519627430": {
       "zh": "https://i.imgur.com/6K54FII.jpeg",
       "updated": "2026-12-07"
@@ -308,6 +348,10 @@
       "zh": "一个行之有效的代理技能框架和软件开发方法。",
       "updated": "2026-12-07"
     },
+    "9358dcb870be11e2": {
+      "zh": "Weavon",
+      "updated": "2026-12-11"
+    },
     "93b4b1aedc08697d": {
       "zh": "您的轻量级开源个人代理。",
       "updated": "2026-12-07"
@@ -323,6 +367,10 @@
     "991e3a7fe33c8bd7": {
       "zh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
       "updated": "2026-12-07"
+    },
+    "9a6e32dfd7995421": {
+      "zh": "在您的聊天中工作的 AI 代理 - 让 AI 在对话里干活 / 工作流、代理、知识库编排、插件系统 / Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等平台的机器人，例如与 ChatGPT (GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw/hermes agent、Multica",
+      "updated": "2026-12-11"
     },
     "9b8ed28423f60ae5": {
       "zh": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
@@ -347,6 +395,10 @@
     "a120502add81c9bb": {
       "zh": "Luciole Mono – 为易读性而设计的终端字体",
       "updated": "2026-12-07"
+    },
+    "a3b6ce4496e4ef64": {
+      "zh": "2021年9月，我父亲告诉我，他很难打开PDF文件。他的工作之一是查看许多由CAD软件生成的、包含数百万个矢量路径的PDF文件，而我们无法",
+      "updated": "2026-12-11"
     },
     "a4ff3afbfe61e0ba": {
       "zh": "共享任务看板，让人们和 AI 编程代理作为队友一起工作。源代码可用，可自托管。",
@@ -388,6 +440,22 @@
       "zh": "HelloGitHub 第 116 期",
       "updated": "2026-12-07"
     },
+    "b1c52864fef41c60": {
+      "zh": "适用于 LangCore 的 Zero-SDK WebGL2 Live2D Studio（47 部分 Nano Banana 3 骨架、Physics3、本地 ARKit 52 私有面部跟踪、5 种语言的桌面和移动端 UI + Agent Skill）",
+      "updated": "2026-12-11"
+    },
+    "b2a785bc04bad60a": {
+      "zh": "SwiftCrossUI",
+      "updated": "2026-12-11"
+    },
+    "b3c1bf793182a048": {
+      "zh": "沃西尔",
+      "updated": "2026-12-11"
+    },
+    "b3d6569aca6980cc": {
+      "zh": "Joplin - 一款注重隐私的笔记应用程序，具备 Windows、macOS、Linux、Android 和 iOS 同步功能。",
+      "updated": "2026-12-11"
+    },
     "b4c66a09f2c118ca": {
       "zh": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是您从未写过的代码。",
       "updated": "2026-12-07"
@@ -411,6 +479,10 @@
     "bb846881f6a5075c": {
       "zh": "Entropy",
       "updated": "2026-12-07"
+    },
+    "bce25592d0e4f4bc": {
+      "zh": "GitStride",
+      "updated": "2026-12-11"
     },
     "c166f4441683079b": {
       "zh": "HelloGitHub 第 114 期",
@@ -460,6 +532,10 @@
       "zh": "设置：https://x.com/DanyBittel/status/2097631968401777102 Morpho Achilles：https://superspl.at/scene/f51d32be Morpho Rhetenor：Helena：https://superspl.at/scene/e9214ff8 Morpho Telemachus：https://su",
       "updated": "2026-12-10"
     },
+    "d4a75e3a2051a0d3": {
+      "zh": "您自己的不受审查的AI，在您的电脑或手机上。一个命令即可检查您的设备，选择排名最高的模型，并在 Ollama 中安装和调优。免费、离线、私密。",
+      "updated": "2026-12-11"
+    },
     "d77f7ef3633914b7": {
       "zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent 技能。",
       "updated": "2026-12-09"
@@ -468,6 +544,10 @@
       "zh": "官方 Crawl4AI 云：面向 AI 代理的托管式网页抓取、提取和搜索 API。免费 API 密钥，每月 1,000 点积分，无需绑定银行卡。完全开源：此代码库是为其提供支持的 Apache-2.0 爬虫，您可以自行托管。",
       "updated": "2026-12-07"
     },
+    "d8a6cccb795b50ea": {
+      "zh": "Pryzmera – 完全在GPU上渲染的快速PDF阅读器",
+      "updated": "2026-12-11"
+    },
     "d902a2fba0a0459c": {
       "zh": "在一个协作工作空间中，借助丰富的AI模型和工具支持，构建Agentic工作流和RAG管道。在云端、VPC 或自托管环境中部署，让团队无需重建技术栈即可从原型阶段过渡到生产阶段。",
       "updated": "2026-12-07"
@@ -475,6 +555,10 @@
     "db17bbad205290f3": {
       "zh": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验",
       "updated": "2026-12-07"
+    },
+    "dc766f2d871ab0d9": {
+      "zh": "将任何网站变成您的 CLI，并为 AI 代理（Claude Code、Cursor、MCP）自动化您已登录的 Chrome。170 多个内置网站适配器 + 通用浏览器原语。",
+      "updated": "2026-12-11"
     },
     "de2cc03894079cef": {
       "zh": "专为AI代理构建的逆向工程引擎。在几秒钟内反编译整个二进制文件；每个答案都以原始字节为依据。",
@@ -487,6 +571,10 @@
     "dfe1a3e2b4fb8797": {
       "zh": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
       "updated": "2026-12-07"
+    },
+    "e099ffe5e13a495f": {
+      "zh": "ezNTFS",
+      "updated": "2026-12-11"
     },
     "e602721361b22149": {
       "zh": "来自世界各地的公开 IPTV 频道合集",
