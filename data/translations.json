@@ -68,6 +68,10 @@
       "zh": "Cursor 插件规范和官方插件",
       "updated": "2026-12-07"
     },
+    "14b0530409f0761b": {
+      "zh": "我为我的孩子们制作了一个复古游戏机",
+      "updated": "2026-12-12"
+    },
     "14d3f2099f1027c7": {
       "zh": "开源 AI 视频代理：将任何编码代理转变为视频代理，并配备编辑器，可更改其制作的任何内容。",
       "updated": "2026-12-07"
@@ -75,6 +79,10 @@
     "15f95a7bef0e044e": {
       "zh": "将您付费的所有套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）集中起来，并在任何代理中使用：Claude Code、Codex、Claude Desktop……当一个套餐用完时，下一个套餐将接替使用。",
       "updated": "2026-12-07"
+    },
+    "18f2113f00c10671": {
+      "zh": "适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。",
+      "updated": "2026-12-12"
     },
     "19faa7425af80883": {
       "zh": "面向编码代理的团队工作空间。将 Antigravity、Claude Code、Codex 等工具连接到一个共享看板。可自托管。",
@@ -172,6 +180,10 @@
       "zh": "misterdownloadmanager：终极开源、无污染下载管理器，完全使用纯 Rust 语言从头编写，适用于 Windows、Mac 和 Linux",
       "updated": "2026-12-07"
     },
+    "47e0873ee16cbb9b": {
+      "zh": "你好，我构建了一个复古游戏机，我的孩子可以将 NFC 令牌放置到控制台上以“登录”并选择游戏。第一次3D打印，非常酷的体验。",
+      "updated": "2026-12-12"
+    },
     "4942520d6ecdbc97": {
       "zh": "一个球将落下。对它落下的位置进行交易。这款游戏是我做的！一些技术细节：整个落球过程在服务器端进行模拟，然后以服务器推送事件的形式流式传输到每个客户端，延迟为",
       "updated": "2026-12-07"
@@ -252,6 +264,10 @@
       "zh": "101Movies",
       "updated": "2026-12-07"
     },
+    "614f36d47efa1e0a": {
+      "zh": "开源实时全球情报仪表板、REST API 和 MCP 服务器 — 实时地缘政治、冲突、运输瓶颈、市场和国家风险。",
+      "updated": "2026-12-12"
+    },
     "6269789f602911a5": {
       "zh": "HelloGitHub 第 119 期",
       "updated": "2026-12-07"
@@ -263,6 +279,14 @@
     "70b0354aa0235b69": {
       "zh": "MCP 文件系统工具",
       "updated": "2026-12-07"
+    },
+    "7182a61a9f7b3434": {
+      "zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
+      "updated": "2026-12-12"
+    },
+    "751bffc9aa2bf467": {
+      "zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
+      "updated": "2026-12-12"
     },
     "776f1b5cb5788e93": {
       "zh": "HelloGitHub 第 124 期",
@@ -287,6 +311,10 @@
     "7a93b0713f85b363": {
       "zh": "CablePeek",
       "updated": "2026-12-07"
+    },
+    "7f9ff191557e3424": {
+      "zh": "Archive95，早期网络的独立档案馆",
+      "updated": "2026-12-12"
     },
     "80c55a4907103de1": {
       "zh": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。",
@@ -468,6 +496,10 @@
       "zh": "所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。",
       "updated": "2026-12-07"
     },
+    "ba327c7a9dbb35ad": {
+      "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "updated": "2026-12-12"
+    },
     "bac2c6153cba7722": {
       "zh": "精选的优秀Claude交易资源列表。",
       "updated": "2026-12-09"
@@ -511,6 +543,10 @@
     "ccd9622403c8c2c7": {
       "zh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
       "updated": "2026-12-07"
+    },
+    "ceb1d207749c6482": {
+      "zh": "在 Linux、零虚拟机 iOS/iPadOS/watchOS/tvOS 27.2 模拟器、无 Mac 的 SwiftUI/XCTest 开发和 316 毫秒即时唤醒 macOS KVM 上以接近本机的速度运行 Apple 的生态系统。",
+      "updated": "2026-12-12"
     },
     "cfee8c7b3fc34f14": {
       "zh": "misa77 – 解压缩速度比 zstd 快 3 倍，压缩比更高",
@@ -575,6 +611,10 @@
     "e099ffe5e13a495f": {
       "zh": "ezNTFS",
       "updated": "2026-12-11"
+    },
+    "e5b18766f30543dd": {
+      "zh": "大家好，我叫 Ian，我是 Archive95 的创建者和唯一开发者，Archive95 是一个网络档案馆，迄今为止已保存了近 270,000 个早期网络的页面和文件。虽然时光机主要是",
+      "updated": "2026-12-12"
     },
     "e602721361b22149": {
       "zh": "来自世界各地的公开 IPTV 频道合集",
