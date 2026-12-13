@@ -76,6 +76,10 @@
       "zh": "开源 AI 视频代理：将任何编码代理转变为视频代理，并配备编辑器，可更改其制作的任何内容。",
       "updated": "2026-12-07"
     },
+    "150e1e46a80489ef": {
+      "zh": "https://i.imgur.com/srlukjQ.png https://i.imgur.com/Sr8UDy7.png ![](https://i.v2ex.co/VTAvus4B.png) ![](https://i.v2ex.co/f898XPW8.png) https://i.imgur.com/cTJuvPv.png ![](https://i.v2ex.co/2tnzre43.p",
+      "updated": "2026-12-13"
+    },
     "15f95a7bef0e044e": {
       "zh": "将您付费的所有套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）集中起来，并在任何代理中使用：Claude Code、Codex、Claude Desktop……当一个套餐用完时，下一个套餐将接替使用。",
       "updated": "2026-12-07"
@@ -272,9 +276,17 @@
       "zh": "HelloGitHub 第 119 期",
       "updated": "2026-12-07"
     },
+    "63231d02f7686e8a": {
+      "zh": "我对我所使用的人工智能代理（主要是它们）以及我自己（因为我绝不是一名出色的UI设计师）所做的粗制滥造的UI感到沮丧，这促使我创建了这项技能。您可以在……中看到它的具体功能",
+      "updated": "2026-12-13"
+    },
     "68364e0b3214ad9e": {
       "zh": "Figma MCP 服务器使用指南",
       "updated": "2026-12-09"
+    },
+    "6f57a053cc6ebdf1": {
+      "zh": "构建点对点的“互联网”",
+      "updated": "2026-12-13"
     },
     "70b0354aa0235b69": {
       "zh": "MCP 文件系统工具",
@@ -464,6 +476,10 @@
       "zh": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
       "updated": "2026-12-08"
     },
+    "aeeaf81d9f858568": {
+      "zh": "无倾斜用户界面",
+      "updated": "2026-12-13"
+    },
     "af2ed60bda3e7e03": {
       "zh": "HelloGitHub 第 116 期",
       "updated": "2026-12-07"
@@ -515,6 +531,10 @@
     "bce25592d0e4f4bc": {
       "zh": "GitStride",
       "updated": "2026-12-11"
+    },
+    "bfbde6918acf5b25": {
+      "zh": "代理技能：将任何流程、想法或问题设计成 ICM 工作空间（文件夹结构作为代理架构），或将现有文件夹重构为一个工作空间",
+      "updated": "2026-12-13"
     },
     "c166f4441683079b": {
       "zh": "HelloGitHub 第 114 期",
@@ -592,6 +612,10 @@
       "zh": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验",
       "updated": "2026-12-07"
     },
+    "dc627b551ef32812": {
+      "zh": "LarpCity主存储库。",
+      "updated": "2026-12-13"
+    },
     "dc766f2d871ab0d9": {
       "zh": "将任何网站变成您的 CLI，并为 AI 代理（Claude Code、Cursor、MCP）自动化您已登录的 Chrome。170 多个内置网站适配器 + 通用浏览器原语。",
       "updated": "2026-12-11"
@@ -619,6 +643,10 @@
     "e602721361b22149": {
       "zh": "来自世界各地的公开 IPTV 频道合集",
       "updated": "2026-12-07"
+    },
+    "e6d843d8ba3c5b8f": {
+      "zh": "事后诸葛亮：智能体的学习记忆",
+      "updated": "2026-12-13"
     },
     "e7de93934fbac021": {
       "zh": "bouncemarket – 一款有关弹跳球的实时预测市场游戏",
