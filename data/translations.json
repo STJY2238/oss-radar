@@ -48,6 +48,14 @@
       "zh": "SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。",
       "updated": "2026-12-07"
     },
+    "0cb441965ec0a149": {
+      "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "updated": "2026-12-14"
+    },
+    "0dabd2c40014f9f1": {
+      "zh": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。",
+      "updated": "2026-12-14"
+    },
     "0e6641e08a4a67c4": {
       "zh": "打开一个应用程序。你在 iOS 中。",
       "updated": "2026-12-10"
@@ -83,6 +91,10 @@
     "15f95a7bef0e044e": {
       "zh": "将您付费的所有套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）集中起来，并在任何代理中使用：Claude Code、Codex、Claude Desktop……当一个套餐用完时，下一个套餐将接替使用。",
       "updated": "2026-12-07"
+    },
+    "183dcbb326d5f021": {
+      "zh": "在受到赫尔辛基市提供的广泛开放数据（例如 https://www.hel.fi/en/decision-making/information-on-helsink...）的启发后，我决定制作一个小型项目渲染",
+      "updated": "2026-12-14"
     },
     "18f2113f00c10671": {
       "zh": "适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。",
@@ -279,6 +291,10 @@
     "63231d02f7686e8a": {
       "zh": "我对我所使用的人工智能代理（主要是它们）以及我自己（因为我绝不是一名出色的UI设计师）所做的粗制滥造的UI感到沮丧，这促使我创建了这项技能。您可以在……中看到它的具体功能",
       "updated": "2026-12-13"
+    },
+    "64737bc3844e8b64": {
+      "zh": "赫尔辛基的低聚版本",
+      "updated": "2026-12-14"
     },
     "68364e0b3214ad9e": {
       "zh": "Figma MCP 服务器使用指南",
@@ -492,6 +508,10 @@
       "zh": "SwiftCrossUI",
       "updated": "2026-12-11"
     },
+    "b3b05ee1f04344e3": {
+      "zh": "Salesforce 精选的用于构建应用程序的代理技能集合。针对 Agentforce Vibes 进行了优化，与所有 AI 工具兼容。",
+      "updated": "2026-12-14"
+    },
     "b3c1bf793182a048": {
       "zh": "沃西尔",
       "updated": "2026-12-11"
@@ -511,6 +531,10 @@
     "b829546d652904c7": {
       "zh": "所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。",
       "updated": "2026-12-07"
+    },
+    "b99c187ac3bbe205": {
+      "zh": "适用于 macOS 的现代视频播放器。",
+      "updated": "2026-12-14"
     },
     "ba327c7a9dbb35ad": {
       "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
@@ -651,6 +675,10 @@
     "e7de93934fbac021": {
       "zh": "bouncemarket – 一款有关弹跳球的实时预测市场游戏",
       "updated": "2026-12-07"
+    },
+    "e90be27c21630c0b": {
+      "zh": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
+      "updated": "2026-12-14"
     },
     "e9daf84d54ca74e8": {
       "zh": "用于管理 Markdown 知识库的桌面应用程序",
