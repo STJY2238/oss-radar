@@ -28,6 +28,10 @@
       "zh": "HelloGitHub 第 117 期",
       "updated": "2026-12-07"
     },
+    "0970d2af95190d59": {
+      "zh": "OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
+      "updated": "2026-12-16"
+    },
     "09fe2fd3328a66f9": {
       "zh": "最快、最便宜、最高效的开源代理工具。在一台 10 美元的 VPS 上运行 500 多个代理。",
       "updated": "2026-12-07"
@@ -132,6 +136,10 @@
       "zh": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
       "updated": "2026-12-07"
     },
+    "2ad5c784b752c39c": {
+      "zh": "OpenAI 插件",
+      "updated": "2026-12-16"
+    },
     "2b62412fd15e017d": {
       "zh": "HelloGitHub 第 122 期",
       "updated": "2026-12-07"
@@ -147,6 +155,10 @@
     "2d510f52050049f7": {
       "zh": "用户友好的 AI 界面（支持 Ollama、OpenAI API 等）",
       "updated": "2026-12-07"
+    },
+    "2d6a516dbe8eaace": {
+      "zh": "AMDA – 在没有 ROCm 的 AMD GPU 上运行 CUDA 二进制文件（10 MB，纯 Rust）",
+      "updated": "2026-12-16"
     },
     "2edf8c4a197361c3": {
       "zh": "HelloGitHub 第 115 期",
@@ -248,6 +260,10 @@
       "zh": "自托管 AI 工作空间。",
       "updated": "2026-12-07"
     },
+    "56d83a0f873dd383": {
+      "zh": "在过去的六个月里，我们一直在生产环境中的匿名 llm 痕迹上训练小型开放权重模型，并且它们在我们所关注的大多数小范围任务上都击败了 astra 和 fable。",
+      "updated": "2026-12-16"
+    },
     "56fd4bba3486dd1f": {
       "zh": "用于润色您的编码代理所写文本的图形用户界面",
       "updated": "2026-12-07"
@@ -312,6 +328,10 @@
       "zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
       "updated": "2026-12-12"
     },
+    "74d4ed209f67721f": {
+      "zh": "Grad – 面向开发人员的开源后期培训堆栈",
+      "updated": "2026-12-16"
+    },
     "751bffc9aa2bf467": {
       "zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
       "updated": "2026-12-12"
@@ -339,6 +359,14 @@
     "7a93b0713f85b363": {
       "zh": "CablePeek",
       "updated": "2026-12-07"
+    },
+    "7af81a8262044bf4": {
+      "zh": "MiniMax 代码：在成本和注意力约束下提供情报",
+      "updated": "2026-12-16"
+    },
+    "7b5a3467e1c88413": {
+      "zh": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。",
+      "updated": "2026-12-16"
     },
     "7f9ff191557e3424": {
       "zh": "Archive95，早期网络的独立档案馆",
@@ -375,6 +403,10 @@
     "8866906bd2ec27b3": {
       "zh": "打造任何东西：了解任何软件的运作方式，并打造您自己的软件。",
       "updated": "2026-12-07"
+    },
+    "89febb8f7f1adbf5": {
+      "zh": "游戏的概念是弄清楚如何使用镜子和后来的其他机制（如分束器、门户、链接网格等）引导激光到达目标。游戏有一个附加元素",
+      "updated": "2026-12-16"
     },
     "8a1758056753cabb": {
       "zh": "Weavon，99.93% Pandoc，9.3 MB Rust，快15-50倍，无需TeX即可生成PDF",
@@ -488,6 +520,10 @@
       "zh": "超越 Linux、CUDA 和操作系统：裸机 UEFI Ring-0 自进化 AI 操作系统，在单块 RTX 3090 上运行 Qwen4-35B-A3B，采用纯 x86-64 NASM 和 SM86 SASS（150 tok/s，22 GB VRAM 中 64K ctx，Tiny C + 热重载）。",
       "updated": "2026-12-07"
     },
+    "ad2e9ffbd873d0be": {
+      "zh": "与您共同成长的代理商",
+      "updated": "2026-12-16"
+    },
     "ad422ffe321c0718": {
       "zh": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
       "updated": "2026-12-08"
@@ -536,6 +572,10 @@
       "zh": "适用于 macOS 的现代视频播放器。",
       "updated": "2026-12-14"
     },
+    "b9c1e24a1d5f6bbc": {
+      "zh": "一款逻辑益智游戏，您可以用镜子和传送门引导激光",
+      "updated": "2026-12-16"
+    },
     "ba327c7a9dbb35ad": {
       "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "updated": "2026-12-12"
@@ -576,6 +616,10 @@
       "zh": "插件式媒体播放器",
       "updated": "2026-12-07"
     },
+    "cac4ddac2a174990": {
+      "zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "updated": "2026-12-16"
+    },
     "cb1c2e0d33802f1b": {
       "zh": "Device，一款适用于Mac、Windows和Linux的免费开源DAW",
       "updated": "2026-12-07"
@@ -615,6 +659,10 @@
     "d4a75e3a2051a0d3": {
       "zh": "您自己的不受审查的AI，在您的电脑或手机上。一个命令即可检查您的设备，选择排名最高的模型，并在 Ollama 中安装和调优。免费、离线、私密。",
       "updated": "2026-12-11"
+    },
+    "d537005ae5283831": {
+      "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "updated": "2026-12-16"
     },
     "d77f7ef3633914b7": {
       "zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent 技能。",
