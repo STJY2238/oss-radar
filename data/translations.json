@@ -24,6 +24,10 @@
       "zh": "前身为 KrillinAI，是一款支持 120 多种语言的视频翻译和配音工具。由 Codex 提供支持的面向创作者的开源 AI 工作空间。视频下载器、视频翻译、视频创作、图像、音频以及使用 Agent 进行编辑，一站式搞定。适用于您的社交媒体，如 YouTube、TikTok、Instagram 等。",
       "updated": "2026-12-07"
     },
+    "06ab124bac5eb45f": {
+      "zh": "从氛围编码到代理工程 - 实践使克劳德变得完美",
+      "updated": "2026-12-18"
+    },
     "09011693c0cf2cee": {
       "zh": "HelloGitHub 第 117 期",
       "updated": "2026-12-07"
@@ -112,6 +116,10 @@
       "zh": "HelloGitHub 第 123 期",
       "updated": "2026-12-07"
     },
+    "1c82d462465312bc": {
+      "zh": "泽利杰",
+      "updated": "2026-12-18"
+    },
     "215b162962e981e6": {
       "zh": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。",
       "updated": "2026-12-07"
@@ -143,6 +151,10 @@
     "2b62412fd15e017d": {
       "zh": "HelloGitHub 第 122 期",
       "updated": "2026-12-07"
+    },
+    "2b8b6431740cfe9c": {
+      "zh": "锥共享",
+      "updated": "2026-12-18"
     },
     "2ba47ef83008325e": {
       "zh": "PhotoCraft：一款完全使用 Rust 语言从头编写的开源照片编辑器",
@@ -191,6 +203,10 @@
     "35d382f83f69aa85": {
       "zh": "冻结线",
       "updated": "2026-12-11"
+    },
+    "368e47f390a40810": {
+      "zh": "我80岁了，用AI打造智慧游乐场",
+      "updated": "2026-12-18"
     },
     "419c41ef6b7c6909": {
       "zh": "TLDR：Atkinson Hyperlegible Mono的替代字体Luciole Mono是Luciole的衍生字体，具有相似的风格。Luciole由Laurent Bourcellier和Jonathan Perez在",
@@ -243,6 +259,10 @@
     "5008d81703ea18cd": {
       "zh": "我花了4年时间写了一整本Vim手册",
       "updated": "2026-12-07"
+    },
+    "501a0f59e4d6ef5a": {
+      "zh": "便携式降价",
+      "updated": "2026-12-18"
     },
     "51237538fc7a8b71": {
       "zh": "一种 Claude 技能，可将基于氛围编码、看起来像 AI 的 UI 转换为经过设计的界面",
@@ -312,6 +332,14 @@
       "zh": "赫尔辛基的低聚版本",
       "updated": "2026-12-14"
     },
+    "66c1a852062cd42d": {
+      "zh": "RS代码",
+      "updated": "2026-12-18"
+    },
+    "6717b97840107cc9": {
+      "zh": "吉利吉利",
+      "updated": "2026-12-18"
+    },
     "68364e0b3214ad9e": {
       "zh": "Figma MCP 服务器使用指南",
       "updated": "2026-12-09"
@@ -328,6 +356,10 @@
       "zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
       "updated": "2026-12-12"
     },
+    "730b154a55e8336b": {
+      "zh": "某天气",
+      "updated": "2026-12-18"
+    },
     "74d4ed209f67721f": {
       "zh": "Grad – 面向开发人员的开源后期培训堆栈",
       "updated": "2026-12-16"
@@ -335,6 +367,10 @@
     "751bffc9aa2bf467": {
       "zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
       "updated": "2026-12-12"
+    },
+    "76fa1467bd1cf0b5": {
+      "zh": "Dedalus Machines – 将 E 放回 EC2",
+      "updated": "2026-12-18"
     },
     "776f1b5cb5788e93": {
       "zh": "HelloGitHub 第 124 期",
@@ -347,6 +383,10 @@
     "78fd6ae2a398c666": {
       "zh": "Readest是一款现代化的功能丰富的电子书阅读器，专为 avid 读者设计，提供无缝的跨平台访问、强大的工具和直观的界面，以提升您的阅读体验。",
       "updated": "2026-12-07"
+    },
+    "7958b7eb3ae8ac2b": {
+      "zh": "当我还年轻、天真的时候，我就爱上了 AWS Lambda。仅在使用时计费。结账时超级便宜。后来我长大了，失去了玫瑰色的眼镜，开始向它要东西。没有 root 访问权限",
+      "updated": "2026-12-18"
     },
     "79d6cfec17c57f33": {
       "zh": "HelloGitHub 第 125 期",
@@ -383,6 +423,10 @@
     "83b05de036a554ea": {
       "zh": "适用于 WhatsApp 的自托管 CRM 模板——共享收件箱、联系人、销售渠道、群发消息和无代码自动化。分叉、贴牌、托管。",
       "updated": "2026-12-09"
+    },
+    "83f458fa96781f7c": {
+      "zh": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 17 MB Rust 替代品。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。",
+      "updated": "2026-12-18"
     },
     "83f99b114f2e6379": {
       "zh": "AppScreenMark",
@@ -428,9 +472,17 @@
       "zh": "便携式文件服务器，具备加速断点续传上传、重复数据删除、WebDAV、SFTP、FTP、TFTP、zeroconf、媒体索引器、缩略图++等功能，一应俱全",
       "updated": "2026-12-07"
     },
+    "8e14b759044c92ab": {
+      "zh": "通过写入传感器的 I²C 总线来修复宜家的闭锁空气监视器",
+      "updated": "2026-12-18"
+    },
     "91b5a400928c55c5": {
       "zh": "Scene.p10node – 摄影机角度、镜头和电影技巧手册",
       "updated": "2026-12-07"
+    },
+    "91bac323bfbde76c": {
+      "zh": "小米手环脉冲",
+      "updated": "2026-12-18"
     },
     "92f209e7344165c3": {
       "zh": "一个行之有效的代理技能框架和软件开发方法。",
@@ -456,6 +508,10 @@
       "zh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
       "updated": "2026-12-07"
     },
+    "99b0d259f5dd8bff": {
+      "zh": "轻量级SRT",
+      "updated": "2026-12-18"
+    },
     "9a6e32dfd7995421": {
       "zh": "在您的聊天中工作的 AI 代理 - 让 AI 在对话里干活 / 工作流、代理、知识库编排、插件系统 / Discord / Slack / LINE / Telegram / 微信（企业微信、企微智能机器人、公众号）/ 飞书 / 钉钉 / QQ / Matrix 等平台的机器人，例如与 ChatGPT (GPT)、DeepSeek、Dify、n8n、Langflow、Coze、Claude、Gemini、GLM、Ollama、SiliconFlow、Kimi、openclaw/hermes agent、Multica",
       "updated": "2026-12-11"
@@ -479,6 +535,10 @@
     "9f573bdc32b0c415": {
       "zh": "DragDropMath – 用感觉学数学",
       "updated": "2026-12-07"
+    },
+    "9fb13bbf71446ea6": {
+      "zh": "信语 OpenBoard",
+      "updated": "2026-12-18"
     },
     "a120502add81c9bb": {
       "zh": "Luciole Mono – 为易读性而设计的终端字体",
@@ -536,6 +596,10 @@
       "zh": "HelloGitHub 第 116 期",
       "updated": "2026-12-07"
     },
+    "b142b58ed56a40d8": {
+      "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
+      "updated": "2026-12-18"
+    },
     "b1c52864fef41c60": {
       "zh": "适用于 LangCore 的 Zero-SDK WebGL2 Live2D Studio（47 部分 Nano Banana 3 骨架、Physics3、本地 ARKit 52 私有面部跟踪、5 种语言的桌面和移动端 UI + Agent Skill）",
       "updated": "2026-12-11"
@@ -567,6 +631,10 @@
     "b829546d652904c7": {
       "zh": "所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。",
       "updated": "2026-12-07"
+    },
+    "b86437fae86af6ac": {
+      "zh": "一张地图，显示您的储蓄将持续一生",
+      "updated": "2026-12-18"
     },
     "b99c187ac3bbe205": {
       "zh": "适用于 macOS 的现代视频播放器。",
@@ -612,9 +680,17 @@
       "zh": "一款可以加速下载的下载管理器",
       "updated": "2026-12-07"
     },
+    "c401afe76e22f1dc": {
+      "zh": "银河球2027",
+      "updated": "2026-12-18"
+    },
     "c4123aaafff4a677": {
       "zh": "插件式媒体播放器",
       "updated": "2026-12-07"
+    },
+    "c458ff89862e2f99": {
+      "zh": "差异带",
+      "updated": "2026-12-18"
     },
     "cac4ddac2a174990": {
       "zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
@@ -744,6 +820,10 @@
       "zh": "HelloGitHub 第 126 期",
       "updated": "2026-12-07"
     },
+    "efae43de824cdffc": {
+      "zh": "嗨，HN。我今年 80 岁了。在漫长的一生中，我一直是一名裁缝，与人共同创立了田纳西州的农场社区和图书出版公司，并花了 60 年的时间在铃木 Roshi 的传承中修行禅宗。我不是",
+      "updated": "2026-12-18"
+    },
     "efbb02441fc3322c": {
       "zh": "[推荐][有码]OopsPlayer v2.6.1，iPhone | iPad | AppleTV | Mac | CarPlay",
       "updated": "2026-12-08"
@@ -759,6 +839,10 @@
     "f46cbe62de17606e": {
       "zh": "使用 AI 代理克隆任何爆款视频。不仅仅是脚本，而是整个工作流程：更换面部、台词、B 辑镜头，一条命令即可发布 100 个版本，并获得 1 亿次观看量。",
       "updated": "2026-12-07"
+    },
+    "f5c0a84d0b930a14": {
+      "zh": "结束",
+      "updated": "2026-12-18"
     },
     "f80d013f83a27428": {
       "zh": "大家好！过去几周，我一直在制作一个可以在浏览器中运行的旧金山国际机场（SFO）微型模型。它有实时的飞机、真实的空中交通管制、定制涂装、机场捷运、湾区捷运，还有一大堆彩蛋！我从小",
