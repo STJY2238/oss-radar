@@ -448,6 +448,10 @@
       "zh": "AppScreenMark",
       "updated": "2026-12-07"
     },
+    "85027e99aaf0d2c8": {
+      "zh": "MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人",
+      "updated": "2026-12-20"
+    },
     "851f219d9fa056cd": {
       "zh": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "updated": "2026-12-10"
@@ -539,6 +543,10 @@
     "9b8ed28423f60ae5": {
       "zh": "可托管在您自己的服务器上的自由软件网络服务和Web应用程序列表",
       "updated": "2026-12-07"
+    },
+    "9b98e5b622f24d57": {
+      "zh": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 10-14 MB Rust 替代方案。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。",
+      "updated": "2026-12-20"
     },
     "9cb61aa41989fa5a": {
       "zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是 Rust 中的框架实现。",
@@ -891,6 +899,10 @@
     "fc56e2a9e4a3afb8": {
       "zh": "开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel，甚至仅 CPU。",
       "updated": "2026-12-08"
+    },
+    "fec43978ab8ccc41": {
+      "zh": "Gemini API、SDK 和模型/代理交互的技能",
+      "updated": "2026-12-20"
     }
   }
 }
