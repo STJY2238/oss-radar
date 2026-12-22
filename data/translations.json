@@ -44,6 +44,10 @@
       "zh": "OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
       "updated": "2026-12-16"
     },
+    "09f0aad976f4c72b": {
+      "zh": "> **`@agent-nota/agents`**（[在线目录](https://agent-nota.github.io/agents/) · [GitHub](https://github.com/agent-nota/agents)）与 **`@agent-nota/providers`**（[在线目录](https://agent-nota.github.io/providers/) ·",
+      "updated": "2026-12-22"
+    },
     "09fe2fd3328a66f9": {
       "zh": "最快、最便宜、最高效的开源代理工具。在一台 10 美元的 VPS 上运行 500 多个代理。",
       "updated": "2026-12-07"
@@ -67,6 +71,10 @@
     "0c6538c283d52087": {
       "zh": "SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。",
       "updated": "2026-12-07"
+    },
+    "0c8e8f6b2319fa94": {
+      "zh": "Minecraft 26.3 用 Rust 重写。",
+      "updated": "2026-12-22"
     },
     "0cb441965ec0a149": {
       "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
@@ -123,6 +131,10 @@
     "19faa7425af80883": {
       "zh": "面向编码代理的团队工作空间。将 Antigravity、Claude Code、Codex 等工具连接到一个共享看板。可自托管。",
       "updated": "2026-12-08"
+    },
+    "1a09f9b71396041c": {
+      "zh": "打开51个直接取消链接和退款争议脚本列表",
+      "updated": "2026-12-22"
     },
     "1c70158779694dd4": {
       "zh": "HelloGitHub 第 123 期",
@@ -191,6 +203,10 @@
     "2ffa43fb16d297ab": {
       "zh": "由热门品牌设计系统进行的 DESIGN.md 文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
       "updated": "2026-12-07"
+    },
+    "31f54fbeced5947a": {
+      "zh": "用于无人机和机器人的具有激光雷达和 SLAM 功能的微型相机",
+      "updated": "2026-12-22"
     },
     "33029b40f701644f": {
       "zh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
@@ -307,6 +323,14 @@
     "5833b7b92dfa052e": {
       "zh": "LarpCity主仓库。只读镜像：git.larpcity.xyz/larpcity/larp",
       "updated": "2026-12-11"
+    },
+    "58b95ae22e9f0979": {
+      "zh": "嘿，HN！我是 John，Canvas 浏览器的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的工作",
+      "updated": "2026-12-22"
+    },
+    "5a5707e38669ea81": {
+      "zh": "AI 代理的 3D 建模、照明和路径追踪。在 31 个基准零件上平均比 Blender 快 194 倍。 1 个 1.11 MB 文件，无依赖项。",
+      "updated": "2026-12-22"
     },
     "5a65c19673018ef2": {
       "zh": "适用于团队的多玩家客服代表工具",
@@ -592,6 +616,10 @@
       "zh": "颜色选择",
       "updated": "2026-12-07"
     },
+    "a69c085fab3eb586": {
+      "zh": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "updated": "2026-12-22"
+    },
     "a9f17b6e458452a5": {
       "zh": "HN大家好，我开发了Weavon，这是一个用安全的Rust编写的Pandoc 3.13替代品，可直接替换。Pandoc 以 195 MB 的二进制文件形式提供，生成 PDF 文件通常需要安装数 GB 的 TeX Live。Weavon是一个单独的",
       "updated": "2026-12-07"
@@ -704,6 +732,10 @@
       "zh": "HelloGitHub 第 114 期",
       "updated": "2026-12-07"
     },
+    "c17a3d2566ca5b72": {
+      "zh": "高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。",
+      "updated": "2026-12-22"
+    },
     "c1b39afb525eeb0d": {
       "zh": "一款跨平台桌面多合一助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io",
       "updated": "2026-12-07"
@@ -808,6 +840,10 @@
       "zh": "🐹 开源的 Mac 和 PC 清理工具。让您的电脑保持干净、轻盈，运行如新。快速的 CLI，以及原生 Mac 和 Windows 应用程序。",
       "updated": "2026-12-07"
     },
+    "df9286a7c751c3ed": {
+      "zh": "Supergif – 38 年后重新思考 GIF 压缩",
+      "updated": "2026-12-22"
+    },
     "dfe1a3e2b4fb8797": {
       "zh": "原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。",
       "updated": "2026-12-07"
@@ -848,6 +884,10 @@
       "zh": "您已经完成了创作。现在该炫耀一下了。只需一个命令，即可将您刚刚创建的项目转变为一段简短且可分享的发布视频。",
       "updated": "2026-12-07"
     },
+    "ee322d314a11f442": {
+      "zh": "用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。",
+      "updated": "2026-12-22"
+    },
     "ef94789ade52207b": {
       "zh": "HelloGitHub 第 126 期",
       "updated": "2026-12-07"
@@ -868,6 +908,10 @@
       "zh": "Fuck_data_brokers.py",
       "updated": "2026-12-07"
     },
+    "f1f52b4c59688957": {
+      "zh": "一个可以深入兔子洞的网络浏览器",
+      "updated": "2026-12-22"
+    },
     "f39b61fb1273abea": {
       "zh": "在您的编码代理的指导下，通过代码进行电影放映和动作设计。",
       "updated": "2026-12-19"
@@ -883,6 +927,14 @@
     "f80d013f83a27428": {
       "zh": "大家好！过去几周，我一直在制作一个可以在浏览器中运行的旧金山国际机场（SFO）微型模型。它有实时的飞机、真实的空中交通管制、定制涂装、机场捷运、湾区捷运，还有一大堆彩蛋！我从小",
       "updated": "2026-12-07"
+    },
+    "f8708b27a0769488": {
+      "zh": "OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）上的原生 macOS 27.3，具有 iPadOS 级触摸 UX、启动图像和双启动指南",
+      "updated": "2026-12-22"
+    },
+    "f898edcea38e43f0": {
+      "zh": "ESP-DECT，5 美元 ESP32-S3 上的 DECT 基站，无 DECT 芯片",
+      "updated": "2026-12-22"
     },
     "f9c4b29083ece345": {
       "zh": "RustNet",
