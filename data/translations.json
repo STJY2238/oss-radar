@@ -12,9 +12,17 @@
       "zh": "我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了",
       "updated": "2026-12-08"
     },
+    "03270aa32d9f04a0": {
+      "zh": "这是我于2025年年中开始构建的一个项目，我认为它可能对正在构建股票相关应用程序或对欧盟和英国股市数据进行回测的人士有吸引力。根据MiFIR和旧版M",
+      "updated": "2026-12-23"
+    },
     "03c5585ab83828af": {
       "zh": "Kronos：金融市场语言的基础模型",
       "updated": "2026-12-19"
+    },
+    "047820093a9d53d6": {
+      "zh": "得益于欧盟MiFID II法规，提供免费的欧盟股票价格API",
+      "updated": "2026-12-23"
     },
     "04b90fed28cd99ad": {
       "zh": "AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。",
@@ -120,6 +128,10 @@
       "zh": "将您付费的所有套餐（Claude、ChatGPT、Copilot、GLM Coding Plan、Kimi Code 等）集中起来，并在任何代理中使用：Claude Code、Codex、Claude Desktop……当一个套餐用完时，下一个套餐将接替使用。",
       "updated": "2026-12-07"
     },
+    "1703231f98acdd31": {
+      "zh": "通过与人工智能聊天来绘制和编辑 draw.io 图表。Web 应用、桌面应用以及适用于 Claude Code、Cursor、Codex 和 VS Code 的 MCP 服务器。",
+      "updated": "2026-12-23"
+    },
     "183dcbb326d5f021": {
       "zh": "在受到赫尔辛基市提供的广泛开放数据（例如 https://www.hel.fi/en/decision-making/information-on-helsink...）的启发后，我决定制作一个小型项目渲染",
       "updated": "2026-12-14"
@@ -147,6 +159,10 @@
     "215b162962e981e6": {
       "zh": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。",
       "updated": "2026-12-07"
+    },
+    "216b7eb414efcb3c": {
+      "zh": "HexStrike AI MCP Agents是一款先进的MCP服务器，可让AI代理（Claude、GPT、Copilot等）自主运行150多款网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。将大语言模型与现实世界的进攻性安全能力无缝衔接。",
+      "updated": "2026-12-23"
     },
     "26205f9923f2b0c7": {
       "zh": "SQLiteAnything",
@@ -200,6 +216,10 @@
       "zh": "HelloGitHub 第 115 期",
       "updated": "2026-12-07"
     },
+    "2fba6893f5a82e84": {
+      "zh": "超过3,913项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
+      "updated": "2026-12-23"
+    },
     "2ffa43fb16d297ab": {
       "zh": "由热门品牌设计系统进行的 DESIGN.md 文件分析合集。将一个文件拖入您的项目，让编码代理生成匹配的 UI。",
       "updated": "2026-12-07"
@@ -207,6 +227,10 @@
     "31f54fbeced5947a": {
       "zh": "用于无人机和机器人的具有激光雷达和 SLAM 功能的微型相机",
       "updated": "2026-12-22"
+    },
+    "328bae4df0a5fc50": {
+      "zh": "一款面向 AI 代理的 3D 建模、光照和渲染引擎。一个 1.16 MB 的文件，无依赖项。",
+      "updated": "2026-12-23"
     },
     "33029b40f701644f": {
       "zh": "VODKA — 由 skuza 开发的高性能 Windows D3D12 Xbox 系列兼容层和桌面启动器。社区：https://fluxer.gg/KWtkSeP9",
@@ -412,6 +436,10 @@
       "zh": "Dedalus Machines – 将 E 放回 EC2",
       "updated": "2026-12-18"
     },
+    "7712c93bb1869ec5": {
+      "zh": "专为设计师和开发者精心打造的真实UI交互、动效模式和设计指南合集。",
+      "updated": "2026-12-23"
+    },
     "776f1b5cb5788e93": {
       "zh": "HelloGitHub 第 124 期",
       "updated": "2026-12-07"
@@ -544,6 +572,10 @@
       "zh": "您的轻量级开源个人代理。",
       "updated": "2026-12-07"
     },
+    "93e3ef46eb195356": {
+      "zh": "“Vibe-Trading：您的个人交易代理”",
+      "updated": "2026-12-23"
+    },
     "96523fe23f4c46c0": {
       "zh": "🗂️一个支持多存储的文件列表/WebDAV 程序，由 Gin 和 Solidjs 提供支持。/ 一个支持多存储的文件列表/WebDAV 程序，使用 Gin 和 Solidjs。",
       "updated": "2026-12-07"
@@ -575,6 +607,10 @@
     "9cb61aa41989fa5a": {
       "zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是 Rust 中的框架实现。",
       "updated": "2026-12-10"
+    },
+    "9d890b5400e3d538": {
+      "zh": "一款快速的本地 Microsoft Teams 聊天客户端。",
+      "updated": "2026-12-23"
     },
     "9d8ad934898d3f69": {
       "zh": "适用于人工智能代理的交叉线束、自我改进型记忆层。加入我们的社区：https://discord.com/invite/zdNChS2fBu",
@@ -772,6 +808,10 @@
       "zh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
       "updated": "2026-12-07"
     },
+    "cd0d662243c2a4ea": {
+      "zh": "600-1200 倍实时 TTS，0.7 MB。精简版 KokoroTTS",
+      "updated": "2026-12-23"
+    },
     "ceb1d207749c6482": {
       "zh": "在 Linux、零虚拟机 iOS/iPadOS/watchOS/tvOS 27.2 模拟器、无 Mac 的 SwiftUI/XCTest 开发和 316 毫秒即时唤醒 macOS KVM 上以接近本机的速度运行 Apple 的生态系统。",
       "updated": "2026-12-12"
@@ -779,6 +819,10 @@
     "cfee8c7b3fc34f14": {
       "zh": "misa77 – 解压缩速度比 zstd 快 3 倍，压缩比更高",
       "updated": "2026-12-07"
+    },
+    "d0b98b5fadfc9bee": {
+      "zh": "openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。",
+      "updated": "2026-12-23"
     },
     "d1926a3706c5f5b1": {
       "zh": "无需训练的语言模型修改：移除审查、抑制胡言乱语、减少谄媚等",
@@ -907,6 +951,10 @@
     "f1ba2b4ba78e66df": {
       "zh": "Fuck_data_brokers.py",
       "updated": "2026-12-07"
+    },
+    "f1e6a8897f97d056": {
+      "zh": "用于将 3uTools 的 FairPlay 凭据安装到设备的独立脚本，允许对已下架的应用进行永久签名",
+      "updated": "2026-12-23"
     },
     "f1f52b4c59688957": {
       "zh": "一个可以深入兔子洞的网络浏览器",
