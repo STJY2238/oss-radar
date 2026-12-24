@@ -8,6 +8,10 @@
       "zh": "Sellbird（前身为Harvey）：一款基于您的Claude或ChatGPT套餐运行的开源外联平台。该平台可查找公司和决策者、验证电子邮件、撰写个性化的陌生拜访电子邮件、发送邮件并处理回复。",
       "updated": "2026-12-11"
     },
+    "01363b5176627923": {
+      "zh": "跟踪 HN 对 AI 实验室及其模型的态度",
+      "updated": "2026-12-24"
+    },
     "02f9ddf150bea375": {
       "zh": "我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了",
       "updated": "2026-12-08"
@@ -43,6 +47,10 @@
     "06c4f95f6cdf3925": {
       "zh": "一个 GPU 加速的 Rust 开源 UI 框架，结合了立即模式和保留模式。 🚀",
       "updated": "2026-12-19"
+    },
+    "072797b70eed3987": {
+      "zh": "一种快得离谱的语言，可用于构建任何东西。",
+      "updated": "2026-12-24"
     },
     "09011693c0cf2cee": {
       "zh": "HelloGitHub 第 117 期",
@@ -328,9 +336,17 @@
       "zh": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "updated": "2026-12-19"
     },
+    "52783862773e92fb": {
+      "zh": "Inferrax – Rust 和 Metal 4.1 LLM 引擎在 23 GiB 中运行 95B MoE",
+      "updated": "2026-12-24"
+    },
     "53a7852ca2b39ffd": {
       "zh": "在 Windows 桌面上运行 macOS 应用程序，具备后台运行时和集成的应用程序窗口。",
       "updated": "2026-12-07"
+    },
+    "560eaa0c3cca75e1": {
+      "zh": "超过3,925项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
+      "updated": "2026-12-24"
     },
     "56bff620eb1956a3": {
       "zh": "自托管 AI 工作空间。",
@@ -352,6 +368,10 @@
       "zh": "嘿，HN！我是 John，Canvas 浏览器的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的工作",
       "updated": "2026-12-22"
     },
+    "58c828c3c7a16348": {
+      "zh": "在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需 Root，无需模拟。",
+      "updated": "2026-12-24"
+    },
     "5a5707e38669ea81": {
       "zh": "AI 代理的 3D 建模、照明和路径追踪。在 31 个基准零件上平均比 Blender 快 194 倍。 1 个 1.11 MB 文件，无依赖项。",
       "updated": "2026-12-22"
@@ -363,6 +383,10 @@
     "5b3aac76dc07aa74": {
       "zh": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。",
       "updated": "2026-12-08"
+    },
+    "5b480c14c536e6a0": {
+      "zh": "OpenAI Skydive 的原生 Rust 替代方案（约 14-17 MB），适用于 Linux、macOS 和 Windows。捕获时间不到 6 毫秒，即时接管，零遥测，DeepSeek/Ollama/任何模型 + MCP。",
+      "updated": "2026-12-24"
     },
     "5d0d6f9824bcbef0": {
       "zh": "一个专为与 Stitch MCP 服务器配合使用的 Agent Skill 库。每项技能均遵循 Agent Skills 开放标准，以便与 Antigravity、Gemini CLI、Claude Code、Cursor 等编码代理兼容。",
@@ -423,6 +447,10 @@
     "730b154a55e8336b": {
       "zh": "某天气",
       "updated": "2026-12-18"
+    },
+    "7372e1f3fd345b62": {
+      "zh": "一款由Gemma和Apple Core AI驱动的本地优先macOS电脑使用代理。它能够理解您的屏幕内容，并提出操作建议，而无需将数据发送到云端。",
+      "updated": "2026-12-24"
     },
     "74d4ed209f67721f": {
       "zh": "Grad – 面向开发人员的开源后期培训堆栈",
@@ -740,6 +768,10 @@
       "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "updated": "2026-12-12"
     },
+    "ba9a3d35f4c1e601": {
+      "zh": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+      "updated": "2026-12-24"
+    },
     "bac2c6153cba7722": {
       "zh": "精选的优秀Claude交易资源列表。",
       "updated": "2026-12-09"
@@ -907,6 +939,10 @@
     "e6d843d8ba3c5b8f": {
       "zh": "事后诸葛亮：智能体的学习记忆",
       "updated": "2026-12-13"
+    },
+    "e74415a7282617b6": {
+      "zh": "一款现代、酷炫、时尚的音乐播放器。用爱心打造 <3",
+      "updated": "2026-12-24"
     },
     "e7de93934fbac021": {
       "zh": "bouncemarket – 一款有关弹跳球的实时预测市场游戏",
