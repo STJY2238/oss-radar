@@ -1,6 +1,6 @@
 # 🛰️ OSS Radar · 开源宝藏软件雷达
 
-> **每日自动聚合 GitHub 高速飙升开源项目与高质量野生软件首发源** · 上次更新：`2026-12-24 14:36 UTC+8` · 共收录 **147** 项（其中 🆕 新发现 **65** 项）
+> **每日自动聚合 GitHub 高速飙升开源项目与高质量野生软件首发源** · 上次更新：`2026-12-25 14:49 UTC+8` · 共收录 **148** 项（其中 🆕 新发现 **69** 项）
 
 ### 🧭 快速入口
 
@@ -13,7 +13,7 @@
 
 | 数据源 | 状态 | 收录数 | 备注 |
 | :--- | :--- | :--- | :--- |
-| GitHub Trending | ✅ 正常 | 14 | — |
+| GitHub Trending | ✅ 正常 | 15 | — |
 | GitHub 飙升黑马 | ✅ 正常 | 18 | — |
 | GitHub · 网盘与下载工具 | ✅ 正常 | 10 | — |
 | GitHub · 影音与娱乐 | ✅ 正常 | 10 | — |
@@ -25,7 +25,7 @@
 | Show HN | ✅ 正常 | 15 | — |
 | V2EX 分享创造 | ✅ 正常 | 10 | — |
 | 小众软件 | ✅ 正常 | 10 | — |
-| 自动中文翻译 | ✅ 正常 | 118 | — |
+| 自动中文翻译 | ✅ 正常 | 119 | — |
 
 </details>
 
@@ -38,42 +38,43 @@
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
 | 🆕 [**Leonxlnx/cinetic**](https://github.com/Leonxlnx/cinetic) | — | TypeScript | 在您的编码代理的指导下，通过代码进行电影放映和动作设计。 | [Repo](https://github.com/Leonxlnx/cinetic) · [Releases](https://github.com/Leonxlnx/cinetic/releases) |
-| [**openai/plugins**](https://github.com/openai/plugins) | — | JavaScript | OpenAI 插件 | [Repo](https://github.com/openai/plugins) · [Releases](https://github.com/openai/plugins/releases) |
-| 🆕 [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | — | HTML | 从氛围编码到代理工程 - 实践使克劳德变得完美 | [Repo](https://github.com/shanraisshan/claude-code-best-practice) · [Releases](https://github.com/shanraisshan/claude-code-best-practice/releases) |
 | 🆕 [**deepseek-ai/3FS**](https://github.com/deepseek-ai/3FS) | — | C++ | 高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。 | [Repo](https://github.com/deepseek-ai/3FS) · [Releases](https://github.com/deepseek-ai/3FS/releases) |
 | 🆕 [**fastrepl/anarlog**](https://github.com/fastrepl/anarlog) | — | Rust | 用于私人会议的开源、本地优先的人工智能记事本。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI 替代格兰诺拉麦片。 | [Repo](https://github.com/fastrepl/anarlog) · [Releases](https://github.com/fastrepl/anarlog/releases) |
-| 🆕 [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | — | Python | Gemini API、SDK 和模型/代理交互的技能 | [Repo](https://github.com/google-gemini/gemini-skills) · [Releases](https://github.com/google-gemini/gemini-skills/releases) |
-| [**BitterSecurity/Decepticon**](https://github.com/BitterSecurity/Decepticon) | — | Python | 红队自主黑客代理 | [Repo](https://github.com/BitterSecurity/Decepticon) · [Releases](https://github.com/BitterSecurity/Decepticon/releases) |
-| [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | — | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. | [Repo](https://github.com/Ray-lea/Argus) · [Releases](https://github.com/Ray-lea/Argus/releases) |
+| [**shanraisshan/claude-code-best-practice**](https://github.com/shanraisshan/claude-code-best-practice) | — | HTML | 从氛围编码到代理工程 - 实践使克劳德变得完美 | [Repo](https://github.com/shanraisshan/claude-code-best-practice) · [Releases](https://github.com/shanraisshan/claude-code-best-practice/releases) |
 | 🆕 [**kalil0321/reverse-api-engineer**](https://github.com/kalil0321/reverse-api-engineer) | — | Python | 将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。 | [Repo](https://github.com/kalil0321/reverse-api-engineer) · [Releases](https://github.com/kalil0321/reverse-api-engineer/releases) |
-| 🆕 [**commaai/openpilot**](https://github.com/commaai/openpilot) | — | Python | openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。 | [Repo](https://github.com/commaai/openpilot) · [Releases](https://github.com/commaai/openpilot/releases) |
+| 🆕 [**google-gemini/gemini-skills**](https://github.com/google-gemini/gemini-skills) | — | Python | Gemini API、SDK 和模型/代理交互的技能 | [Repo](https://github.com/google-gemini/gemini-skills) · [Releases](https://github.com/google-gemini/gemini-skills/releases) |
+| [**openai/plugins**](https://github.com/openai/plugins) | — | JavaScript | OpenAI 插件 | [Repo](https://github.com/openai/plugins) · [Releases](https://github.com/openai/plugins/releases) |
+| [**Ray-lea/Argus**](https://github.com/Ray-lea/Argus) | — | Rust | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. | [Repo](https://github.com/Ray-lea/Argus) · [Releases](https://github.com/Ray-lea/Argus/releases) |
 | 🆕 [**HKUDS/Vibe-Trading**](https://github.com/HKUDS/Vibe-Trading) | — | Python | “Vibe-Trading：您的个人交易代理” | [Repo](https://github.com/HKUDS/Vibe-Trading) · [Releases](https://github.com/HKUDS/Vibe-Trading/releases) |
-| 🆕 [**sickn33/agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | — | Python | 超过3,925项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能… | [Repo](https://github.com/sickn33/agentic-awesome-skills) · [Releases](https://github.com/sickn33/agentic-awesome-skills/releases) |
+| 🆕 [**sickn33/agentic-awesome-skills**](https://github.com/sickn33/agentic-awesome-skills) | — | Python | 超过 3,946 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择… | [Repo](https://github.com/sickn33/agentic-awesome-skills) · [Releases](https://github.com/sickn33/agentic-awesome-skills/releases) |
 | 🆕 [**0x4m4/hexstrike-ai**](https://github.com/0x4m4/hexstrike-ai) | — | Python | HexStrike AI MCP Agents是一款先进的MCP服务器，可让AI代理（Claude、GPT、Copilot等）自主运行150多款网络安全工具，用于自动化渗透测试、漏洞发现、… | [Repo](https://github.com/0x4m4/hexstrike-ai) · [Releases](https://github.com/0x4m4/hexstrike-ai/releases) |
-| 🆕 [**mattpocock/skills**](https://github.com/mattpocock/skills) | — | Shell | 真正工程师的技能。直接来自我的 .agents 目录。 | [Repo](https://github.com/mattpocock/skills) · [Releases](https://github.com/mattpocock/skills/releases) |
+| 🆕 [**anomalyco/rune**](https://github.com/anomalyco/rune) | — | Rust | Rune：原生 UI 框架 | [Repo](https://github.com/anomalyco/rune) · [Releases](https://github.com/anomalyco/rune/releases) |
+| 🆕 [**commaai/openpilot**](https://github.com/commaai/openpilot) | — | Python | openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶辅助系统。 | [Repo](https://github.com/commaai/openpilot) · [Releases](https://github.com/commaai/openpilot/releases) |
+| 🆕 [**immich-app/immich**](https://github.com/immich-app/immich) | — | TypeScript | 高性能自托管照片和视频管理解决方案。 | [Repo](https://github.com/immich-app/immich) · [Releases](https://github.com/immich-app/immich/releases) |
+| 🆕 [**NVIDIA/garak**](https://github.com/NVIDIA/garak) | — | Python | LLM漏洞扫描器 | [Repo](https://github.com/NVIDIA/garak) · [Releases](https://github.com/NVIDIA/garak/releases) |
 
 ### 🚀 近期新建 & 高速飙升黑马
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| 🆕 [**the-shop/mitnc**](https://github.com/the-shop/mitnc) | ⭐ 23.7k · ⚡ 5016.3★/天 | — | MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人 | [Repo](https://github.com/the-shop/mitnc) · [Releases](https://github.com/the-shop/mitnc/releases) |
-| 🆕 [**anthropics/rattle**](https://github.com/anthropics/rattle) | ⭐ 32.6k · ⚡ 4905.2★/天 | Rust | 暂无简介 | [Repo](https://github.com/anthropics/rattle) · [Releases](https://github.com/anthropics/rattle/releases) |
-| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | ⭐ 41.9k · ⚡ 4522.0★/天 | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。 | [Repo](https://github.com/walidboulanouar/freefall) · [Releases](https://github.com/walidboulanouar/freefall/releases) |
-| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ⭐ 37.0k · ⚡ 1720.8★/天 | Rust | 一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器 | [Repo](https://github.com/wrong-nebula/sculta) · [Releases](https://github.com/wrong-nebula/sculta/releases) |
-| 🆕 [**jonathanmuller/NoModem**](https://github.com/jonathanmuller/NoModem) | ⭐ 11.1k · ⚡ 1606.6★/天 | C | 5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP… | [Repo](https://github.com/jonathanmuller/NoModem) · [Releases](https://github.com/jonathanmuller/NoModem/releases) |
-| [**tiann/iDroid**](https://github.com/tiann/iDroid) | ⭐ 20.1k · ⚡ 1366.7★/天 | C++ | 在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需 Root，无需模拟。 | [Repo](https://github.com/tiann/iDroid) · [Releases](https://github.com/tiann/iDroid/releases) |
-| 🆕 [**21ar/open-ui**](https://github.com/21ar/open-ui) | ⭐ 3.8k · ⚡ 1254.5★/天 | Python | 专为设计师和开发者精心打造的真实UI交互、动效模式和设计指南合集。 | [Repo](https://github.com/21ar/open-ui) · [Releases](https://github.com/21ar/open-ui/releases) |
-| [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 73.2k · ⚡ 1221.8★/天 | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 | [Repo](https://github.com/ccch1mneyyy/dsh-Go) · [Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
-| [**storytold/craft-anything**](https://github.com/storytold/craft-anything) | ⭐ 55.4k · ⚡ 1032.9★/天 | Rust | 打造任何东西：了解任何软件的运作方式，并打造您自己的软件。 | [Repo](https://github.com/storytold/craft-anything) · [Releases](https://github.com/storytold/craft-anything/releases) |
-| [**saadkamal/opensky**](https://github.com/saadkamal/opensky) | ⭐ 7.9k · ⚡ 848.2★/天 | JavaScript | 适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使… | [Repo](https://github.com/saadkamal/opensky) · [Releases](https://github.com/saadkamal/opensky/releases) |
-| 🆕 [**azakhary/humanoit**](https://github.com/azakhary/humanoit) | ⭐ 7.3k · ⚡ 850.3★/天 | JavaScript | 开源 3D 角色编辑器，用于身体和面部雕塑、基于发丝的头发修饰、服装设计和动画。 | [Repo](https://github.com/azakhary/humanoit) · [Releases](https://github.com/azakhary/humanoit/releases) |
-| [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ⭐ 66.4k · ⚡ 976.8★/天 | Python | 通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。 | [Repo](https://github.com/Gathin23/cleanyourtv) · [Releases](https://github.com/Gathin23/cleanyourtv/releases) |
-| [**storytold/photocraft**](https://github.com/storytold/photocraft) | ⭐ 85.8k · ⚡ 1012.5★/天 | Rust | PhotoCraft：一款完全使用 Rust 语言从头编写的开源照片编辑器 | [Repo](https://github.com/storytold/photocraft) · [Releases](https://github.com/storytold/photocraft/releases) |
-| 🆕 [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | ⭐ 3.6k · ⚡ 664.5★/天 | Python | 一款面向 AI 代理的 3D 建模、光照和渲染引擎。一个 1.16 MB 的文件，无依赖项。 | [Repo](https://github.com/Bndrwe/bob) · [Releases](https://github.com/Bndrwe/bob/releases) |
-| 🆕 [**lymvista/DeskDive**](https://github.com/lymvista/DeskDive) | ⭐ 5.9k · ⚡ 669.7★/天 | Rust | OpenAI Skydive 的原生 Rust 替代方案（约 14-17 MB），适用于 Linux、macOS 和 Windows。捕获时间不到 6 毫秒，即时接管，零遥测，DeepSe… | [Repo](https://github.com/lymvista/DeskDive) · [Releases](https://github.com/lymvista/DeskDive/releases) |
-| 🆕 [**anomalyco/blood**](https://github.com/anomalyco/blood) | ⭐ 8.0k · ⚡ 651.0★/天 | C | 一种快得离谱的语言，可用于构建任何东西。 | [Repo](https://github.com/anomalyco/blood) · [Releases](https://github.com/anomalyco/blood/releases) |
-| [**ACE-Music/ACE-Music-V1-Flash**](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ⭐ 7.5k · ⚡ 575.5★/天 | Python | ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和用于 MLX、PyTorch/vLLM 和 C++ 的音频解… | [Repo](https://github.com/ACE-Music/ACE-Music-V1-Flash) · [Releases](https://github.com/ACE-Music/ACE-Music-V1-Flash/releases) |
-| 🆕 [**PycKamil/skyfall**](https://github.com/PycKamil/skyfall) | ⭐ 2.2k · ⚡ 504.3★/天 | Swift | 一款由Gemma和Apple Core AI驱动的本地优先macOS电脑使用代理。它能够理解您的屏幕内容，并提出操作建议，而无需将数据发送到云端。 | [Repo](https://github.com/PycKamil/skyfall) · [Releases](https://github.com/PycKamil/skyfall/releases) |
+| 🆕 [**the-shop/mitnc**](https://github.com/the-shop/mitnc) | ⭐ 24.3k · ⚡ 4247.2★/天 | — | MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人 | [Repo](https://github.com/the-shop/mitnc) · [Releases](https://github.com/the-shop/mitnc/releases) |
+| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | ⭐ 43.0k · ⚡ 4181.0★/天 | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。 | [Repo](https://github.com/walidboulanouar/freefall) · [Releases](https://github.com/walidboulanouar/freefall/releases) |
+| 🆕 [**anthropics/rattle**](https://github.com/anthropics/rattle) | ⭐ 33.1k · ⚡ 4321.0★/天 | Rust | 暂无简介 | [Repo](https://github.com/anthropics/rattle) · [Releases](https://github.com/anthropics/rattle/releases) |
+| 🆕 [**yetone/alma**](https://github.com/yetone/alma) | ⭐ 2.6k · ⚡ 2634.0★/天 | Go | AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端 | [Repo](https://github.com/yetone/alma) · [Releases](https://github.com/yetone/alma/releases) |
+| 🆕 [**cvhris144/uncensored-ai-photo-video-generators**](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | ⭐ 2.2k · ⚡ 2195.0★/天 | — | 完全未经审查的 AI 图像和视频生成器，适合成人（18 岁以上），具有自然的语音和文本。在这里选择最好的生成器：https://aicompaniondesk.com | [Repo](https://github.com/cvhris144/uncensored-ai-photo-video-generators) · [Releases](https://github.com/cvhris144/uncensored-ai-photo-video-generators/releases) |
+| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ⭐ 37.8k · ⚡ 1676.2★/天 | Rust | 一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器 | [Repo](https://github.com/wrong-nebula/sculta) · [Releases](https://github.com/wrong-nebula/sculta/releases) |
+| 🆕 [**jonathanmuller/NoModem**](https://github.com/jonathanmuller/NoModem) | ⭐ 11.4k · ⚡ 1440.6★/天 | C | 5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP… | [Repo](https://github.com/jonathanmuller/NoModem) · [Releases](https://github.com/jonathanmuller/NoModem/releases) |
+| [**tiann/iDroid**](https://github.com/tiann/iDroid) | ⭐ 20.8k · ⚡ 1319.2★/天 | C++ | 在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需 Root，无需模拟。 | [Repo](https://github.com/tiann/iDroid) · [Releases](https://github.com/tiann/iDroid/releases) |
+| 🆕 [**21ar/open-ui**](https://github.com/21ar/open-ui) | ⭐ 4.3k · ⚡ 1079.4★/天 | Python | 专为设计师和开发者精心打造的真实UI交互、动效模式和设计指南合集。 | [Repo](https://github.com/21ar/open-ui) · [Releases](https://github.com/21ar/open-ui/releases) |
+| [**ccch1mneyyy/dsh-Go**](https://github.com/ccch1mneyyy/dsh-Go) | ⭐ 75.9k · ⚡ 1245.4★/天 | Dart | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 | [Repo](https://github.com/ccch1mneyyy/dsh-Go) · [Releases](https://github.com/ccch1mneyyy/dsh-Go/releases) |
+| [**storytold/craft-anything**](https://github.com/storytold/craft-anything) | ⭐ 55.7k · ⚡ 1019.2★/天 | Rust | 打造任何东西：了解任何软件的运作方式，并打造您自己的软件。 | [Repo](https://github.com/storytold/craft-anything) · [Releases](https://github.com/storytold/craft-anything/releases) |
+| [**saadkamal/opensky**](https://github.com/saadkamal/opensky) | ⭐ 8.2k · ⚡ 796.4★/天 | JavaScript | 适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使… | [Repo](https://github.com/saadkamal/opensky) · [Releases](https://github.com/saadkamal/opensky/releases) |
+| 🆕 [**azakhary/humanoit**](https://github.com/azakhary/humanoit) | ⭐ 7.6k · ⚡ 795.6★/天 | JavaScript | 开源 3D 角色编辑器，用于身体和面部雕塑、基于发丝的头发修饰、服装设计和动画。 | [Repo](https://github.com/azakhary/humanoit) · [Releases](https://github.com/azakhary/humanoit/releases) |
+| 🆕 [**anomalyco/blood**](https://github.com/anomalyco/blood) | ⭐ 10.1k · ⚡ 765.2★/天 | C | 一种快得离谱的语言，可用于构建任何东西。 | [Repo](https://github.com/anomalyco/blood) · [Releases](https://github.com/anomalyco/blood/releases) |
+| [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ⭐ 66.5k · ⚡ 964.9★/天 | Python | 通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。 | [Repo](https://github.com/Gathin23/cleanyourtv) · [Releases](https://github.com/Gathin23/cleanyourtv/releases) |
+| [**storytold/photocraft**](https://github.com/storytold/photocraft) | ⭐ 85.9k · ⚡ 1001.9★/天 | Rust | PhotoCraft：一款完全使用 Rust 语言从头编写的开源照片编辑器 | [Repo](https://github.com/storytold/photocraft) · [Releases](https://github.com/storytold/photocraft/releases) |
+| [**lymvista/DeskDive**](https://github.com/lymvista/DeskDive) | ⭐ 6.2k · ⚡ 626.5★/天 | Rust | OpenAI Skydive 的原生 Rust 替代方案（约 14-17 MB），适用于 Linux、macOS 和 Windows。捕获时间不到 6 毫秒，即时接管，零遥测，DeepSe… | [Repo](https://github.com/lymvista/DeskDive) · [Releases](https://github.com/lymvista/DeskDive/releases) |
+| 🆕 [**Bndrwe/bob**](https://github.com/Bndrwe/bob) | ⭐ 3.9k · ⚡ 610.8★/天 | Python | 适用于 AI 代理的 3D 建模、照明和渲染引擎。 1 个 1.25 MB 文件，无依赖项。 | [Repo](https://github.com/Bndrwe/bob) · [Releases](https://github.com/Bndrwe/bob/releases) |
 
 ---
 
@@ -83,15 +84,15 @@ _多线程下载器、WebDAV、网盘挂载、跨端文件传输_
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| [**yt-dlp/yt-dlp**](https://github.com/yt-dlp/yt-dlp) | ⭐ 217k · ⚡ 96.8★/天 | Python | 功能丰富的命令行音频/视频下载器 | [Repo](https://github.com/yt-dlp/yt-dlp) · [Releases](https://github.com/yt-dlp/yt-dlp/releases) |
-| [**tonhowtf/omniget**](https://github.com/tonhowtf/omniget) | ⭐ 15.1k · ⚡ 47.8★/天 | Rust | 原版 OmniGet。免费下载器，适用于 YouTube、音乐以及您购买的课程（Hotmart、Udemy、Kiwify），还提供本地 MCP 服务器，以便 Claude Code、Cod… | [Repo](https://github.com/tonhowtf/omniget) · [Releases](https://github.com/tonhowtf/omniget/releases) |
+| [**yt-dlp/yt-dlp**](https://github.com/yt-dlp/yt-dlp) | ⭐ 218k · ⚡ 96.9★/天 | Python | 功能丰富的命令行音频/视频下载器 | [Repo](https://github.com/yt-dlp/yt-dlp) · [Releases](https://github.com/yt-dlp/yt-dlp/releases) |
+| [**tonhowtf/omniget**](https://github.com/tonhowtf/omniget) | ⭐ 15.1k · ⚡ 47.7★/天 | Rust | 原版 OmniGet。免费下载器，适用于 YouTube、音乐以及您购买的课程（Hotmart、Udemy、Kiwify），还提供本地 MCP 服务器，以便 Claude Code、Cod… | [Repo](https://github.com/tonhowtf/omniget) · [Releases](https://github.com/tonhowtf/omniget/releases) |
 | [**readest/readest**](https://github.com/readest/readest) | ⭐ 27.7k · ⚡ 34.5★/天 | TypeScript | Readest是一款现代化的功能丰富的电子书阅读器，专为 avid 读者设计，提供无缝的跨平台访问、强大的工具和直观的界面，以提升您的阅读体验。 | [Repo](https://github.com/readest/readest) · [Releases](https://github.com/readest/readest/releases) |
-| [**hmjz100/LinkSwift**](https://github.com/hmjz100/LinkSwift) | ⭐ 44.2k · ⚡ 27.7★/天 | JavaScript | 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / U… | [Repo](https://github.com/hmjz100/LinkSwift) · [Releases](https://github.com/hmjz100/LinkSwift/releases) |
+| [**hmjz100/LinkSwift**](https://github.com/hmjz100/LinkSwift) | ⭐ 44.3k · ⚡ 27.7★/天 | JavaScript | 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / U… | [Repo](https://github.com/hmjz100/LinkSwift) · [Releases](https://github.com/hmjz100/LinkSwift/releases) |
 | [**AlistGo/alist**](https://github.com/AlistGo/alist) | ⭐ 50.6k · ⚡ 23.1★/天 | Go | 🗂️一个支持多存储的文件列表/WebDAV 程序，由 Gin 和 Solidjs 提供支持。/ 一个支持多存储的文件列表/WebDAV 程序，使用 Gin 和 Solidjs。 | [Repo](https://github.com/AlistGo/alist) · [Releases](https://github.com/AlistGo/alist/releases) |
 | [**XiaoYouChR/Ghost-Downloader-3**](https://github.com/XiaoYouChR/Ghost-Downloader-3) | ⭐ 26.3k · ⚡ 21.4★/天 | Python | The only downloader you need. 下载器的集大成者。 | [Repo](https://github.com/XiaoYouChR/Ghost-Downloader-3) · [Releases](https://github.com/XiaoYouChR/Ghost-Downloader-3/releases) |
 | [**agalwood/Motrix**](https://github.com/agalwood/Motrix) | ⭐ 60.1k · ⚡ 20.5★/天 | TypeScript | 功能齐全的下载管理器。 | [Repo](https://github.com/agalwood/Motrix) · [Releases](https://github.com/agalwood/Motrix/releases) |
 | [**krillinai/OpenCreator**](https://github.com/krillinai/OpenCreator) | ⭐ 15.2k · ⚡ 20.6★/天 | TypeScript | 前身为 KrillinAI，是一款支持 120 多种语言的视频翻译和配音工具。由 Codex 提供支持的面向创作者的开源 AI 工作空间。视频下载器、视频翻译、视频创作、图像、音频以及使用… | [Repo](https://github.com/krillinai/OpenCreator) · [Releases](https://github.com/krillinai/OpenCreator/releases) |
-| [**amir1376/ab-download-manager**](https://github.com/amir1376/ab-download-manager) | ⭐ 20.0k · ⚡ 22.3★/天 | Kotlin | 一款可以加速下载的下载管理器 | [Repo](https://github.com/amir1376/ab-download-manager) · [Releases](https://github.com/amir1376/ab-download-manager/releases) |
+| [**amir1376/ab-download-manager**](https://github.com/amir1376/ab-download-manager) | ⭐ 20.1k · ⚡ 22.3★/天 | Kotlin | 一款可以加速下载的下载管理器 | [Repo](https://github.com/amir1376/ab-download-manager) · [Releases](https://github.com/amir1376/ab-download-manager/releases) |
 | [**laurent22/joplin**](https://github.com/laurent22/joplin) | ⭐ 57.8k · ⚡ 15.9★/天 | TypeScript | Joplin - 一款注重隐私的笔记应用程序，具备 Windows、macOS、Linux、Android 和 iOS 同步功能。 | [Repo](https://github.com/laurent22/joplin) · [Releases](https://github.com/laurent22/joplin/releases) |
 
 ---
@@ -102,14 +103,14 @@ _跨平台播放器、音乐客户端、IPTV、媒体库管理工具_
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| [**Minireel/HGhub**](https://github.com/Minireel/HGhub) | ⭐ 15.3k · ⚡ 301.7★/天 | Rust | 插件式媒体播放器 | [Repo](https://github.com/Minireel/HGhub) · [Releases](https://github.com/Minireel/HGhub/releases) |
-| [**laoma528/awesome-zhuiju-free**](https://github.com/laoma528/awesome-zhuiju-free) | ⭐ 19.2k · ⚡ 95.3★/天 | JavaScript | 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关… | [Repo](https://github.com/laoma528/awesome-zhuiju-free) · [Releases](https://github.com/laoma528/awesome-zhuiju-free/releases) |
-| 🆕 [**realidkroo/Mochy-Music**](https://github.com/realidkroo/Mochy-Music) | ⭐ 10.5k · ⚡ 54.5★/天 | Kotlin | 一款现代、酷炫、时尚的音乐播放器。用爱心打造 <3 | [Repo](https://github.com/realidkroo/Mochy-Music) · [Releases](https://github.com/realidkroo/Mochy-Music/releases) |
+| [**Minireel/HGhub**](https://github.com/Minireel/HGhub) | ⭐ 15.3k · ⚡ 296.6★/天 | Rust | 插件式媒体播放器 | [Repo](https://github.com/Minireel/HGhub) · [Releases](https://github.com/Minireel/HGhub/releases) |
+| [**laoma528/awesome-zhuiju-free**](https://github.com/laoma528/awesome-zhuiju-free) | ⭐ 19.3k · ⚡ 95.2★/天 | JavaScript | 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关… | [Repo](https://github.com/laoma528/awesome-zhuiju-free) · [Releases](https://github.com/laoma528/awesome-zhuiju-free/releases) |
+| 🆕 [**realidkroo/Mochy-Music**](https://github.com/realidkroo/Mochy-Music) | ⭐ 10.8k · ⚡ 55.8★/天 | Kotlin | 一款现代、酷炫、时尚的音乐播放器。用爱心打造 <3 | [Repo](https://github.com/realidkroo/Mochy-Music) · [Releases](https://github.com/realidkroo/Mochy-Music/releases) |
 | [**iptv-org/iptv**](https://github.com/iptv-org/iptv) | ⭐ 147k · ⚡ 49.8★/天 | TypeScript | 来自世界各地的公开 IPTV 频道合集 | [Repo](https://github.com/iptv-org/iptv) · [Releases](https://github.com/iptv-org/iptv/releases) |
 | [**chthollyphile/folia-major**](https://github.com/chthollyphile/folia-major) | ⭐ 14.9k · ⚡ 38.1★/天 | TypeScript | 专注于绚丽的歌词动画效果的本地音乐/navidrome/第三方多平台在线音乐播放器 A multi-platform music player for local files, Navid… | [Repo](https://github.com/chthollyphile/folia-major) · [Releases](https://github.com/chthollyphile/folia-major/releases) |
 | [**jellyfin/jellyfin**](https://github.com/jellyfin/jellyfin) | ⭐ 60.9k · ⚡ 20.7★/天 | C# | 自由软件媒体系统 - 服务器后端和API | [Repo](https://github.com/jellyfin/jellyfin) · [Releases](https://github.com/jellyfin/jellyfin/releases) |
 | [**fanmingming/live**](https://github.com/fanmingming/live) | ⭐ 29.2k · ⚡ 19.5★/天 | JavaScript | ✯ 可直连访问的电视/广播图标库与相关工具项目 ✯ 🔕 永久免费 直连访问 完整开源 不断完善的台标 支持IPv4/IPv6双栈访问 🔕 | [Repo](https://github.com/fanmingming/live) · [Releases](https://github.com/fanmingming/live/releases) |
-| [**juliangarnier/anime**](https://github.com/juliangarnier/anime) | ⭐ 76.4k · ⚡ 19.4★/天 | JavaScript | JavaScript 动画引擎 | [Repo](https://github.com/juliangarnier/anime) · [Releases](https://github.com/juliangarnier/anime/releases) |
+| [**juliangarnier/anime**](https://github.com/juliangarnier/anime) | ⭐ 76.5k · ⚡ 19.4★/天 | JavaScript | JavaScript 动画引擎 | [Repo](https://github.com/juliangarnier/anime) · [Releases](https://github.com/juliangarnier/anime/releases) |
 | [**algerkong/AlgerMusicPlayer**](https://github.com/algerkong/AlgerMusicPlayer) | ⭐ 18.5k · ⚡ 16.0★/天 | TypeScript | 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制 | [Repo](https://github.com/algerkong/AlgerMusicPlayer) · [Releases](https://github.com/algerkong/AlgerMusicPlayer/releases) |
 | [**qier222/YesPlayMusic**](https://github.com/qier222/YesPlayMusic) | ⭐ 34.2k · ⚡ 15.1★/天 | Go | 所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。 | [Repo](https://github.com/qier222/YesPlayMusic) · [Releases](https://github.com/qier222/YesPlayMusic/releases) |
 
@@ -121,15 +122,15 @@ _Tauri/轻量桌面应用、快捷启动器、剪贴板与 Windows 效率增强_
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ⭐ 66.4k · ⚡ 976.8★/天 | Python | 通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。 | [Repo](https://github.com/Gathin23/cleanyourtv) · [Releases](https://github.com/Gathin23/cleanyourtv/releases) |
-| [**farion1231/cc-switch**](https://github.com/farion1231/cc-switch) | ⭐ 163k · ⚡ 322.9★/天 | Rust | 一款跨平台桌面多合一助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io | [Repo](https://github.com/farion1231/cc-switch) · [Releases](https://github.com/farion1231/cc-switch/releases) |
-| [**tw93/Mole**](https://github.com/tw93/Mole) | ⭐ 79.0k · ⚡ 172.8★/天 | Shell | 🐹 开源的 Mac 和 PC 清理工具。让您的电脑保持干净、轻盈，运行如新。快速的 CLI，以及原生 Mac 和 Windows 应用程序。 | [Repo](https://github.com/tw93/Mole) · [Releases](https://github.com/tw93/Mole/releases) |
-| [**clash-verge-rev/clash-verge-rev**](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 167k · ⚡ 148.1★/天 | Rust | 一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验 | [Repo](https://github.com/clash-verge-rev/clash-verge-rev) · [Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
-| [**t8y2/dbx**](https://github.com/t8y2/dbx) | ⭐ 34.5k · ⚡ 144.1★/天 | Rust | 轻量级跨平台数据库客户端，支持 100 多种数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI… | [Repo](https://github.com/t8y2/dbx) · [Releases](https://github.com/t8y2/dbx/releases) |
-| [**latent-spaces/brag**](https://github.com/latent-spaces/brag) | ⭐ 24.8k · ⚡ 130.1★/天 | Python | 您已经完成了创作。现在该炫耀一下了。只需一个命令，即可将您刚刚创建的项目转变为一段简短且可分享的发布视频。 | [Repo](https://github.com/latent-spaces/brag) · [Releases](https://github.com/latent-spaces/brag/releases) |
-| [**tinyhumansai/openhuman**](https://github.com/tinyhumansai/openhuman) | ⭐ 43.3k · ⚡ 140.4★/天 | Rust | 最快、最便宜、最高效的开源代理工具。在一台 10 美元的 VPS 上运行 500 多个代理。 | [Repo](https://github.com/tinyhumansai/openhuman) · [Releases](https://github.com/tinyhumansai/openhuman/releases) |
-| [**lbjlaq/Antigravity-Manager**](https://github.com/lbjlaq/Antigravity-Manager) | ⭐ 35.8k · ⚡ 91.3★/天 | Rust | 专业的 Antigravity 账户管理器和切换器。一键无缝切换 Antigravity Tools 账号。使用 Tauri v2 + React（Rust）构建。专业的 Antigrav… | [Repo](https://github.com/lbjlaq/Antigravity-Manager) · [Releases](https://github.com/lbjlaq/Antigravity-Manager/releases) |
-| [**refactoringhq/tolaria**](https://github.com/refactoringhq/tolaria) | ⭐ 20.7k · ⚡ 66.3★/天 | TypeScript | 用于管理 Markdown 知识库的桌面应用程序 | [Repo](https://github.com/refactoringhq/tolaria) · [Releases](https://github.com/refactoringhq/tolaria/releases) |
+| [**Gathin23/cleanyourtv**](https://github.com/Gathin23/cleanyourtv) | ⭐ 66.5k · ⚡ 964.9★/天 | Python | 通过 Wi-Fi 卸载任何 Android 或 Google TV 的臃肿软件，打造 Apple TV 风格的智能家居。 | [Repo](https://github.com/Gathin23/cleanyourtv) · [Releases](https://github.com/Gathin23/cleanyourtv/releases) |
+| [**farion1231/cc-switch**](https://github.com/farion1231/cc-switch) | ⭐ 163k · ⚡ 322.8★/天 | Rust | 一款跨平台桌面多合一助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io | [Repo](https://github.com/farion1231/cc-switch) · [Releases](https://github.com/farion1231/cc-switch/releases) |
+| [**tw93/Mole**](https://github.com/tw93/Mole) | ⭐ 79.0k · ⚡ 172.5★/天 | Shell | 🐹 开源的 Mac 和 PC 清理工具。让您的电脑保持干净、轻盈，运行如新。快速的 CLI，以及原生 Mac 和 Windows 应用程序。 | [Repo](https://github.com/tw93/Mole) · [Releases](https://github.com/tw93/Mole/releases) |
+| [**clash-verge-rev/clash-verge-rev**](https://github.com/clash-verge-rev/clash-verge-rev) | ⭐ 167k · ⚡ 148.2★/天 | Rust | 一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验 | [Repo](https://github.com/clash-verge-rev/clash-verge-rev) · [Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
+| [**t8y2/dbx**](https://github.com/t8y2/dbx) | ⭐ 34.6k · ⚡ 143.9★/天 | Rust | 轻量级跨平台数据库客户端，支持 100 多种数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI… | [Repo](https://github.com/t8y2/dbx) · [Releases](https://github.com/t8y2/dbx/releases) |
+| [**latent-spaces/brag**](https://github.com/latent-spaces/brag) | ⭐ 24.8k · ⚡ 129.7★/天 | Python | 您已经完成了创作。现在该炫耀一下了。只需一个命令，即可将您刚刚创建的项目转变为一段简短且可分享的发布视频。 | [Repo](https://github.com/latent-spaces/brag) · [Releases](https://github.com/latent-spaces/brag/releases) |
+| [**tinyhumansai/openhuman**](https://github.com/tinyhumansai/openhuman) | ⭐ 43.3k · ⚡ 140.0★/天 | Rust | 最快、最便宜、最高效的开源代理工具。在一台 10 美元的 VPS 上运行 500 多个代理。 | [Repo](https://github.com/tinyhumansai/openhuman) · [Releases](https://github.com/tinyhumansai/openhuman/releases) |
+| [**lbjlaq/Antigravity-Manager**](https://github.com/lbjlaq/Antigravity-Manager) | ⭐ 35.9k · ⚡ 91.1★/天 | Rust | 专业的 Antigravity 账户管理器和切换器。一键无缝切换 Antigravity Tools 账号。使用 Tauri v2 + React（Rust）构建。专业的 Antigrav… | [Repo](https://github.com/lbjlaq/Antigravity-Manager) · [Releases](https://github.com/lbjlaq/Antigravity-Manager/releases) |
+| [**refactoringhq/tolaria**](https://github.com/refactoringhq/tolaria) | ⭐ 20.7k · ⚡ 66.1★/天 | TypeScript | 用于管理 Markdown 知识库的桌面应用程序 | [Repo](https://github.com/refactoringhq/tolaria) · [Releases](https://github.com/refactoringhq/tolaria/releases) |
 | 🆕 [**DayuanJiang/next-ai-draw-io**](https://github.com/DayuanJiang/next-ai-draw-io) | ⭐ 37.7k · ⚡ 58.8★/天 | TypeScript | 通过与人工智能聊天来绘制和编辑 draw.io 图表。Web 应用、桌面应用以及适用于 Claude Code、Cursor、Codex 和 VS Code 的 MCP 服务器。 | [Repo](https://github.com/DayuanJiang/next-ai-draw-io) · [Releases](https://github.com/DayuanJiang/next-ai-draw-io/releases) |
 
 ---
@@ -140,16 +141,16 @@ _AI Agent、MCP 工具、LLM 客户端、编程助手与 CLI 神器_
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | ⭐ 41.9k · ⚡ 4522.0★/天 | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。 | [Repo](https://github.com/walidboulanouar/freefall) · [Releases](https://github.com/walidboulanouar/freefall/releases) |
-| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ⭐ 37.0k · ⚡ 1720.8★/天 | Rust | 一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器 | [Repo](https://github.com/wrong-nebula/sculta) · [Releases](https://github.com/wrong-nebula/sculta/releases) |
-| [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | ⭐ 51.0k · ⚡ 667.8★/天 | Go | ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。 | [Repo](https://github.com/BaaRai/ARTEX) · [Releases](https://github.com/BaaRai/ARTEX/releases) |
-| [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) | ⭐ 18.2k · ⚡ 481.9★/天 | Rust | 使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotl… | [Repo](https://github.com/erkamyaman/rust-anything) · [Releases](https://github.com/erkamyaman/rust-anything/releases) |
-| [**gary23w/f-ck_data_brokers**](https://github.com/gary23w/f-ck_data_brokers) | ⭐ 11.6k · ⚡ 420.6★/天 | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 | [Repo](https://github.com/gary23w/f-ck_data_brokers) · [Releases](https://github.com/gary23w/f-ck_data_brokers/releases) |
-| [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) | ⭐ 22.8k · ⚡ 294.2★/天 | Rust | SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。 | [Repo](https://github.com/tangency-labs/solidcraft) · [Releases](https://github.com/tangency-labs/solidcraft/releases) |
-| [**wangzan101/Mika**](https://github.com/wangzan101/Mika) | ⭐ 12.1k · ⚡ 216.9★/天 | Kotlin | 一款适用于 Android 的设备端 AI 代理，可操作应用程序和网页为您完成任务。 | [Repo](https://github.com/wangzan101/Mika) · [Releases](https://github.com/wangzan101/Mika/releases) |
-| [**mdiri-ai/SoduWork**](https://github.com/mdiri-ai/SoduWork) | ⭐ 10.4k · ⚡ 184.4★/天 | JavaScript | 面向团队及其代理的 AI 原生引擎。多线束、多代理、自托管。 | [Repo](https://github.com/mdiri-ai/SoduWork) · [Releases](https://github.com/mdiri-ai/SoduWork/releases) |
-| [**jub0t/Concat**](https://github.com/jub0t/Concat) | ⭐ 29.5k · ⚡ 244.7★/天 | Rust | 开源 CapCut 替代方案（使用 MCP）。 | [Repo](https://github.com/jub0t/Concat) · [Releases](https://github.com/jub0t/Concat/releases) |
-| [**hypit-ai/hypit**](https://github.com/hypit-ai/hypit) | ⭐ 33.4k · ⚡ 226.4★/天 | TypeScript | 使用 AI 代理克隆任何爆款视频。不仅仅是脚本，而是整个工作流程：更换面部、台词、B 辑镜头，一条命令即可发布 100 个版本，并获得 1 亿次观看量。 | [Repo](https://github.com/hypit-ai/hypit) · [Releases](https://github.com/hypit-ai/hypit/releases) |
+| [**walidboulanouar/freefall**](https://github.com/walidboulanouar/freefall) | ⭐ 43.0k · ⚡ 4181.0★/天 | Python | OpenAI Skydive 的排名第一的开源替代方案。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。 | [Repo](https://github.com/walidboulanouar/freefall) · [Releases](https://github.com/walidboulanouar/freefall/releases) |
+| [**wrong-nebula/sculta**](https://github.com/wrong-nebula/sculta) | ⭐ 37.8k · ⚡ 1676.2★/天 | Rust | 一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器 | [Repo](https://github.com/wrong-nebula/sculta) · [Releases](https://github.com/wrong-nebula/sculta/releases) |
+| [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | ⭐ 51.9k · ⚡ 670.3★/天 | Go | ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。 | [Repo](https://github.com/BaaRai/ARTEX) · [Releases](https://github.com/BaaRai/ARTEX/releases) |
+| [**erkamyaman/rust-anything**](https://github.com/erkamyaman/rust-anything) | ⭐ 18.3k · ⚡ 472.3★/天 | Rust | 使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotl… | [Repo](https://github.com/erkamyaman/rust-anything) · [Releases](https://github.com/erkamyaman/rust-anything/releases) |
+| [**gary23w/f-ck_data_brokers**](https://github.com/gary23w/f-ck_data_brokers) | ⭐ 11.7k · ⚡ 411.6★/天 | Python | f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。 | [Repo](https://github.com/gary23w/f-ck_data_brokers) · [Releases](https://github.com/gary23w/f-ck_data_brokers/releases) |
+| 🆕 [**PopostAI/popost**](https://github.com/PopostAI/popost) | ⭐ 10.8k · ⚡ 298.8★/天 | TypeScript | 使用人工智能代理重新制作病毒式视频和图片帖子。将来自 10 多个平台（包括 TikTok、Instagram 和 YouTube）的链接转换为可编辑的项目。 200 多个模板并支持 20… | [Repo](https://github.com/PopostAI/popost) · [Releases](https://github.com/PopostAI/popost/releases) |
+| [**tangency-labs/solidcraft**](https://github.com/tangency-labs/solidcraft) | ⭐ 22.9k · ⚡ 291.6★/天 | Rust | SolidCraft：一款纯 Rust 构建的开源参数化 3D CAD 应用程序。桌面版、网页版以及通过 MCP 实现的自动化。 | [Repo](https://github.com/tangency-labs/solidcraft) · [Releases](https://github.com/tangency-labs/solidcraft/releases) |
+| [**wangzan101/Mika**](https://github.com/wangzan101/Mika) | ⭐ 12.1k · ⚡ 214.0★/天 | Kotlin | 一款适用于 Android 的设备端 AI 代理，可操作应用程序和网页为您完成任务。 | [Repo](https://github.com/wangzan101/Mika) · [Releases](https://github.com/wangzan101/Mika/releases) |
+| [**mdiri-ai/SoduWork**](https://github.com/mdiri-ai/SoduWork) | ⭐ 10.4k · ⚡ 181.2★/天 | JavaScript | 面向团队及其代理的 AI 原生引擎。多线束、多代理、自托管。 | [Repo](https://github.com/mdiri-ai/SoduWork) · [Releases](https://github.com/mdiri-ai/SoduWork/releases) |
+| [**jub0t/Concat**](https://github.com/jub0t/Concat) | ⭐ 29.6k · ⚡ 243.8★/天 | Rust | 开源 CapCut 替代方案（使用 MCP）。 | [Repo](https://github.com/jub0t/Concat) · [Releases](https://github.com/jub0t/Concat/releases) |
 
 ---
 
@@ -159,16 +160,16 @@ _Self-hosted 服务、NAS/Homelab 套件与 Docker 部署方案_
 
 | 项目 | 热度 / 增速 | 语言 | 简介 | 快捷操作 |
 | :--- | :--- | :--- | :--- | :--- |
-| [**Ebony-Vinyl/dsh-our-free-model**](https://github.com/Ebony-Vinyl/dsh-our-free-model) | ⭐ 101k · ⚡ 1118.8★/天 | JavaScript | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登… | [Repo](https://github.com/Ebony-Vinyl/dsh-our-free-model) · [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases) |
-| [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | ⭐ 51.0k · ⚡ 667.8★/天 | Go | ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。 | [Repo](https://github.com/BaaRai/ARTEX) · [Releases](https://github.com/BaaRai/ARTEX/releases) |
-| [**odysseus-dev/odysseus**](https://github.com/odysseus-dev/odysseus) | ⭐ 96.5k · ⚡ 467.1★/天 | Python | 自托管 AI 工作空间。 | [Repo](https://github.com/odysseus-dev/odysseus) · [Releases](https://github.com/odysseus-dev/odysseus/releases) |
-| [**multica-ai/multica**](https://github.com/multica-ai/multica) | ⭐ 61.6k · ⚡ 178.7★/天 | Go | 面向编码代理的团队工作空间。将 Antigravity、Claude Code、Codex 等工具连接到一个共享看板。可自托管。 | [Repo](https://github.com/multica-ai/multica) · [Releases](https://github.com/multica-ai/multica/releases) |
-| [**HKUDS/nanobot**](https://github.com/HKUDS/nanobot) | ⭐ 51.0k · ⚡ 156.3★/天 | Python | 您的轻量级开源个人代理。 | [Repo](https://github.com/HKUDS/nanobot) · [Releases](https://github.com/HKUDS/nanobot/releases) |
-| [**open-webui/open-webui**](https://github.com/open-webui/open-webui) | ⭐ 161k · ⚡ 137.9★/天 | Svelte | 用户友好的 AI 界面（支持 Ollama、OpenAI API 等） | [Repo](https://github.com/open-webui/open-webui) · [Releases](https://github.com/open-webui/open-webui/releases) |
-| [**Significant-Gravitas/AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188k · ⚡ 136.9★/天 | Python | AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。 | [Repo](https://github.com/Significant-Gravitas/AutoGPT) · [Releases](https://github.com/Significant-Gravitas/AutoGPT/releases) |
+| [**Ebony-Vinyl/dsh-our-free-model**](https://github.com/Ebony-Vinyl/dsh-our-free-model) | ⭐ 101k · ⚡ 1109.7★/天 | JavaScript | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登… | [Repo](https://github.com/Ebony-Vinyl/dsh-our-free-model) · [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases) |
+| [**BaaRai/ARTEX**](https://github.com/BaaRai/ARTEX) | ⭐ 51.9k · ⚡ 670.3★/天 | Go | ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。 | [Repo](https://github.com/BaaRai/ARTEX) · [Releases](https://github.com/BaaRai/ARTEX/releases) |
+| [**odysseus-dev/odysseus**](https://github.com/odysseus-dev/odysseus) | ⭐ 96.6k · ⚡ 464.9★/天 | Python | 自托管 AI 工作空间。 | [Repo](https://github.com/odysseus-dev/odysseus) · [Releases](https://github.com/odysseus-dev/odysseus/releases) |
+| [**multica-ai/multica**](https://github.com/multica-ai/multica) | ⭐ 61.7k · ⚡ 178.6★/天 | Go | 面向编码代理的团队工作空间。将 Antigravity、Claude Code、Codex 等工具连接到一个共享看板。可自托管。 | [Repo](https://github.com/multica-ai/multica) · [Releases](https://github.com/multica-ai/multica/releases) |
+| [**HKUDS/nanobot**](https://github.com/HKUDS/nanobot) | ⭐ 51.0k · ⚡ 155.9★/天 | Python | 您的轻量级开源个人代理。 | [Repo](https://github.com/HKUDS/nanobot) · [Releases](https://github.com/HKUDS/nanobot/releases) |
+| [**open-webui/open-webui**](https://github.com/open-webui/open-webui) | ⭐ 162k · ⚡ 137.8★/天 | Svelte | 用户友好的 AI 界面（支持 Ollama、OpenAI API 等） | [Repo](https://github.com/open-webui/open-webui) · [Releases](https://github.com/open-webui/open-webui/releases) |
+| [**Significant-Gravitas/AutoGPT**](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188k · ⚡ 136.8★/天 | Python | AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。 | [Repo](https://github.com/Significant-Gravitas/AutoGPT) · [Releases](https://github.com/Significant-Gravitas/AutoGPT/releases) |
+| [**f/prompts.chat**](https://github.com/f/prompts.chat) | ⭐ 181k · ⚡ 122.5★/天 | MDX | 原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。 | [Repo](https://github.com/f/prompts.chat) · [Releases](https://github.com/f/prompts.chat/releases) |
 | [**langgenius/dify**](https://github.com/langgenius/dify) | ⭐ 163k · ⚡ 121.0★/天 | Python | 在一个协作工作空间中，借助丰富的AI模型和工具支持，构建Agentic工作流和RAG管道。在云端、VPC 或自托管环境中部署，让团队无需重建技术栈即可从原型阶段过渡到生产阶段。 | [Repo](https://github.com/langgenius/dify) · [Releases](https://github.com/langgenius/dify/releases) |
-| [**f/prompts.chat**](https://github.com/f/prompts.chat) | ⭐ 180k · ⚡ 122.1★/天 | MDX | 原名：Awesome ChatGPT Prompts。分享、发现和收集来自社区的提示。免费且开源——为您的组织自托管，享有完全的隐私。 | [Repo](https://github.com/f/prompts.chat) · [Releases](https://github.com/f/prompts.chat/releases) |
-| [**unclecode/crawl4ai**](https://github.com/unclecode/crawl4ai) | ⭐ 89.4k · ⚡ 93.2★/天 | Python | 官方 Crawl4AI 云：面向 AI 代理的托管式网页抓取、提取和搜索 API。免费 API 密钥，每月 1,000 点积分，无需绑定银行卡。完全开源：此代码库是为其提供支持的 Apac… | [Repo](https://github.com/unclecode/crawl4ai) · [Releases](https://github.com/unclecode/crawl4ai/releases) |
+| [**unclecode/crawl4ai**](https://github.com/unclecode/crawl4ai) | ⭐ 89.4k · ⚡ 93.1★/天 | Python | 官方 Crawl4AI 云：面向 AI 代理的托管式网页抓取、提取和搜索 API。免费 API 密钥，每月 1,000 点积分，无需绑定银行卡。完全开源：此代码库是为其提供支持的 Apac… | [Repo](https://github.com/unclecode/crawl4ai) · [Releases](https://github.com/unclecode/crawl4ai/releases) |
 
 ---
 
@@ -180,21 +181,21 @@ _聚合阮一峰周刊「工具/资源」、HelloGitHub、Show HN、V2EX 分享�
 
 | 标题 | 热度 / 标签 | 简介 | 链接 |
 | :--- | :--- | :--- | :--- |
-| 🆕 [**泽利杰**](https://zellij.dev/) | 第424期 / 工具 | 一个较新的终端复用器，可以当做终端模拟器使用，也可以在一个终端里面管理多个远程连接，中断后还能连上，可以替代 Tmux。 | [原文](https://zellij.dev/) |
-| 🆕 [**便携式降价**](https://portablemarkdown.com/) | 第424期 / 工具 | 一种扩展的 Markdown 语法，可以包含样式、字体和图像，因此跨平台打开时，文档样式是一致的，它用来替代 PDF 格式。 | [原文](https://portablemarkdown.com/) |
-| 🆕 [**RS代码**](https://github.com/rokartur/rscode) | 第424期 / 工具 | 使用 Rust 语言重写的 VS Code，据说一致性超过95%。 | [原文](https://github.com/rokartur/rscode) · [Releases](https://github.com/rokartur/rscode/releases) |
-| 🆕 [**结束**](https://github.com/Lyra-Language/termina) | 第424期 / 工具 | 一个终端模拟器，特点就是它的命令行是真正的文本编辑器，输入都在窗口底部的输入框，编辑完成后，命令才传给提示符，参见[这篇介绍文章](https://lyra-website.avrame.… | [原文](https://github.com/Lyra-Language/termina) · [Releases](https://github.com/Lyra-Language/termina/releases) |
-| 🆕 [**吉利吉利**](https://github.com/mengdehong/GiliGili) | 第424期 / 工具 | Rust 和 GPUI 构建的第三方哔哩哔哩的跨平台桌面客户端，资源占用低。（[@mengdehong](https://github.com/ruanyf/weekly/issues/1… | [原文](https://github.com/mengdehong/GiliGili) · [Releases](https://github.com/mengdehong/GiliGili/releases) |
-| 🆕 [**银河球2027**](https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027) | 第424期 / 工具 | 3D 球体年会抽奖大屏，可离线使用。（[@Dreamt-Deer-Waking-Fish](https://github.com/ruanyf/weekly/issues/15085) 投… | [原文](https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027) · [Releases](https://github.com/Dreamt-Deer-Waking-Fish/galasphere-2027/releases) |
-| 🆕 [**小米手环脉冲**](https://github.com/chiehmin/miband-pulse) | 第424期 / 工具 | 小米手环已经采集了夜间 HRV、静息心率、血氧、睡眠分期这些底层数据，但在官方 App 没有很好展示，这个开源安卓/iOS App 把这些数据展示出来。（[@chiehmin](https… | [原文](https://github.com/chiehmin/miband-pulse) · [Releases](https://github.com/chiehmin/miband-pulse/releases) |
-| 🆕 [**差异带**](https://github.com/Hugohong258/difftape) | 第424期 / 工具 | 将代码 Diff 变成一段 SVG 动画。（[@Hugohong258](https://github.com/ruanyf/weekly/issues/14965) 投稿） | [原文](https://github.com/Hugohong258/difftape) · [Releases](https://github.com/Hugohong258/difftape/releases) |
-| 🆕 [**轻量级SRT**](https://github.com/gfddmw/Lightweight-SRT) | 第424期 / 工具 | 纯离线使用的手语翻译安卓 App。（[@gfddmw](https://github.com/ruanyf/weekly/issues/14853) 投稿） | [原文](https://github.com/gfddmw/Lightweight-SRT) · [Releases](https://github.com/gfddmw/Lightweight-SRT/releases) |
-| 🆕 [**信语 OpenBoard**](https://github.com/openboard-chat/openboard) | 第424期 / 工具 | 自托管的即时通信软件，可以跑在 Cloudflare Workers，提供 Android / 鸿蒙 / Windows / Linux / Web 客户端。（[@openboard-ch… | [原文](https://github.com/openboard-chat/openboard) · [Releases](https://github.com/openboard-chat/openboard/releases) |
-| 🆕 [**破框**](https://github.com/holynova/photo-breakout) | 第424期 / 工具 | （Photo Breakout） 为照片添加背景网格，做出人物"跃出"网格的效果。（[@holynova](https://github.com/ruanyf/weekly/issues/… | [原文](https://github.com/holynova/photo-breakout) · [Releases](https://github.com/holynova/photo-breakout/releases) |
-| 🆕 [**锥共享**](https://github.com/coneshare/coneshare) | 第424期 / 工具 | 一个自托管的文档分享工具，可以了解对方有没有打开、每一页停留了多久，还有动态水印防转发/防截图。（[@xiez](https://github.com/ruanyf/weekly/issu… | [原文](https://github.com/coneshare/coneshare) · [Releases](https://github.com/coneshare/coneshare/releases) |
-| 🆕 [**猫咪抚摸模拟器**](https://pet-the-cat.pages.dev/) | 第424期 / 资源 | 在网站上模拟抚摸猫咪。 | [原文](https://pet-the-cat.pages.dev/) |
-| 🆕 [**某天气**](https://github.com/xiaoguo123456/qc-meteo) | 第424期 / 资源 | （晴川观象） 免费不限额的气象与数值天气预报开放 API 平台。（[@xiaoguo123456](https://github.com/ruanyf/weekly/issues/1496… | [原文](https://github.com/xiaoguo123456/qc-meteo) · [Releases](https://github.com/xiaoguo123456/qc-meteo/releases) |
-| 🆕 [**公益影像档案馆**](https://psa-archive.pages.dev/) | 第424期 / 资源 | 该网站收集了1986年到2026年的公益影像，目前共有176部，中国56部、世界120部。（[@wqe1212](https://github.com/ruanyf/weekly/issu… | [原文](https://psa-archive.pages.dev/) |
+| 🆕 [**坚定**](https://github.com/stalwartlabs/mail-server) | 第425期 / 工具 | 开源的一体化全功能邮件服务器，可以将服务器用来收发邮件。 | [原文](https://github.com/stalwartlabs/mail-server) · [Releases](https://github.com/stalwartlabs/mail-server/releases) |
+| 🆕 [**binvis.io**](https://binvis.io) | 第425期 / 工具 | 上传任意二进制文件，显示该文件的字节可视化图。 | [原文](https://binvis.io) |
+| 🆕 [**卡胡纳**](https://github.com/hummingme/kahuna) | 第425期 / 工具 | 浏览器插件，用来管理浏览器内置 indexedDB 数据库，如果当前网页使用了 indexedDB，也会自动提示。 | [原文](https://github.com/hummingme/kahuna) · [Releases](https://github.com/hummingme/kahuna/releases) |
+| 🆕 [**滴流**](https://github.com/chearon/dropflow) | 第425期 / 工具 | 一个独立实现的 CSS 引擎，不通过浏览器就能渲染 CSS 代码，适合用于后端渲染网页代码生成 PDF 或图像。 | [原文](https://github.com/chearon/dropflow) · [Releases](https://github.com/chearon/dropflow/releases) |
+| 🆕 [**碉堡网**](https://github.com/bunkerity/bunkerweb) | 第425期 / 工具 | 开源的 Web 应用防火墙（WAF），过滤网站的恶意请求。 | [原文](https://github.com/bunkerity/bunkerweb) · [Releases](https://github.com/bunkerity/bunkerweb/releases) |
+| 🆕 [**一只乌鸦**](https://github.com/corvus-gateway/corvus) | 第425期 / 工具 | 一款开源的反向代理，内置了 Web 应用防火墙（WAF）、免费 SSL 证书及自动续期、请求限速、机器人防护等。（[@moonjikwang](https://github.com/rua… | [原文](https://github.com/corvus-gateway/corvus) · [Releases](https://github.com/corvus-gateway/corvus/releases) |
+| 🆕 [**埃尔特罗夫**](https://github.com/bonaysoft/airtrove) | 第425期 / 工具 | 运行在 Cloudflare Workers 的媒体服务器，支持找片、下载、播放等各种功能，不需要自己架设 NAS。（[@saltbo](https://github.com/ruanyf… | [原文](https://github.com/bonaysoft/airtrove) · [Releases](https://github.com/bonaysoft/airtrove/releases) |
+| 🆕 [**地理草图**](https://github.com/Allen-Lofy/GeoSketch) | 第425期 / 工具 | 一个开源的桌面软件，用来几何画板，绘制数学曲线。（[@Allen-Lofy](https://github.com/ruanyf/weekly/issues/15449) 投稿） | [原文](https://github.com/Allen-Lofy/GeoSketch) · [Releases](https://github.com/Allen-Lofy/GeoSketch/releases) |
+| 🆕 [**svg2洛蒂**](https://github.com/XueHua-s/svg2lottie) | 第425期 / 工具 | 基于 Rust + WebAssembly 的网页应用，将 SVG 与 CSS 动画编译为 Lottie JSON 格式。（[@XueHua-s](https://github.com/r… | [原文](https://github.com/XueHua-s/svg2lottie) · [Releases](https://github.com/XueHua-s/svg2lottie/releases) |
+| 🆕 [**零**](https://github.com/sao-coding/zerorgb) | 第425期 / 工具 | Windows 开源应用，控制 RGB 灯效、风扇曲线等硬件。（[@sao-coding](https://github.com/ruanyf/weekly/issues/15563) 投… | [原文](https://github.com/sao-coding/zerorgb) · [Releases](https://github.com/sao-coding/zerorgb/releases) |
+| 🆕 [**点击地图**](https://github.com/olalie/tapmap) | 第425期 / 工具 | 跨平台的桌面软件，可视化显示当前电脑与什么位置进行网络通信。（[@olalie](https://github.com/ruanyf/weekly/issues/15634) 投稿） | [原文](https://github.com/olalie/tapmap) · [Releases](https://github.com/olalie/tapmap/releases) |
+| 🆕 [**看会儿画**](https://art.halfbvg.com) | 第425期 / 资源 | 在线画廊，收录了2.4万幅世界各国的名画，可以放大查看高清图片。（[@AnonBug](https://github.com/ruanyf/weekly/issues/15289) 投稿） | [原文](https://art.halfbvg.com) |
+| 🆕 [**西多尼亚**](https://github.com/Aleph1-9012/Sidonia) | 第425期 / 资源 | Linux 开机启动软件 GRUB 的一套黑、红、白配色的主题，共5种。（[@Aleph1-9012](https://github.com/ruanyf/weekly/issues/15… | [原文](https://github.com/Aleph1-9012/Sidonia) · [Releases](https://github.com/Aleph1-9012/Sidonia/releases) |
+| 🆕 [**PostgreSQL 实例教程**](https://github.com/boringcollege/postgres-by-example) | 第425期 / 资源 | （Postgres by Example） 一个通过 SQL 示例学习 PostgreSQL 数据库的教程，每节课都很简短，只需几分钟即可读完，并且都配有一个 .sql 文件。 | [原文](https://github.com/boringcollege/postgres-by-example) · [Releases](https://github.com/boringcollege/postgres-by-example/releases) |
+| 🆕 [**Docker 轻松上手**](https://learn-how-docker-works.vercel.app/) | 第425期 / 资源 | 一个开源的互动式 Docker 入门网页教程（Docker made easy）。 | [原文](https://learn-how-docker-works.vercel.app/) |
 
 ### 📌 HelloGitHub
 
@@ -221,47 +222,47 @@ _聚合阮一峰周刊「工具/资源」、HelloGitHub、Show HN、V2EX 分享�
 | 标题 | 热度 / 标签 | 简介 | 链接 |
 | :--- | :--- | :--- | :--- |
 | [**我80岁了，用AI打造智慧游乐场**](https://wisdomtable.ai/) | 💬 511 · Show HN | 嗨，HN。我今年 80 岁了。在漫长的一生中，我一直是一名裁缝，与人共同创立了田纳西州的农场社区和图书出版公司，并花了 60 年的时间在铃木 Roshi 的传承中修行禅宗。我不是 | [原文](https://wisdomtable.ai/) |
-| 🆕 [**一个可以深入兔子洞的网络浏览器**](https://news.ycombinator.com/item?id=50975131) | 💬 483 · Show HN | 嘿，HN！我是 John，Canvas 浏览器的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的工作 | [原文](https://news.ycombinator.com/item?id=50975131) |
-| 🆕 [**在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s**](https://github.com/V3sr/chonk.cpp) | 💬 424 · Show HN | HN 热度 424 pts · 122 条讨论 | [原文](https://github.com/V3sr/chonk.cpp) · [Releases](https://github.com/V3sr/chonk.cpp/releases) |
-| [**我为我的孩子们制作了一个复古游戏机**](https://simedw.com/2026/12/10/skiva-retro-console/) | 💬 416 · Show HN | 你好，我构建了一个复古游戏机，我的孩子可以将 NFC 令牌放置到控制台上以“登录”并选择游戏。第一次3D打印，非常酷的体验。 | [原文](https://simedw.com/2026/12/10/skiva-retro-console/) |
-| 🆕 [**跟踪 HN 对 AI 实验室及其模型的态度**](https://www.adriankrebs.ch/hn-lab-sentiment/) | 💬 400 · Show HN | HN 热度 400 pts · 190 条讨论 | [原文](https://www.adriankrebs.ch/hn-lab-sentiment/) |
-| 🆕 [**得益于欧盟MiFID II法规，提供免费的欧盟股票价格API**](https://sparcero.com/apis/eu-uk-exchanges/) | 💬 332 · Show HN | 这是我于2025年年中开始构建的一个项目，我认为它可能对正在构建股票相关应用程序或对欧盟和英国股市数据进行回测的人士有吸引力。根据MiFIR和旧版M | [原文](https://sparcero.com/apis/eu-uk-exchanges/) |
-| 🆕 [**Inferrax – Rust 和 Metal 4.1 LLM 引擎在 23 GiB 中运行 95B MoE**](https://github.com/erfanzar/inferrex) | 💬 316 · Show HN | HN 热度 316 pts · 96 条讨论 | [原文](https://github.com/erfanzar/inferrex) · [Releases](https://github.com/erfanzar/inferrex/releases) |
-| 🆕 [**600-1200 倍实时 TTS，0.7 MB。精简版 KokoroTTS**](https://mesmer.tools/free-tools/tts-generator) | 💬 241 · Show HN | HN 热度 241 pts · 55 条讨论 | [原文](https://mesmer.tools/free-tools/tts-generator) |
+| 🆕 [**跟踪 HN 对 AI 实验室及其模型的态度**](https://www.adriankrebs.ch/hn-lab-sentiment/) | 💬 487 · Show HN | HN 热度 487 pts · 241 条讨论 | [原文](https://www.adriankrebs.ch/hn-lab-sentiment/) |
+| 🆕 [**一个可以深入兔子洞的网络浏览器**](https://news.ycombinator.com/item?id=50975131) | 💬 484 · Show HN | 嘿，HN！我是 John，Canvas 浏览器的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的工作 | [原文](https://news.ycombinator.com/item?id=50975131) |
+| 🆕 [**在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s**](https://github.com/V3sr/chonk.cpp) | 💬 424 · Show HN | HN 热度 424 pts · 123 条讨论 | [原文](https://github.com/V3sr/chonk.cpp) · [Releases](https://github.com/V3sr/chonk.cpp/releases) |
+| 🆕 [**Inferrax – Rust 和 Metal 4.1 LLM 引擎在 23 GiB 中运行 95B MoE**](https://github.com/erfanzar/inferrex) | 💬 334 · Show HN | HN 热度 334 pts · 108 条讨论 | [原文](https://github.com/erfanzar/inferrex) · [Releases](https://github.com/erfanzar/inferrex/releases) |
+| 🆕 [**得益于欧盟MiFID II法规，提供免费的欧盟股票价格API**](https://sparcero.com/apis/eu-uk-exchanges/) | 💬 333 · Show HN | 这是我于2025年年中开始构建的一个项目，我认为它可能对正在构建股票相关应用程序或对欧盟和英国股市数据进行回测的人士有吸引力。根据MiFIR和旧版M | [原文](https://sparcero.com/apis/eu-uk-exchanges/) |
+| 🆕 [**我以 3D 方式重建了 5.3 公里长的柏林墙，其中有 1984 年的涂鸦**](https://mackgrenfell.com/berlin-wall) | 💬 252 · Show HN | HN 热度 252 pts · 91 条讨论 | [原文](https://mackgrenfell.com/berlin-wall) |
+| 🆕 [**600-1200 倍实时 TTS，0.7 MB。精简版 KokoroTTS**](https://mesmer.tools/free-tools/tts-generator) | 💬 243 · Show HN | HN 热度 243 pts · 56 条讨论 | [原文](https://mesmer.tools/free-tools/tts-generator) |
 | [**构建点对点的“互联网”**](https://github.com/plainprince/pwb) | 💬 239 · Show HN | HN 热度 239 pts · 145 条讨论 | [原文](https://github.com/plainprince/pwb) · [Releases](https://github.com/plainprince/pwb/releases) |
 | [**Grad – 面向开发人员的开源后期培训堆栈**](https://github.com/gradiated/grad) | 💬 234 · Show HN | 在过去的六个月里，我们一直在生产环境中的匿名 llm 痕迹上训练小型开放权重模型，并且它们在我们所关注的大多数小范围任务上都击败了 astra 和 fable。 | [原文](https://github.com/gradiated/grad) · [Releases](https://github.com/gradiated/grad/releases) |
 | 🆕 [**用于无人机和机器人的具有激光雷达和 SLAM 功能的微型相机**](https://mightycamera.com/pro) | 💬 232 · Show HN | HN 热度 232 pts · 77 条讨论 | [原文](https://mightycamera.com/pro) |
 | [**无倾斜用户界面**](https://no-slop-ui.dev/) | 💬 224 · Show HN | 我对我所使用的人工智能代理（主要是它们）以及我自己（因为我绝不是一名出色的UI设计师）所做的粗制滥造的UI感到沮丧，这促使我创建了这项技能。您可以在……中看到它的具体功能 | [原文](https://no-slop-ui.dev/) |
+| 🆕 [**Say Sans – 看看英语听起来如何**](https://adam.am/saysans/) | 💬 209 · Show HN | HN 热度 209 pts · 105 条讨论 | [原文](https://adam.am/saysans/) |
 | [**AMDA – 在没有 ROCm 的 AMD GPU 上运行 CUDA 二进制文件（10 MB，纯 Rust）**](https://github.com/cleett/amda) | 💬 204 · Show HN | HN 热度 204 pts · 60 条讨论 | [原文](https://github.com/cleett/amda) · [Releases](https://github.com/cleett/amda/releases) |
-| [**一款逻辑益智游戏，您可以用镜子和传送门引导激光**](https://lasergrid.app/?from=rd-hn2) | 💬 190 · Show HN | 游戏的概念是弄清楚如何使用镜子和后来的其他机制（如分束器、门户、链接网格等）引导激光到达目标。游戏有一个附加元素 | [原文](https://lasergrid.app/?from=rd-hn2) |
-| 🆕 [**Supergif – 38 年后重新思考 GIF 压缩**](https://github.com/jordanful/supergif) | 💬 186 · Show HN | HN 热度 186 pts · 49 条讨论 | [原文](https://github.com/jordanful/supergif) · [Releases](https://github.com/jordanful/supergif/releases) |
+| 🆕 [**只需一个链接 (PCP) 即可为任何 Web-LLM 提供对您的资料的读/写访问权限**](https://github.com/thom-heinrich/piratecontextprotocol) | 💬 197 · Show HN | 您只需一个链接即可将您的法学硕士连接到您控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。没有插件、SDK 或供应商批准。 PCP 覆盖 GET（我们知道这是邪恶的） | [原文](https://github.com/thom-heinrich/piratecontextprotocol) · [Releases](https://github.com/thom-heinrich/piratecontextprotocol/releases) |
 
 ### 📌 V2EX 分享创造
 
 | 标题 | 热度 / 标签 | 简介 | 链接 |
 | :--- | :--- | :--- | :--- |
-| 🆕 [**开发了个关于爵士乐的网站**](https://www.v2ex.com/t/1267276) | 💬 0 · 分享创造 | 作为一个爵士乐爱好者，一直在寻找一个可以把爵士音乐家之间的合作关系整理清除的工具。 不过找了很久，发现都不如自己开发一个来的直接。 于是便有了 [https://jazzalldayz.c… | [原文](https://www.v2ex.com/t/1267276) |
-| 🆕 [**做了个系统架构塔防游戏：扛住流量洪峰，守住你的 P99（免费开源）**](https://www.v2ex.com/t/1267275) | 💬 0 · 开源自荐 | 学系统架构，大多数时候是在啃文档：缓存、限流、熔断、多活，每个词都认识，但没亲眼见过它们失效，就很难真正记住。 所以我做了这个塔防游戏，想用玩的方式学架构，而不是死啃文档。 - 在线玩（免… | [原文](https://www.v2ex.com/t/1267275) · [GitHub](https://github.com/xialeistudio/p99-hold-the-line) · [Releases](https://github.com/xialeistudio/p99-hold-the-line/releases) |
-| 🆕 [**Minute Brick 上架 Google Play 了，求封闭测试小伙伴，感谢**](https://www.v2ex.com/t/1267268) | 💬 0 · 分享创造 | Minute Brick（积木专注计时器）Android 封闭测试 🧱 一款把专注时间变成积木建筑的效率工具，每专注 1 分钟，就能为你的建筑添一块积木。在学习和工作中，慢慢建造属于自己的… | [原文](https://www.v2ex.com/t/1267268) |
-| 🆕 [**做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4…**](https://www.v2ex.com/t/1267263) | 💬 10 · 分享创造 | 自己 256G 的 iPhone 隔三差五弹「储存空间几乎已满」，去 App Store 找了一圈照片清理工具，结果被三件事劝退： 1. 动辄每周 38~48 元的暗黑周订阅 + 满屏广告… | [原文](https://www.v2ex.com/t/1267263) |
-| 🆕 [**我的播放器 Vivid Player 现在支持 macOS 了，送波码，欢迎取用**](https://www.v2ex.com/t/1267241) | 💬 11 · 分享创造 | 中午休息，摸个鱼，来 V2 宣传下我的 Vivid Player，之前 PC 和 XBOX 版本已经累计更新迭代接近百次，PC 那边基本该有的功能都差不多了，所以乘着手上有 mac，把 m… | [原文](https://www.v2ex.com/t/1267241) |
-| 🆕 [**赶在圣诞前，为了烧 token 做了个网页小游戏平台「火花」，欢迎体验**](https://www.v2ex.com/t/1267240) | 💬 3 · 分享创造 | https://game.charbos.com ![火花](https://game.charbos.com/home/film-cover.jpg) 宣传片：https://www.b… | [原文](https://www.v2ex.com/t/1267240) |
-| 🆕 [**做了个 iPhone 相册 App，想从随机翻到的一张合影，找回那天还拍了什么**](https://www.v2ex.com/t/1267236) | 💬 1 · 分享创造 | 翻到一张几年前的旅行合影，你会不会想看看那天还拍了什么？我想找的有时是出发前拍的站牌，有时是晚上那桌菜。它们和合影长得完全不一样，只是碰巧拍在同一天。 我是照应相册（PastCue）的开发… | [原文](https://www.v2ex.com/t/1267236) |
-| 🆕 [**[真实经验分享] 我做了一个 1w+用户的 AI 图像/视频在线生成平台**](https://www.v2ex.com/t/1267233) | 💬 0 · 开源自荐 | ## 前言 最近做了一款数据还不错的 AI 图像视频生成产品，出于 Build In Public 精神，希望无偿地把 AI 产品冷启动的经验分享给 V 站的大家。算是我近三年来 AI 产… | [原文](https://www.v2ex.com/t/1267233) · [GitHub](https://github.com/slmnb-lab/FluxEz) · [Releases](https://github.com/slmnb-lab/FluxEz/releases) |
-| 🆕 [**做了个免安装网页 3D 单人开放世界 ARPG《烬冕纪元：苍穹王座》（带云存档与跨服交易所），欢迎试玩！**](https://www.v2ex.com/t/1267229) | 💬 0 · 分享创造 | **在线体验**：[https://ashen.sdfsdfsdfsd.serv00.net/](https://ashen.sdfsdfsdfsd.serv00.net/) #### *… | [原文](https://www.v2ex.com/t/1267229) |
-| 🆕 [**分享自己做的 GitView：基于 Rust 和 SQLite 的只读 Git 网站（难产好多年，还好有 AI）**](https://www.v2ex.com/t/1267222) | 💬 0 · 开源自荐 | 可以把它理解为 cgit 平替：把 Git 仓库通过网页展示出来，方便浏览代码、提交记录和文件内容。 主要面向 1️⃣个人开发者的自托管和 2️⃣大型项目的外部只读访问场景： - 只需要在… | [原文](https://www.v2ex.com/t/1267222) · [GitHub](https://github.com/qaqland/gitview) · [Releases](https://github.com/qaqland/gitview/releases) |
+| 🆕 [**开源写了个 Mac 机械键盘音效工具 KeyThock，塞进木鱼/Lo-Fi/麻将音等 8 种解压玩法**](https://www.v2ex.com/t/1267581) | 💬 0 · 开源自荐 | 各位 V 友好，分享一个我最近自己维护并开源的 macOS 菜单栏小工具：**KeyThock**。 ### 起因 之前一直在用 Klack 模拟机械键盘手感，用久了有几个痛点： 1. 开… | [原文](https://www.v2ex.com/t/1267581) · [GitHub](https://github.com/lei1024/keythock) · [Releases](https://github.com/lei1024/keythock/releases) |
+| 🆕 [**兄弟们我做了 2 个巨变态的游戏**](https://www.v2ex.com/t/1267577) | 💬 2 · 分享创造 | - 🎄 今年圣诞，菊部有雪：https://xmas-beat.pages.dev - 💨 一屁一世界，一坨一人生：https://fart-quiz.pages.dev | [原文](https://www.v2ex.com/t/1267577) |
+| 🆕 [**为醋包了盘饺子：不想写正则切小说章节，干脆自己训了个 880 万参数的端侧小模型 WTV5（附免上传 TXT 转 EPUB / 分章网页工…**](https://www.v2ex.com/t/1267560) | 💬 2 · 分享创造 | 太有意思了，咱们也能训练自己的模型了。 仅有 **880 万参数量**（INT8 量化后约 9 MB）的首款端侧小模型 **WTV5** 研发成功，跑下来看效果还挺不错。 ### 出发点有… | [原文](https://www.v2ex.com/t/1267560) |
+| 🆕 [**使用 muse 蹬了一个抽塔罗牌的网站 ，登录送积分 ，欢迎提意见**](https://www.v2ex.com/t/1267556) | 💬 0 · 分享创造 | https://noctura-2fa.pages.dev/ | [原文](https://www.v2ex.com/t/1267556) |
+| 🆕 [**一个神奇的网站，只有不上班的人才用的上**](https://www.v2ex.com/t/1267555) | 💬 2 · 开源自荐 | 大家好，我是 Bug 票雷达的开发者，想自荐一个帮大家发现超低价机票的小网站。 https://errorfareradar.com/ 我平时会关注一些机票优惠，经常遇到这样的情况：晚上突… | [原文](https://www.v2ex.com/t/1267555) · [GitHub](https://github.com/user-attachments/assets) · [Releases](https://github.com/user-attachments/assets/releases) |
+| 🆕 [**嫌传统数字标牌方案太重，写了个零数据库的开源远程大屏播控系统 ScreenCast，一条 Docker 命令部署**](https://www.v2ex.com/t/1267553) | 💬 0 · 开源自荐 | 做会议室门口屏、大堂迎宾屏，或者想把吃灰旧 iPad / 安卓平板改造成电子看板时，市面上的方案要么按屏收费，要么部署非常重（MySQL + Redis + 专用客户端）。 所以用 Vue… | [原文](https://www.v2ex.com/t/1267553) · [GitHub](https://github.com/hopekayo/ScreenCast) · [Releases](https://github.com/hopekayo/ScreenCast/releases) |
+| 🆕 [**星盘分析**](https://www.v2ex.com/t/1267546) | 💬 0 · 分享创造 | 简介： 输入自己的信息进行星盘分析，填入自己的 key 就行，纯前端，隐私安全，欢迎来试试，哈哈哈 网站地址： https://bf25d13b.pinme.dev/ | [原文](https://www.v2ex.com/t/1267546) |
+| 🆕 [**[开源] 不用部署服务器的安卓离线外呼工具（也支持自建 Web CRM）**](https://www.v2ex.com/t/1267543) | 💬 1 · 开源自荐 | 之前为企业内部合规外呼场景写了一套开源项目 Project Call Center。原本是完整的 Web CRM + API + PostgreSQL + Android 坐席端架构，但在… | [原文](https://www.v2ex.com/t/1267543) · [GitHub](https://github.com/Houtx/Project-Call-Center) · [Releases](https://github.com/Houtx/Project-Call-Center/releases) |
+| 🆕 [**全民制作人们大家好，运行时长两年半的个人图床「兔兔图床」刚破 10 万张图，来 V 站汇报了**](https://www.v2ex.com/t/1267539) | 💬 2 · 分享创造 | 各位 V 站的全民制作人们大家好，我是 兔兔图床 (https://tutu.to) ，一个上线时长两年半的个人图床，平时喜欢存图、外链、CDN、防盗刷。 不知不觉已经稳稳跑了两年半，今天… | [原文](https://www.v2ex.com/t/1267539) |
+| 🆕 [**解决一些痛点和痒点，开源一个本地优先的多 Agent 管理平台**](https://www.v2ex.com/t/1267527) | 💬 0 · 开源自荐 | 平时写代码会同时跑 Claude Code、Codex、DeepSeek Harness 、Pi 、Antigravity 等等 在多 Agent 的使用体验下，有很多难受的地方： 1.… | [原文](https://www.v2ex.com/t/1267527) · [GitHub](https://github.com/konnga/kona) · [Releases](https://github.com/konnga/kona/releases) |
 
 ### 📌 小众软件
 
 | 标题 | 热度 / 标签 | 简介 | 链接 |
 | :--- | :--- | :--- | :--- |
+| 🆕 [**紧急！ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络**](https://www.appinn.com/zerotier-security-breach-2026/) | — | 如果你正在使用 ZeroTier 组网，远程访问家里的电脑、NAS，或者公司的内部网络，那么这个圣诞节，你可能需要重新配置所有设备了。 2026 年 12 月 25 日（今日早9点），知名… | [原文](https://www.appinn.com/zerotier-security-breach-2026/) |
+| 🆕 [**微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布**](https://www.appinn.com/microsoft-edit-v2-1/) | — | 距离上一次大版本更新已经过去了近 8 个月，微软终于在平安夜发布了开源命令行文本编辑器 Microsoft Edit 2.1。 青小蛙还以为这个项目被微软忘记了。 结果，开发者将这次更新称… | [原文](https://www.appinn.com/microsoft-edit-v2-1/) |
+| 🆕 [**还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统**](https://www.appinn.com/getutm-app/) | — | 还记得以前网吧里的电脑吗？无论你安装了什么软件、删除了什么文件，甚至把系统搞坏了，只要重新启动，又是一台干干净净的电脑。 如今，你也可以在 Mac 上拥有这样一台电脑，而且里面运行的还是… | [原文](https://www.appinn.com/getutm-app/) |
+| 🆕 [**我受够了鼠标在游戏中途没电，所以把电池电量百分比放到了任务栏上、屏幕右上角｜BatteryHub**](https://www.appinn.com/batteryhub/) | — | 正在打游戏，鼠标突然不动了，才发现没电了。 开源开发者 krisgfx9 受够了这件事，于是开发了一款名为 BatteryHub（原名 Wireless Battery） 的小工具，直接在… | [原文](https://www.appinn.com/batteryhub/) |
 | 🆕 [**每日赛博领鸡蛋（2026 圣诞特别版）12月24日**](https://www.appinn.com/eggs-christmas-2026/) | — | Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2… | [原文](https://www.appinn.com/eggs-christmas-2026/) |
 | 🆕 [**PVE 曝出5项严重安全漏洞：仅有控制台权限，就可能接管宿主机**](https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/) | — | 使用 Proxmox VE（PVE）搭建家庭服务器、软路由、NAS 的同学，记得升级了。 （2026年度词汇，就是四个字：记得升级！） 2026 年 12 月 21 日至 22 日，开源虚… | [原文](https://www.appinn.com/proxmox-ve-security-vulnerabilities-2026-12/) |
 | 🆕 [**PowerToys 终于开始减负：按需加载，启动耗时减少 42%[v0.103.3551]**](https://www.appinn.com/powertoys-v0-103-3551/) | — | 微软有一款堪称一绝的免费效率小工具集 PowerToys，它自带几十种小工具，当你第一眼看到工具列表的时候，肯定会睁大眼睛，感到惊艳： 但不能看第二眼，因为其安装后体积已经快到到 2GB… | [原文](https://www.appinn.com/powertoys-v0-103-3551/) |
 | 🆕 [**苹果开源的 Docker 替代品 container 1.8.0：一年半过去，终于堪用了？**](https://www.appinn.com/apple-container-1-8-0/) | — | 2025 年 6 月，苹果在 WWDC 上开源了自己的 Linux 容器工具 container 0.1.0，让 Mac 用户无需安装 Docker Desktop，就能运行常见的 Doc… | [原文](https://www.appinn.com/apple-container-1-8-0/) |
 | 🆕 [**潜伏 13 年：开源路由器系统 OpenWrt 曝出 9.8 分严重漏洞，无需密码即可控制路由器，请尽快升级**](https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/) | — | OpenWrt 25.12.7 修复了一个代码可追溯至 2013 年的 9.8 分严重安全漏洞。能够访问受影响 Web 管理服务的攻击者无需登录即可获得 root 权限，建议尽快升级。 | [原文](https://www.appinn.com/openwrt-uhttpd-critical-vulnerability-25-12-7/) |
 | 🆕 [**安娜的档案关闭 6 天后，都发生了什么？**](https://www.appinn.com/annas-archive-six-days-later/) | — | 6天前（2026 年12月16日），全球知名的影子图书馆安娜的档案（Anna’s Archive）宣布停止运营。 团队失去了对服务器及数据的访问权限，大部分捐款也无法取出。 青小蛙制作了一 | [原文](https://www.appinn.com/annas-archive-six-days-later/) |
-| 🆕 [**无中心服务器的开源组网工具 Rayfish，挑战 Tailscale、EasyTier**](https://www.appinn.com/rayfish/) | — | 如何让你自己的电脑、手机、服务器，无论身处何地，都处于同一个局域网中，并且无需依赖第三方组网平台？ 组网这件事，市面上已经有不少解决方案，现在又多了一个选择：Rayfish。 Rayfis… | [原文](https://www.appinn.com/rayfish/) |
-| 🆕 [**谷歌 Antigravity 手机版正式发布，免费用户也能用**](https://www.appinn.com/antigravity-mobile-app/) | — | 北京时间 2026 年 12 月 22 日凌晨，谷歌正式发布了 AI 编程工具 Google Antigravity 的 Android、iOS 原生客户端，并且就在前一天，谷歌还向免费用… | [原文](https://www.appinn.com/antigravity-mobile-app/) |
-| 🆕 [**限免｜Idyoma：和外国人互相教母语、练口语，终身会员免费领**](https://www.appinn.com/idyoma/) | — | Idyoma 是一款语言交换应用。比如你想学英语，恰好有一位英国人想学中文，那么你们就可以互相当老师，聊聊天，顺便练习口语。 12 月 21 日至 22 日，原价 99.99 美元的终身高… | [原文](https://www.appinn.com/idyoma/) |
-| 🆕 [**免费虚拟机 VMware Workstation / Fusion Pro 26H2 发布｜附下载**](https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/) | — | 2026 年 12 月 17 日，Broadcom 发布了两款免费虚拟机软件 VMware Workstation Pro（Windows、Linux）和 VMware Fusion Pr… | [原文](https://www.appinn.com/vmware-workstation-pro-26h2-and-vmware-fusion-pro-26h2/) |

@@ -12,6 +12,10 @@
       "zh": "跟踪 HN 对 AI 实验室及其模型的态度",
       "updated": "2026-12-24"
     },
+    "0181d2614e229654": {
+      "zh": "碉堡网",
+      "updated": "2026-12-25"
+    },
     "02f9ddf150bea375": {
       "zh": "我在一件3美元的T恤上发现了一个失效的微软网址，并将其注册了",
       "updated": "2026-12-08"
@@ -104,6 +108,10 @@
       "zh": "打开一个应用程序。你在 iOS 中。",
       "updated": "2026-12-10"
     },
+    "0f1375e3c43ef964": {
+      "zh": "完全未经审查的 AI 图像和视频生成器，适合成人（18 岁以上），具有自然的语音和文本。在这里选择最好的生成器：https://aicompaniondesk.com",
+      "updated": "2026-12-25"
+    },
     "0f13ec5175e8c3d5": {
       "zh": "ArchLang – 以代码形式呈现的平面图，可编译为SVG/DXF/PDF",
       "updated": "2026-12-07"
@@ -111,6 +119,10 @@
     "0fa414079d412798": {
       "zh": "Bitcoin Core集成/暂存树",
       "updated": "2026-12-07"
+    },
+    "0fe8a0c6a10732fe": {
+      "zh": "我以 3D 方式重建了 5.3 公里长的柏林墙，其中有 1984 年的涂鸦",
+      "updated": "2026-12-25"
     },
     "11ac50a2a06f1155": {
       "zh": "HelloGitHub 第 118 期",
@@ -148,6 +160,10 @@
       "zh": "适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。",
       "updated": "2026-12-12"
     },
+    "192bbc2a154510ef": {
+      "zh": "只需一个链接 (PCP) 即可为任何 Web-LLM 提供对您的资料的读/写访问权限",
+      "updated": "2026-12-25"
+    },
     "19faa7425af80883": {
       "zh": "面向编码代理的团队工作空间。将 Antigravity、Claude Code、Codex 等工具连接到一个共享看板。可自托管。",
       "updated": "2026-12-08"
@@ -172,6 +188,14 @@
       "zh": "HexStrike AI MCP Agents是一款先进的MCP服务器，可让AI代理（Claude、GPT、Copilot等）自主运行150多款网络安全工具，用于自动化渗透测试、漏洞发现、漏洞赏金自动化和安全研究。将大语言模型与现实世界的进攻性安全能力无缝衔接。",
       "updated": "2026-12-23"
     },
+    "232e675854492ce1": {
+      "zh": "使用人工智能代理重新制作病毒式视频和图片帖子。将来自 10 多个平台（包括 TikTok、Instagram 和 YouTube）的链接转换为可编辑的项目。 200 多个模板并支持 20 多个代理，包括 Codex 和 Claude Code。免费在本地运行。",
+      "updated": "2026-12-25"
+    },
+    "24ea02df9f2ff7e0": {
+      "zh": "AI 代理工具和适用于 macOS、Windows、Linux、iPhone 和 Android 上的 herdr 的 GUI 客户端",
+      "updated": "2026-12-25"
+    },
     "26205f9923f2b0c7": {
       "zh": "SQLiteAnything",
       "updated": "2026-12-11"
@@ -179,6 +203,14 @@
     "267db1cab3dd97bb": {
       "zh": "开源吉他练习工作室，具备音轨分离和NAM装备",
       "updated": "2026-12-07"
+    },
+    "28099a998ce2e1f0": {
+      "zh": "坚定",
+      "updated": "2026-12-25"
+    },
+    "284793cbe1d85a83": {
+      "zh": "https://noctura-2fa.pages.dev/",
+      "updated": "2026-12-25"
     },
     "2948c35a9fd047d8": {
       "zh": "一款适用于 Android 的设备端 AI 代理，可操作应用程序和网页为您完成任务。",
@@ -284,9 +316,17 @@
       "zh": "misterdownloadmanager：终极开源、无污染下载管理器，完全使用纯 Rust 语言从头编写，适用于 Windows、Mac 和 Linux",
       "updated": "2026-12-07"
     },
+    "45f4a3d5e53a0e94": {
+      "zh": "一只乌鸦",
+      "updated": "2026-12-25"
+    },
     "47e0873ee16cbb9b": {
       "zh": "你好，我构建了一个复古游戏机，我的孩子可以将 NFC 令牌放置到控制台上以“登录”并选择游戏。第一次3D打印，非常酷的体验。",
       "updated": "2026-12-12"
+    },
+    "4812797e8453e89b": {
+      "zh": "Rune：原生 UI 框架",
+      "updated": "2026-12-25"
     },
     "4942520d6ecdbc97": {
       "zh": "一个球将落下。对它落下的位置进行交易。这款游戏是我做的！一些技术细节：整个落球过程在服务器端进行模拟，然后以服务器推送事件的形式流式传输到每个客户端，延迟为",
@@ -311,6 +351,10 @@
     "4bce776d47195553": {
       "zh": "用于多阶段安全审计的编码代理技能，具有独立验证、机器可读的结果",
       "updated": "2026-12-10"
+    },
+    "4c2202ae59130371": {
+      "zh": "binvis.io",
+      "updated": "2026-12-25"
     },
     "4d9b5cb99eeb88e6": {
       "zh": "轻量级跨平台数据库客户端，支持 100 多种数据库，包括 MySQL、PostgreSQL、SQLite、Redis、MongoDB、DuckDB、SQL Server 和达梦。内置 AI、MCP 服务器、CLI、桌面端和 Docker。| 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
@@ -460,6 +504,10 @@
       "zh": "免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。",
       "updated": "2026-12-12"
     },
+    "76cfd0792f658889": {
+      "zh": "超过 3,946 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+      "updated": "2026-12-25"
+    },
     "76fa1467bd1cf0b5": {
       "zh": "Dedalus Machines – 将 E 放回 EC2",
       "updated": "2026-12-18"
@@ -540,9 +588,17 @@
       "zh": "具备原生人工智能功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。",
       "updated": "2026-12-07"
     },
+    "86ae55f3ef0da284": {
+      "zh": "卡胡纳",
+      "updated": "2026-12-25"
+    },
     "8798969670878d4f": {
       "zh": "产品经理技能市场：100 多项自主技能、命令和插件——从发现到策略、执行、发布和增长。",
       "updated": "2026-12-07"
+    },
+    "87dcc053282d10ba": {
+      "zh": "零",
+      "updated": "2026-12-25"
     },
     "8866906bd2ec27b3": {
       "zh": "打造任何东西：了解任何软件的运作方式，并打造您自己的软件。",
@@ -632,6 +688,10 @@
       "zh": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 10-14 MB Rust 替代方案。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。",
       "updated": "2026-12-20"
     },
+    "9bfd77bb71e2ae19": {
+      "zh": "埃尔特罗夫",
+      "updated": "2026-12-25"
+    },
     "9cb61aa41989fa5a": {
       "zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是 Rust 中的框架实现。",
       "updated": "2026-12-10"
@@ -647,6 +707,10 @@
     "9e66fd2cafe2a3e6": {
       "zh": "HelloGitHub 第 128 期",
       "updated": "2026-12-07"
+    },
+    "9ef873912b2ad3d1": {
+      "zh": "地理草图",
+      "updated": "2026-12-25"
     },
     "9f573bdc32b0c415": {
       "zh": "DragDropMath – 用感觉学数学",
@@ -683,6 +747,10 @@
     "a69c085fab3eb586": {
       "zh": "真正工程师的技能。直接来自我的 .agents 目录。",
       "updated": "2026-12-22"
+    },
+    "a9612c6162bf7d58": {
+      "zh": "您只需一个链接即可将您的法学硕士连接到您控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。没有插件、SDK 或供应商批准。 PCP 覆盖 GET（我们知道这是邪恶的）",
+      "updated": "2026-12-25"
     },
     "a9f17b6e458452a5": {
       "zh": "HN大家好，我开发了Weavon，这是一个用安全的Rust编写的Pandoc 3.13替代品，可直接替换。Pandoc 以 195 MB 的二进制文件形式提供，生成 PDF 文件通常需要安装数 GB 的 TeX Live。Weavon是一个单独的",
@@ -751,6 +819,10 @@
     "b829546d652904c7": {
       "zh": "所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。",
       "updated": "2026-12-07"
+    },
+    "b85d72a92a6f149c": {
+      "zh": "滴流",
+      "updated": "2026-12-25"
     },
     "b86437fae86af6ac": {
       "zh": "一张地图，显示您的储蓄将持续一生",
@@ -860,9 +932,17 @@
       "zh": "无需训练的语言模型修改：移除审查、抑制胡言乱语、减少谄媚等",
       "updated": "2026-12-07"
     },
+    "d1f5c4544bdc1a11": {
+      "zh": "适用于 AI 代理的 3D 建模、照明和渲染引擎。 1 个 1.25 MB 文件，无依赖项。",
+      "updated": "2026-12-25"
+    },
     "d2944f95b335cb3b": {
       "zh": "HelloGitHub 第 120 期",
       "updated": "2026-12-07"
+    },
+    "d2ac7e29be85e326": {
+      "zh": "点击地图",
+      "updated": "2026-12-25"
     },
     "d360e0d524002d3f": {
       "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
@@ -880,6 +960,10 @@
       "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "updated": "2026-12-16"
     },
+    "d5ae885e4c83d8a3": {
+      "zh": "svg2洛蒂",
+      "updated": "2026-12-25"
+    },
     "d77f7ef3633914b7": {
       "zh": "将任何想法、计划或代码库转化为交互式图表或单页答案：10 种图表类型、架构诊断、故事视频和 PR 演练。适用于 Claude Code、Codex、Cursor 等的 Agent 技能。",
       "updated": "2026-12-09"
@@ -895,6 +979,10 @@
     "d902a2fba0a0459c": {
       "zh": "在一个协作工作空间中，借助丰富的AI模型和工具支持，构建Agentic工作流和RAG管道。在云端、VPC 或自托管环境中部署，让团队无需重建技术栈即可从原型阶段过渡到生产阶段。",
       "updated": "2026-12-07"
+    },
+    "daf10ad637f07907": {
+      "zh": "高性能自托管照片和视频管理解决方案。",
+      "updated": "2026-12-25"
     },
     "db17bbad205290f3": {
       "zh": "一款基于 Tauri 的现代化 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验",
@@ -939,6 +1027,10 @@
     "e6d843d8ba3c5b8f": {
       "zh": "事后诸葛亮：智能体的学习记忆",
       "updated": "2026-12-13"
+    },
+    "e711ddbd4d2e0fba": {
+      "zh": "Say Sans – 看看英语听起来如何",
+      "updated": "2026-12-25"
     },
     "e74415a7282617b6": {
       "zh": "一款现代、酷炫、时尚的音乐播放器。用爱心打造 <3",
@@ -1004,9 +1096,17 @@
       "zh": "使用 AI 代理克隆任何爆款视频。不仅仅是脚本，而是整个工作流程：更换面部、台词、B 辑镜头，一条命令即可发布 100 个版本，并获得 1 亿次观看量。",
       "updated": "2026-12-07"
     },
+    "f58863557c235e21": {
+      "zh": "LLM漏洞扫描器",
+      "updated": "2026-12-25"
+    },
     "f5c0a84d0b930a14": {
       "zh": "结束",
       "updated": "2026-12-18"
+    },
+    "f74566c0b71da6ae": {
+      "zh": "西多尼亚",
+      "updated": "2026-12-25"
     },
     "f80d013f83a27428": {
       "zh": "大家好！过去几周，我一直在制作一个可以在浏览器中运行的旧金山国际机场（SFO）微型模型。它有实时的飞机、真实的空中交通管制、定制涂装、机场捷运、湾区捷运，还有一大堆彩蛋！我从小",
