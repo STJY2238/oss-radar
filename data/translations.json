@@ -252,6 +252,10 @@
       "zh": "AMDA – 在没有 ROCm 的 AMD GPU 上运行 CUDA 二进制文件（10 MB，纯 Rust）",
       "updated": "2026-12-16"
     },
+    "2e74ee85b401f5a5": {
+      "zh": "高性能编码代理工具，用 Rust 编写，专为繁重的多代理开发工作流打造",
+      "updated": "2026-12-26"
+    },
     "2edf8c4a197361c3": {
       "zh": "HelloGitHub 第 115 期",
       "updated": "2026-12-07"
@@ -299,6 +303,10 @@
     "368e47f390a40810": {
       "zh": "我80岁了，用AI打造智慧游乐场",
       "updated": "2026-12-18"
+    },
+    "3cc83955531b4565": {
+      "zh": "超过 3,967 项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
+      "updated": "2026-12-26"
     },
     "419c41ef6b7c6909": {
       "zh": "TLDR：Atkinson Hyperlegible Mono的替代字体Luciole Mono是Luciole的衍生字体，具有相似的风格。Luciole由Laurent Bourcellier和Jonathan Perez在",
@@ -408,6 +416,10 @@
       "zh": "LarpCity主仓库。只读镜像：git.larpcity.xyz/larpcity/larp",
       "updated": "2026-12-11"
     },
+    "58516e4dcab6653c": {
+      "zh": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
+      "updated": "2026-12-26"
+    },
     "58b95ae22e9f0979": {
       "zh": "嘿，HN！我是 John，Canvas 浏览器的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的工作",
       "updated": "2026-12-22"
@@ -439,6 +451,10 @@
     "5de1ba88c1191818": {
       "zh": "专为 AI 代理打造的无界面 Blender 1.2 MB 纯 Rust 重写版——3D B-rep 建模引擎、CLI 和 MCP 服务器",
       "updated": "2026-12-07"
+    },
+    "5e1763ff3d2ce061": {
+      "zh": "一款面向 AI 代理的 3D 建模、光照和渲染引擎。一个小型文件，无依赖项。",
+      "updated": "2026-12-26"
     },
     "5fef922084845475": {
       "zh": "嗨！因为我要去日本旅行，所以我想学一些基础知识。我先用一个单人版应用程序学习了平假名和片假名 https://github.com/stared/vibe-japanese（请注意，有些记忆法比较奇特）。",
@@ -816,6 +832,10 @@
       "zh": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。自包含的 HTML + SVG。无阴影。无Mermaid杂乱。",
       "updated": "2026-12-07"
     },
+    "b589e3f0c52126b0": {
+      "zh": "UI Motion Agent 是一个包含 66 多种精心设计的转场效果的库，这些效果适合您的工作流程。",
+      "updated": "2026-12-26"
+    },
     "b829546d652904c7": {
       "zh": "所有音乐，尽在一款精致的播放器中。一款适用于 macOS、Windows 和 Linux 的开源桌面音乐播放器，支持插件。",
       "updated": "2026-12-07"
@@ -980,6 +1000,10 @@
       "zh": "在一个协作工作空间中，借助丰富的AI模型和工具支持，构建Agentic工作流和RAG管道。在云端、VPC 或自托管环境中部署，让团队无需重建技术栈即可从原型阶段过渡到生产阶段。",
       "updated": "2026-12-07"
     },
+    "daa24ea68c907a50": {
+      "zh": "OpenAI Skydive（<= 21 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。捕获时间 <6 毫秒，即时接管，零遥测，支持任何模型 + MCP。",
+      "updated": "2026-12-26"
+    },
     "daf10ad637f07907": {
       "zh": "高性能自托管照片和视频管理解决方案。",
       "updated": "2026-12-25"
@@ -1108,6 +1132,10 @@
       "zh": "西多尼亚",
       "updated": "2026-12-25"
     },
+    "f8016a0f15a90955": {
+      "zh": "开源 IDE，带有用于并行运行编码代理的工作区。适用于 60 多种语言的代码智能、调试器、Git、数据库和 HTTP 客户端。使用 Rust 构建，适用于 macOS、Windows 和 Linux。",
+      "updated": "2026-12-26"
+    },
     "f80d013f83a27428": {
       "zh": "大家好！过去几周，我一直在制作一个可以在浏览器中运行的旧金山国际机场（SFO）微型模型。它有实时的飞机、真实的空中交通管制、定制涂装、机场捷运、湾区捷运，还有一大堆彩蛋！我从小",
       "updated": "2026-12-07"
@@ -1135,6 +1163,10 @@
     "fc56e2a9e4a3afb8": {
       "zh": "开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel，甚至仅 CPU。",
       "updated": "2026-12-08"
+    },
+    "fe3df3910b62f2ad": {
+      "zh": "🦭 基于 yt-dlp 的安卓视频/音频下载器",
+      "updated": "2026-12-26"
     },
     "fec43978ab8ccc41": {
       "zh": "Gemini API、SDK 和模型/代理交互的技能",
