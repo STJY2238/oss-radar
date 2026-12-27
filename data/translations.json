@@ -56,6 +56,10 @@
       "zh": "一种快得离谱的语言，可用于构建任何东西。",
       "updated": "2026-12-24"
     },
+    "08909ddfe0e2522b": {
+      "zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "updated": "2026-12-27"
+    },
     "09011693c0cf2cee": {
       "zh": "HelloGitHub 第 117 期",
       "updated": "2026-12-07"
@@ -131,6 +135,10 @@
     "123e541a1b6d4c06": {
       "zh": "Cursor 插件规范和官方插件",
       "updated": "2026-12-07"
+    },
+    "1479ec11932af512": {
+      "zh": "迄今为止为家庭助理配置触摸屏的最佳解决方案 - 简单而美观！有人会推荐另一种解决方案吗？",
+      "updated": "2026-12-27"
     },
     "14b0530409f0761b": {
       "zh": "我为我的孩子们制作了一个复古游戏机",
@@ -304,6 +312,10 @@
       "zh": "我80岁了，用AI打造智慧游乐场",
       "updated": "2026-12-18"
     },
+    "3c5a1f4e142b6fd9": {
+      "zh": "通过质量、一致性和每个结果的成本来比较 AI 图像和视频生成器。探索这些工具并阅读完整评论：https://aicompanionexplorer.com",
+      "updated": "2026-12-27"
+    },
     "3cc83955531b4565": {
       "zh": "超过 3,967 项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
       "updated": "2026-12-26"
@@ -416,6 +428,10 @@
       "zh": "LarpCity主仓库。只读镜像：git.larpcity.xyz/larpcity/larp",
       "updated": "2026-12-11"
     },
+    "584f9bda697b0b9c": {
+      "zh": "仅使用单个图像进行实时换脸和一键视频深度换脸",
+      "updated": "2026-12-27"
+    },
     "58516e4dcab6653c": {
       "zh": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
       "updated": "2026-12-26"
@@ -480,6 +496,10 @@
       "zh": "赫尔辛基的低聚版本",
       "updated": "2026-12-14"
     },
+    "647fef25397aa7d9": {
+      "zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
+      "updated": "2026-12-27"
+    },
     "66c1a852062cd42d": {
       "zh": "RS代码",
       "updated": "2026-12-18"
@@ -495,6 +515,10 @@
     "6f57a053cc6ebdf1": {
       "zh": "构建点对点的“互联网”",
       "updated": "2026-12-13"
+    },
+    "7064fcba6df2f758": {
+      "zh": "家庭助理触摸屏 – esphome / lvgl",
+      "updated": "2026-12-27"
     },
     "70b0354aa0235b69": {
       "zh": "MCP 文件系统工具",
@@ -708,6 +732,10 @@
       "zh": "埃尔特罗夫",
       "updated": "2026-12-25"
     },
+    "9c266e91ed5ecf21": {
+      "zh": "最近整理并开源了一个小工具：**Shader Offline Compiler Server**。 仓库地址：https://github.com/deepkolos/shader-offline-compiler-server ![Shader Offline Compiler Server](https://raw.githubusercontent.com/deepkolos/shader-",
+      "updated": "2026-12-27"
+    },
     "9cb61aa41989fa5a": {
       "zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是 Rust 中的框架实现。",
       "updated": "2026-12-10"
@@ -764,6 +792,10 @@
       "zh": "真正工程师的技能。直接来自我的 .agents 目录。",
       "updated": "2026-12-22"
     },
+    "a86df108309798c5": {
+      "zh": "一款用 Blood 从头开始​​编写的无头浏览器：HTML、Markdown、屏幕截图、Playwright、Puppeteer、Selenium 和 MCP 在一个文件中",
+      "updated": "2026-12-27"
+    },
     "a9612c6162bf7d58": {
       "zh": "您只需一个链接即可将您的法学硕士连接到您控制的任何内容。这就是 PCP（海盗上下文协议）背后的前提。没有插件、SDK 或供应商批准。 PCP 覆盖 GET（我们知道这是邪恶的）",
       "updated": "2026-12-25"
@@ -799,6 +831,10 @@
     "af2ed60bda3e7e03": {
       "zh": "HelloGitHub 第 116 期",
       "updated": "2026-12-07"
+    },
+    "b07a8558b612d67a": {
+      "zh": "超过 3,978 个可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。 AAS Core 添加了本地目录发现、代理拥有的选择和计划预览。 CLI、MCP 和插件。",
+      "updated": "2026-12-27"
     },
     "b142b58ed56a40d8": {
       "zh": "适用于 macOS、Windows 和 Linux 的 OpenAI Skydive 的最佳开源替代方案。使用 ChatGPT 或 Gemini Live 通过语音或文本控制您的桌面，或使用 Ollama 和 Whisper 离线运行。",
@@ -964,6 +1000,10 @@
       "zh": "点击地图",
       "updated": "2026-12-25"
     },
+    "d2baddda7e69879c": {
+      "zh": "适用于代理、法学硕士和机器学习模型的开源人工智能工程平台。 MLflow 使各种规模的团队能够调试、评估、监控和优化生产质量的 AI 应用程序，同时控制成本并管理对模型和数据的访问。",
+      "updated": "2026-12-27"
+    },
     "d360e0d524002d3f": {
       "zh": "一款 1.2 MB 的纯 Rust 3D 建模引擎，适用于 AI 代理，是无界面 Blender 的独立替代方案：B-rep 建模、CLI 和 MCP 服务器",
       "updated": "2026-12-09"
@@ -1039,6 +1079,10 @@
     "e099ffe5e13a495f": {
       "zh": "ezNTFS",
       "updated": "2026-12-11"
+    },
+    "e1d0cd4522141a20": {
+      "zh": "用 Blood 编写的代码优先电影工作室",
+      "updated": "2026-12-27"
     },
     "e5b18766f30543dd": {
       "zh": "大家好，我叫 Ian，我是 Archive95 的创建者和唯一开发者，Archive95 是一个网络档案馆，迄今为止已保存了近 270,000 个早期网络的页面和文件。虽然时光机主要是",
