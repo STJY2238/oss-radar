@@ -216,6 +216,10 @@
       "zh": "坚定",
       "updated": "2026-12-25"
     },
+    "2812465f64f459d9": {
+      "zh": "HelloGitHub 第 129 期",
+      "updated": "2026-12-28"
+    },
     "284793cbe1d85a83": {
       "zh": "https://noctura-2fa.pages.dev/",
       "updated": "2026-12-25"
@@ -363,6 +367,10 @@
     "4a7001ab27d423bb": {
       "zh": "ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。",
       "updated": "2026-12-07"
+    },
+    "4adb84ec25bfc8fd": {
+      "zh": "超过 4,009 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
+      "updated": "2026-12-28"
     },
     "4bbbbf8630ee233e": {
       "zh": "netwatch",
@@ -768,6 +776,10 @@
       "zh": "Luciole Mono – 为易读性而设计的终端字体",
       "updated": "2026-12-07"
     },
+    "a340a4646af23f42": {
+      "zh": "2026篇关于AI伴侣、成人聊天以及AI图像和AI视频生成平台的评价和比较。了解功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/",
+      "updated": "2026-12-28"
+    },
     "a3b6ce4496e4ef64": {
       "zh": "2021年9月，我父亲告诉我，他很难打开PDF文件。他的工作之一是查看许多由CAD软件生成的、包含数百万个矢量路径的PDF文件，而我们无法",
       "updated": "2026-12-11"
@@ -1084,6 +1096,10 @@
       "zh": "用 Blood 编写的代码优先电影工作室",
       "updated": "2026-12-27"
     },
+    "e218756dcec56d93": {
+      "zh": "排名第一的开源渗透测试工具",
+      "updated": "2026-12-28"
+    },
     "e5b18766f30543dd": {
       "zh": "大家好，我叫 Ian，我是 Archive95 的创建者和唯一开发者，Archive95 是一个网络档案馆，迄今为止已保存了近 270,000 个早期网络的页面和文件。虽然时光机主要是",
       "updated": "2026-12-12"
@@ -1139,6 +1155,10 @@
     "efbb02441fc3322c": {
       "zh": "[推荐][有码]OopsPlayer v2.6.1，iPhone | iPad | AppleTV | Mac | CarPlay",
       "updated": "2026-12-08"
+    },
+    "f02006cf753a947b": {
+      "zh": "UI 动画代理，包含 66 个精心设计的转场效果库，以及适合您工作流程的技能。",
+      "updated": "2026-12-28"
     },
     "f0e9a1cb3c9013f5": {
       "zh": "原版 OmniGet。免费下载器，适用于 YouTube、音乐以及您购买的课程（Hotmart、Udemy、Kiwify），还提供本地 MCP 服务器，以便 Claude Code、Codex 和 Cursor 可以使用您的已登录账户、内置浏览器和文件。开源，适用于 Windows、macOS 和 Linux。",
