@@ -100,6 +100,10 @@
       "zh": "Minecraft 26.3 用 Rust 重写。",
       "updated": "2026-12-22"
     },
+    "0ca0594b69092304": {
+      "zh": "将亚马逊 Echo（Echo Dot 3、Echo Dot 2、Echo 2）变为本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理和唤醒词引擎，用一个使用ESPHome或Wyoming的小型C守护进程取代Alexa。通过 Music Assistant、蓝牙音箱和代理实现多房间音乐，无需云端。",
+      "updated": "2026-12-29"
+    },
     "0cb441965ec0a149": {
       "zh": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "updated": "2026-12-14"
@@ -568,6 +572,10 @@
       "zh": "HelloGitHub 第 124 期",
       "updated": "2026-12-07"
     },
+    "784960e976335783": {
+      "zh": "✨ 零配置 AI 聊天助手。无需 API 密钥 — 注册后即可立即与 GPT-5、Claude 4、Gemini 2.5、DeepSeek 和 100 多个顶级模型聊天。按需付费，为您节省更多。适用于网页版、iOS、macOS、Android、Linux、Windows。",
+      "updated": "2026-12-29"
+    },
     "784bf201100971b7": {
       "zh": "开源 CapCut 替代方案（使用 MCP）。",
       "updated": "2026-12-10"
@@ -591,6 +599,10 @@
     "7a93b0713f85b363": {
       "zh": "CablePeek",
       "updated": "2026-12-07"
+    },
+    "7acd3aaac27ef115": {
+      "zh": "超过4,028项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
+      "updated": "2026-12-29"
     },
     "7af81a8262044bf4": {
       "zh": "MiniMax 代码：在成本和注意力约束下提供情报",
@@ -623,6 +635,10 @@
     "83f99b114f2e6379": {
       "zh": "AppScreenMark",
       "updated": "2026-12-07"
+    },
+    "84f7476c5e56ef3a": {
+      "zh": "将请求转化为 2D 游戏美术的 Agent 技能：角色、动作、地图，现在还有您可以在浏览器中游玩的完整游戏。",
+      "updated": "2026-12-29"
     },
     "85027e99aaf0d2c8": {
       "zh": "MIT + NO CLAUDE 许可证 (MITNC-1.0)：MIT 风格的许可条款，适用于除 Anthropic、PBC 之外的所有人",
@@ -748,6 +764,10 @@
       "zh": "Laravel 是一个用于构建雄心勃勃的应用程序的 Web 应用程序框架。这是 Rust 中的框架实现。",
       "updated": "2026-12-10"
     },
+    "9d817076feb5f62d": {
+      "zh": "一款快速、美观的 Windows 文件资源管理器，让您无需等待。使用 Rust 和 GPUI 构建。",
+      "updated": "2026-12-29"
+    },
     "9d890b5400e3d538": {
       "zh": "一款快速的本地 Microsoft Teams 聊天客户端。",
       "updated": "2026-12-23"
@@ -815,6 +835,10 @@
     "a9f17b6e458452a5": {
       "zh": "HN大家好，我开发了Weavon，这是一个用安全的Rust编写的Pandoc 3.13替代品，可直接替换。Pandoc 以 195 MB 的二进制文件形式提供，生成 PDF 文件通常需要安装数 GB 的 TeX Live。Weavon是一个单独的",
       "updated": "2026-12-07"
+    },
+    "a9f45047e5e31bdc": {
+      "zh": "FTLC 是一款 C 和 C++ 编译器",
+      "updated": "2026-12-29"
     },
     "aa624f7b8056b885": {
       "zh": "功能齐全的下载管理器。",
@@ -976,6 +1000,10 @@
       "zh": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
       "updated": "2026-12-07"
     },
+    "cbf1ccdfb3bcda40": {
+      "zh": "一种 AI 技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
+      "updated": "2026-12-29"
+    },
     "ccd9622403c8c2c7": {
       "zh": "Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。",
       "updated": "2026-12-07"
@@ -987,6 +1015,10 @@
     "ceb1d207749c6482": {
       "zh": "在 Linux、零虚拟机 iOS/iPadOS/watchOS/tvOS 27.2 模拟器、无 Mac 的 SwiftUI/XCTest 开发和 316 毫秒即时唤醒 macOS KVM 上以接近本机的速度运行 Apple 的生态系统。",
       "updated": "2026-12-12"
+    },
+    "cf78993ebf55b7b0": {
+      "zh": "MIT + 无采集许可（MITNC-1.1）：MIT 式宽松许可，不包括施加不对称 AI 研究限制或 VIP 门禁的受控群体",
+      "updated": "2026-12-29"
     },
     "cfee8c7b3fc34f14": {
       "zh": "misa77 – 解压缩速度比 zstd 快 3 倍，压缩比更高",
