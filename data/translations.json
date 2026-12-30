@@ -192,6 +192,10 @@
       "zh": "泽利杰",
       "updated": "2026-12-18"
     },
+    "2138ff6ebfc90a66": {
+      "zh": "Kanti TTS – 254KB 纯 CPU、开源神经TTS模型",
+      "updated": "2026-12-30"
+    },
     "215b162962e981e6": {
       "zh": "larp（CNF 版本）- GPL-3.0 或更高版本 Xbox Series 至 Windows D3D12 兼容层源代码（提交 1c2a608）。不包含游戏文件、代码或资源。",
       "updated": "2026-12-07"
@@ -328,6 +332,10 @@
       "zh": "超过 3,967 项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
       "updated": "2026-12-26"
     },
+    "3f91201faa49fe21": {
+      "zh": "适用于 LinkedIn 的 Claude 技能。12 项 Claude Code 和 Codex 技能，可撰写像人写的 LinkedIn 文章、撰写引人注目的评论、分析您的动态并制定发布节奏，所有这些都可以在您的终端上完成。内容工程由Creative Content Crafts提供。麻省理工学院。",
+      "updated": "2026-12-30"
+    },
     "419c41ef6b7c6909": {
       "zh": "TLDR：Atkinson Hyperlegible Mono的替代字体Luciole Mono是Luciole的衍生字体，具有相似的风格。Luciole由Laurent Bourcellier和Jonathan Perez在",
       "updated": "2026-12-07"
@@ -371,6 +379,10 @@
     "4a7001ab27d423bb": {
       "zh": "ARTEX：人工智能自主渗透测试系统。自托管、不依赖特定模型、有证据支持的发现结果。Autumn-27/ARTEX 的社区延续项目，AGPL-3.0。",
       "updated": "2026-12-07"
+    },
+    "4ab8da157b2c3c50": {
+      "zh": "让您的 AI 代理拥有“眼睛”，能够“看到”整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩、小红书——一个 CLI，零 API 费用。",
+      "updated": "2026-12-30"
     },
     "4adb84ec25bfc8fd": {
       "zh": "超过 4,009 项可重复使用的人工智能代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
@@ -500,6 +512,10 @@
       "zh": "HelloGitHub 第 119 期",
       "updated": "2026-12-07"
     },
+    "62ce4642091937cd": {
+      "zh": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+      "updated": "2026-12-30"
+    },
     "63231d02f7686e8a": {
       "zh": "我对我所使用的人工智能代理（主要是它们）以及我自己（因为我绝不是一名出色的UI设计师）所做的粗制滥造的UI感到沮丧，这促使我创建了这项技能。您可以在……中看到它的具体功能",
       "updated": "2026-12-13"
@@ -588,6 +604,10 @@
       "zh": "当我还年轻、天真的时候，我就爱上了 AWS Lambda。仅在使用时计费。结账时超级便宜。后来我长大了，失去了玫瑰色的眼镜，开始向它要东西。没有 root 访问权限",
       "updated": "2026-12-18"
     },
+    "79d626c1b2c0d9f0": {
+      "zh": "Google 的运筹学工具：",
+      "updated": "2026-12-30"
+    },
     "79d6cfec17c57f33": {
       "zh": "HelloGitHub 第 125 期",
       "updated": "2026-12-07"
@@ -627,6 +647,10 @@
     "83b05de036a554ea": {
       "zh": "适用于 WhatsApp 的自托管 CRM 模板——共享收件箱、联系人、销售渠道、群发消息和无代码自动化。分叉、贴牌、托管。",
       "updated": "2026-12-09"
+    },
+    "83d12c9efd3fb07f": {
+      "zh": "Kanti TTS 是一个开源系列，包含一系列超小型神经文本转语音模型，经过优化，可实现常用词的清晰、高品质语音合成。我们很高兴推出两个模型的预览版：",
+      "updated": "2026-12-30"
     },
     "83f458fa96781f7c": {
       "zh": "适用于 Linux、Windows 和 macOS 的 OpenAI Skydive 开源约 17 MB Rust 替代品。 <6 毫秒捕获，DeepSeek / Gemini Live / Ollama / 任何型号 + stdio MCP。",
@@ -860,6 +884,14 @@
       "zh": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
       "updated": "2026-12-08"
     },
+    "ad460e794425ae38": {
+      "zh": "一个完整的Android模拟器，仅需50 MB的RAM。在 Windows、Linux 和浏览器上，无需虚拟机，即可在一个进程中运行 Android 11 应用。",
+      "updated": "2026-12-30"
+    },
+    "ae2bb53ceb06e4fd": {
+      "zh": "一款轻量级沙盒工具，用于在操作系统级别对任意进程实施文件系统和网络限制，无需容器。",
+      "updated": "2026-12-30"
+    },
     "aeeaf81d9f858568": {
       "zh": "无倾斜用户界面",
       "updated": "2026-12-13"
@@ -879,6 +911,10 @@
     "b1c52864fef41c60": {
       "zh": "适用于 LangCore 的 Zero-SDK WebGL2 Live2D Studio（47 部分 Nano Banana 3 骨架、Physics3、本地 ARKit 52 私有面部跟踪、5 种语言的桌面和移动端 UI + Agent Skill）",
       "updated": "2026-12-11"
+    },
+    "b248edadb6755db3": {
+      "zh": "HarmonyOS 作为 arm64 Android 手机上的普通应用程序：无虚拟机，无需 Root",
+      "updated": "2026-12-30"
     },
     "b2a785bc04bad60a": {
       "zh": "SwiftCrossUI",
@@ -1084,6 +1120,10 @@
       "zh": "在一个协作工作空间中，借助丰富的AI模型和工具支持，构建Agentic工作流和RAG管道。在云端、VPC 或自托管环境中部署，让团队无需重建技术栈即可从原型阶段过渡到生产阶段。",
       "updated": "2026-12-07"
     },
+    "da956befe2ca9d4a": {
+      "zh": "GFlow for AI Agents — 一款免费的开源Windows工作室，让Claude、ChatGPT、Cursor或任何MCP/REST代理使用您自己的Google Flow账户创建图像和视频。",
+      "updated": "2026-12-30"
+    },
     "daa24ea68c907a50": {
       "zh": "OpenAI Skydive（<= 21 MiB）的原生 Rust 替代方案，适用于 Linux、macOS 和 Windows。捕获时间 <6 毫秒，即时接管，零遥测，支持任何模型 + MCP。",
       "updated": "2026-12-26"
@@ -1215,6 +1255,10 @@
     "f46cbe62de17606e": {
       "zh": "使用 AI 代理克隆任何爆款视频。不仅仅是脚本，而是整个工作流程：更换面部、台词、B 辑镜头，一条命令即可发布 100 个版本，并获得 1 亿次观看量。",
       "updated": "2026-12-07"
+    },
+    "f4a55246a17d64a6": {
+      "zh": "将 PDF 和 Office 文档等复杂文档转换为 LLM 就绪的 Markdown/JSON 格式，以用于您的 Agentic 工作流。",
+      "updated": "2026-12-30"
     },
     "f58863557c235e21": {
       "zh": "LLM漏洞扫描器",
