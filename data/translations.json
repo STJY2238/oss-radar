@@ -172,6 +172,10 @@
       "zh": "适用于桌面的一体化本地 AI 工作室：在一个免费的开源应用程序中生成聊天、图像和视频以及编码代理。 Windows 和 Linux。无需 Docker、无需终端、无需云。",
       "updated": "2026-12-12"
     },
+    "191de909ac8adbc7": {
+      "zh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行比对。Claude Code 插件和技能，同样适用于 Codex 和 Cursor。支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
+      "updated": "2026-12-31"
+    },
     "192bbc2a154510ef": {
       "zh": "只需一个链接 (PCP) 即可为任何 Web-LLM 提供对您的资料的读/写访问权限",
       "updated": "2026-12-25"
@@ -323,6 +327,10 @@
     "368e47f390a40810": {
       "zh": "我80岁了，用AI打造智慧游乐场",
       "updated": "2026-12-18"
+    },
+    "3799cf5195d6b81e": {
+      "zh": "https://github.com/wudanyang6/ThingsReminders",
+      "updated": "2026-12-31"
     },
     "3c5a1f4e142b6fd9": {
       "zh": "通过质量、一致性和每个结果的成本来比较 AI 图像和视频生成器。探索这些工具并阅读完整评论：https://aicompanionexplorer.com",
@@ -640,6 +648,10 @@
       "zh": "量化交易机器人背后的数学原理：适用于任何交易系统的 10 个级别、50 个公式、148 个经过测试的 Python 函数。包括面试问题。",
       "updated": "2026-12-10"
     },
+    "8346b748f7cde12e": {
+      "zh": "Trapman – 针对ARTEX等AI攻击代理的无尽诱捕迷宫",
+      "updated": "2026-12-31"
+    },
     "8348292f47d3621e": {
       "zh": "大家好！我是一名专业物理学家，我整天都在处理方程式和数学表达式中的符号。在攻读博士学位期间（将近20年前），我注意到，这些符号似乎有其",
       "updated": "2026-12-07"
@@ -719,6 +731,10 @@
     "8e14b759044c92ab": {
       "zh": "通过写入传感器的 I²C 总线来修复宜家的闭锁空气监视器",
       "updated": "2026-12-18"
+    },
+    "8f4013ad78b75634": {
+      "zh": "这是Windows 3.1移植到WebAssembly的版本。没有模拟器或虚拟机。好吧，除了 WASM 虚拟机，但您明白我的意思。这是一个相当完整的移植，使用Opus 5.6完成。应用程序、声音、打印、串行……",
+      "updated": "2026-12-31"
     },
     "91154b80ede8eae1": {
       "zh": "开源 3D 角色编辑器，用于身体和面部雕塑、基于发丝的头发修饰、服装设计和动画。",
@@ -819,6 +835,10 @@
     "a120502add81c9bb": {
       "zh": "Luciole Mono – 为易读性而设计的终端字体",
       "updated": "2026-12-07"
+    },
+    "a170d679dc6bf9fa": {
+      "zh": "在 Android 上运行 Windows 程序，无需虚拟机：ARM64 原生支持，x64 和 32 位 x86 使用 Windows 自带的转换器。用户模式 NT 内核。",
+      "updated": "2026-12-31"
     },
     "a340a4646af23f42": {
       "zh": "2026篇关于AI伴侣、成人聊天以及AI图像和AI视频生成平台的评价和比较。了解功能、定价、输出质量、隐私控制和限制，以找到合适的服务。完整指南：https://aicompaniondesk.com/",
@@ -984,6 +1004,10 @@
       "zh": "Entropy",
       "updated": "2026-12-07"
     },
+    "bbbce3a63bba99b2": {
+      "zh": "Windows 3.1 移植到 WebAssembly，无需模拟器或虚拟机",
+      "updated": "2026-12-31"
+    },
     "bce25592d0e4f4bc": {
       "zh": "GitStride",
       "updated": "2026-12-11"
@@ -1023,6 +1047,10 @@
     "c458ff89862e2f99": {
       "zh": "差异带",
       "updated": "2026-12-18"
+    },
+    "c87916caae75146c": {
+      "zh": "所以我看了ARTEX，感到很震惊。我在想，如果我能建立一个基础设施世界，能够即时瓦解像ARTEX这样的攻击者，让他们忙碌起来，减缓他们的速度，并消耗掉他们所有的代币，那会怎么样？",
+      "updated": "2026-12-31"
     },
     "cac4ddac2a174990": {
       "zh": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
@@ -1180,6 +1208,10 @@
       "zh": "来自世界各地的公开 IPTV 频道合集",
       "updated": "2026-12-07"
     },
+    "e6a67816c1842d65": {
+      "zh": "像素艺术，问题已解决。采用动态光照。适用于任何游戏引擎的 AI 代理技能和 Python 工具包，在 Godot 中提供实时 3D 光照和天气。",
+      "updated": "2026-12-31"
+    },
     "e6d843d8ba3c5b8f": {
       "zh": "事后诸葛亮：智能体的学习记忆",
       "updated": "2026-12-13"
@@ -1195,6 +1227,10 @@
     "e7de93934fbac021": {
       "zh": "bouncemarket – 一款有关弹跳球的实时预测市场游戏",
       "updated": "2026-12-07"
+    },
+    "e82e869e55e055d0": {
+      "zh": "https://asnaon.com/",
+      "updated": "2026-12-31"
     },
     "e90be27c21630c0b": {
       "zh": "ACE Music V1 Flash：在您自己的计算机上将整首歌曲文本化，传输速度比播放速度快。循环 2B 语言模型、DiT 和用于 MLX、PyTorch/vLLM 和 C++ 的音频解码器。",
@@ -1236,6 +1272,10 @@
       "zh": "原版 OmniGet。免费下载器，适用于 YouTube、音乐以及您购买的课程（Hotmart、Udemy、Kiwify），还提供本地 MCP 服务器，以便 Claude Code、Codex 和 Cursor 可以使用您的已登录账户、内置浏览器和文件。开源，适用于 Windows、macOS 和 Linux。",
       "updated": "2026-12-07"
     },
+    "f16532c2aa107d2a": {
+      "zh": "开源 AI 角色参考工作台和 ComfyUI 插件 — 4 合 1 画廊，包含 1,000 个原创角色表（3 视图 + 服装分解）、姿势（深度）、服装和肖像 + GPT 图像、Gemini、Qwen、Doubao、PixAI 和 ComfyUI Studio（中文/英文/泰语）",
+      "updated": "2026-12-31"
+    },
     "f1ba2b4ba78e66df": {
       "zh": "Fuck_data_brokers.py",
       "updated": "2026-12-07"
@@ -1267,6 +1307,10 @@
     "f5c0a84d0b930a14": {
       "zh": "结束",
       "updated": "2026-12-18"
+    },
+    "f7268c8866e7ff79": {
+      "zh": "一款基于 Tauri 的现代 GUI 客户端，专为在 Windows、macOS 和 Linux 上运行而设计，旨在提供量身定制的代理体验。仅适用于桌面设备。",
+      "updated": "2026-12-31"
     },
     "f74566c0b71da6ae": {
       "zh": "西多尼亚",
