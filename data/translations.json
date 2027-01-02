@@ -56,6 +56,10 @@
       "zh": "一种快得离谱的语言，可用于构建任何东西。",
       "updated": "2026-12-24"
     },
+    "0736625fb5781cb9": {
+      "zh": "渲染任何引擎：告诉你的人工智能要做什么。 TypeScript 中的视频、动态图形、3D 和游戏，以及 Solid 和 Three.js，在您自己的 GPU 上渲染。 macOS、Linux 和 Windows。",
+      "updated": "2027-01-02"
+    },
     "08909ddfe0e2522b": {
       "zh": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "updated": "2026-12-27"
@@ -111,6 +115,10 @@
     "0dabd2c40014f9f1": {
       "zh": "跨平台 Xcode 替换。使用 SwiftPM 在 Linux、Windows、macOS 上构建和部署 iOS 应用程序。",
       "updated": "2026-12-14"
+    },
+    "0dbab414cbc6a2b3": {
+      "zh": "适用于 Windows、macOS 和 Linux 的免费开源视频下载器、下载管理器和 yt-dlp GUI：YouTube、Instagram、TikTok、音乐、种子以及您在 Udemy 或 Hotmart 上购买的课程。也是本地 MCP 服务器，因此 Claude Code、Codex 和 Cursor 可以使用您登录的帐户、内置浏览器和文件。最初的 OmniGet。",
+      "updated": "2027-01-02"
     },
     "0e6641e08a4a67c4": {
       "zh": "打开一个应用程序。你在 iOS 中。",
@@ -332,6 +340,10 @@
       "zh": "https://github.com/wudanyang6/ThingsReminders",
       "updated": "2026-12-31"
     },
+    "3a6dd282039862ad": {
+      "zh": "制作 2D 游戏资产的代理技能：像素艺术角色、精灵表、角色动画、图块地图、效果以及您可以在浏览器中玩的整个游戏。用于 Claude Code、Codex、Grok 和 Antigravity 的 AI 精灵生成器，可导出到 Godot、Unity 和 Tiled。",
+      "updated": "2027-01-02"
+    },
     "3c5a1f4e142b6fd9": {
       "zh": "通过质量、一致性和每个结果的成本来比较 AI 图像和视频生成器。探索这些工具并阅读完整评论：https://aicompanionexplorer.com",
       "updated": "2026-12-27"
@@ -424,6 +436,10 @@
       "zh": "一种 Claude 技能，可将基于氛围编码、看起来像 AI 的 UI 转换为经过设计的界面",
       "updated": "2026-12-07"
     },
+    "51a117f71f4fcab7": {
+      "zh": "最快的远程桌面。 0.5 MB 本机主机（macOS · Windows · Linux），超低延迟，流畅，通过 Tailscale 和 LAN。",
+      "updated": "2027-01-02"
+    },
     "51f7b2e55da84af7": {
       "zh": "MoCast",
       "updated": "2026-12-11"
@@ -456,6 +472,10 @@
       "zh": "用于润色您的编码代理所写文本的图形用户界面",
       "updated": "2026-12-07"
     },
+    "57f9d4de131e3bab": {
+      "zh": "OoOpsie – 无序管道模拟器和交互式浏览器",
+      "updated": "2027-01-02"
+    },
     "5833b7b92dfa052e": {
       "zh": "LarpCity主仓库。只读镜像：git.larpcity.xyz/larpcity/larp",
       "updated": "2026-12-11"
@@ -468,6 +488,10 @@
       "zh": "一款使用 Rust 编写的适用于 Windows 11 的任务栏、主面板、开始菜单和窗口切换器",
       "updated": "2026-12-26"
     },
+    "58516f4d79e0c366": {
+      "zh": "一个可视化工具，展示 CPU 所做的所有很酷的事情，并提供大量不同类型的 CPU 可供实验。我的“退休计划”的顶峰，除了我能够在退休之前做到这一点",
+      "updated": "2027-01-02"
+    },
     "58b95ae22e9f0979": {
       "zh": "嘿，HN！我是 John，Canvas 浏览器的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的工作",
       "updated": "2026-12-22"
@@ -475,6 +499,10 @@
     "58c828c3c7a16348": {
       "zh": "在 Android 上通过普通应用以原生方式运行未修改的 iOS。还包括 iPadOS、macOS、watchOS 和 tvOS。无需 Root，无需模拟。",
       "updated": "2026-12-24"
+    },
+    "58fc54ca23a7d4f2": {
+      "zh": "用于 GPU 加速模拟、机器人和机器学习的 Python 框架。",
+      "updated": "2027-01-02"
     },
     "5a5707e38669ea81": {
       "zh": "AI 代理的 3D 建模、照明和路径追踪。在 31 个基准零件上平均比 Blender 快 194 倍。 1 个 1.11 MB 文件，无依赖项。",
@@ -520,6 +548,10 @@
       "zh": "HelloGitHub 第 119 期",
       "updated": "2026-12-07"
     },
+    "6272739ca4f2a4ff": {
+      "zh": "Picgrep – ripgrep 用于图像：沙发上的猫{2} - 狗、OCR、CLIP",
+      "updated": "2027-01-02"
+    },
     "62ce4642091937cd": {
       "zh": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
       "updated": "2026-12-30"
@@ -536,6 +568,10 @@
       "zh": "从 GNM Head 开始，参数化人体模型和感知堆栈的开放生态系统。",
       "updated": "2026-12-27"
     },
+    "668f7a1788fa6690": {
+      "zh": "VoxCPM2：用于多语言语音生成、创意语音设计和逼真克隆的无分词器 TTS",
+      "updated": "2027-01-02"
+    },
     "66c1a852062cd42d": {
       "zh": "RS代码",
       "updated": "2026-12-18"
@@ -547,6 +583,10 @@
     "68364e0b3214ad9e": {
       "zh": "Figma MCP 服务器使用指南",
       "updated": "2026-12-09"
+    },
+    "6b95b10361416241": {
+      "zh": "自然乳房运动的科学。 Python 中的自然乳房运动物理学",
+      "updated": "2027-01-02"
     },
     "6f57a053cc6ebdf1": {
       "zh": "构建点对点的“互联网”",
@@ -639,6 +679,10 @@
     "7b5a3467e1c88413": {
       "zh": "f*ck_data_brokers.py 是一个免费的开源 Python 脚本，它代表您向数据代理发送选择退出和删除请求。",
       "updated": "2026-12-16"
+    },
+    "7c38d5baf3b3566d": {
+      "zh": "Stem Fission，一种新的音乐源分离模型",
+      "updated": "2027-01-02"
     },
     "7f9ff191557e3424": {
       "zh": "Archive95，早期网络的独立档案馆",
@@ -771,6 +815,10 @@
     "978f96e79be0cd27": {
       "zh": "专业的 Antigravity 账户管理器和切换器。一键无缝切换 Antigravity Tools 账号。使用 Tauri v2 + React（Rust）构建。专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "updated": "2026-12-07"
+    },
+    "98977760aab96824": {
+      "zh": "大家好！我是 Reuben，我领导的团队开发了 Stem Fission，一种新的音乐源分离模型。它需要一首歌曲并分离出其中的人声/鼓/贝斯/其他乐器。一些",
+      "updated": "2027-01-02"
     },
     "991e3a7fe33c8bd7": {
       "zh": "使用 Rust 逐一重写您的应用程序，并在每一步都与原版进行对照检查。适用于 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
@@ -1012,6 +1060,10 @@
       "zh": "GitStride",
       "updated": "2026-12-11"
     },
+    "bd7af092846bccb9": {
+      "zh": "自托管自主渗透测试平台，具有可重放的证明包、确定性 Go 验证器和隔离沙箱。",
+      "updated": "2027-01-02"
+    },
     "beff5ad215aa0508": {
       "zh": "5 美元的 ESP32-S3 上的 LTE：没有调制解调器芯片，没有 SIM 卡。 Wi-Fi 无线电成为一款软件定义的 LTE 手机，具有 SoftSIM、真实 IP、UDP 和 TCP 套接字。包括一个仅接收细胞扫描仪。",
       "updated": "2026-12-19"
@@ -1095,6 +1147,10 @@
     "d1926a3706c5f5b1": {
       "zh": "无需训练的语言模型修改：移除审查、抑制胡言乱语、减少谄媚等",
       "updated": "2026-12-07"
+    },
+    "d1a2e47554939ab1": {
+      "zh": "一个开源的长期 SuperAgent 工具，用于研究、编码和创建。借助沙箱、内存、工具、技能、子代理和消息网关，它可以处理可能需要几分钟到几小时的不同级别的任务。",
+      "updated": "2027-01-02"
     },
     "d1f5c4544bdc1a11": {
       "zh": "适用于 AI 代理的 3D 建模、照明和渲染引擎。 1 个 1.25 MB 文件，无依赖项。",
